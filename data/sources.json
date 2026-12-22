@@ -234,11 +234,11 @@
   "supports": "Broccoli nutrition and serving information for families."
  },
  "snap-cup": {
-  "org": "USDA MyPlate",
+  "org": "University of Rhode Island",
   "author": null,
-  "title": "Vegetables",
+  "title": "What Counts as 1 Cup of Vegetables? (PDF)",
   "year": null,
-  "url": "https://www.myplate.gov/eat-healthy/vegetables",
+  "url": "https://web.uri.edu/wp-content/uploads/sites/1241/What-Counts-as-1-Cup-of-Vegetables.pdf",
   "level": "teacher",
   "supports": "1 cup of vegetables counts as 1 cup raw or cooked vegetables, or 2 cups leafy salad greens, or 1 cup 100% vegetable juice."
  },
@@ -576,11 +576,11 @@
   "supports": "Seed dispersal lesson plan."
  },
  "maze-cm": {
-  "org": "New Jersey Agricultural Society",
+  "org": "University of Florida/IFAS",
   "author": null,
-  "title": "A Maze for Plants (lesson plan, PDF)",
+  "title": "Plant Maze: Phototropism (PDF)",
   "year": null,
-  "url": "https://www.njagsociety.org/uploads/1/7/0/5/17057112/a_maze_for_plants_lesson_plan.pdf",
+  "url": "https://hos.ifas.ufl.edu/media/hosifasufledu/therapeutic-horticulture-activities-database/pdfs/Plant-Maze--Phototropism.pdf",
   "level": "teacher",
   "supports": "How to build a shoebox plant maze: hole at one end, cardboard baffles, tape over light leaks."
  },
