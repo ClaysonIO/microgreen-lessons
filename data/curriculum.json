@@ -1,0 +1,1814 @@
+{
+ "bands": [
+  {
+   "id": "pre-k",
+   "name": "Pre-K",
+   "ages": "Ages 3–5",
+   "stage": "Seed",
+   "blurb": "Look, touch, talk, count. Short sessions with an adult close by."
+  },
+  {
+   "id": "k-2",
+   "name": "K–2",
+   "ages": "Ages 5–8",
+   "stage": "Root",
+   "blurb": "Simple side-by-side tests, drawings and first graphs."
+  },
+  {
+   "id": "3-5",
+   "name": "3–5",
+   "ages": "Ages 8–11",
+   "stage": "Hook",
+   "blurb": "Fair tests with real measurements and first design challenges."
+  },
+  {
+   "id": "6-8",
+   "name": "6–8",
+   "ages": "Ages 11–14",
+   "stage": "Seed leaves",
+   "blurb": "Cells, systems and sensors. Students plan the variables."
+  },
+  {
+   "id": "9-12",
+   "name": "9–12",
+   "ages": "Ages 14–18",
+   "stage": "True leaf",
+   "blurb": "Quantitative labs, statistics, code and trade-offs."
+  }
+ ],
+ "topics": [
+  {
+   "id": "seeds",
+   "name": "Seeds & Germination"
+  },
+  {
+   "id": "structure",
+   "name": "Plant Structure & Genetics"
+  },
+  {
+   "id": "light",
+   "name": "Light & Energy"
+  },
+  {
+   "id": "water",
+   "name": "Water, Soil & Roots"
+  },
+  {
+   "id": "chemistry",
+   "name": "Color & Chemistry"
+  },
+  {
+   "id": "data",
+   "name": "Measurement & Data"
+  },
+  {
+   "id": "engineering",
+   "name": "Engineering & Technology"
+  },
+  {
+   "id": "food",
+   "name": "Food, Nutrition & Safety"
+  },
+  {
+   "id": "earth",
+   "name": "Ecosystems & Sustainability"
+  }
+ ],
+ "phases": [
+  {
+   "id": "ready",
+   "name": "Get ready",
+   "blurb": "Before the seeds go in"
+  },
+  {
+   "id": "plant",
+   "name": "Plant",
+   "blurb": "Sowing day and the first few days"
+  },
+  {
+   "id": "grow",
+   "name": "Grow and test",
+   "blurb": "While the tray is growing"
+  },
+  {
+   "id": "harvest",
+   "name": "Harvest",
+   "blurb": "When the greens are ready to cut"
+  },
+  {
+   "id": "beyond",
+   "name": "Go further",
+   "blurb": "Use what you grew to ask bigger questions"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "pk-01",
+   "slug": "meet-a-seed",
+   "title": "Meet a Seed",
+   "band": "pre-k",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 20,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 3"
+   ],
+   "brief": "Sort and describe big seeds (sunflower in shell, pea) and tiny seeds (radish) by size, shape, color using hand lens and sorting mat. Adults handle small seeds in sealed clear jars/bags (choking).",
+   "image_idea": "A sorting mat with three seed types enlarged side by side, true-size dot beside each",
+   "file": "lessons/pre-k/pk-01-meet-a-seed.md"
+  },
+  {
+   "id": "pk-02",
+   "slug": "the-magic-growing-brick",
+   "title": "The Magic Growing Brick",
+   "band": "pre-k",
+   "topic": "water",
+   "phase": "ready",
+   "minutes": 20,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 4"
+   ],
+   "brief": "Predict then watch a coir brick/puck soak up warm water and swell; soft, dark, crumbly. Before/after words: dry, wet, bigger, soft.",
+   "image_idea": "Before/after: small dry brick, pitcher pouring, big fluffy pile in tub",
+   "file": "lessons/pre-k/pk-02-the-magic-growing-brick.md"
+  },
+  {
+   "id": "pk-03",
+   "slug": "a-bed-for-seeds",
+   "title": "A Bed for Seeds",
+   "band": "pre-k",
+   "topic": "engineering",
+   "phase": "ready",
+   "minutes": 25,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 5",
+    "P-SCI 6"
+   ],
+   "brief": "Test which containers let extra water out: cup with holes vs without. Build a seed bed with a drip tray.",
+   "image_idea": "Two cups cut-away: puddle trapped vs water draining into tray",
+   "file": "lessons/pre-k/pk-03-a-bed-for-seeds.md"
+  },
+  {
+   "id": "pk-04",
+   "slug": "plant-our-tiny-garden",
+   "title": "Plant Our Tiny Garden",
+   "band": "pre-k",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 30,
+   "grow_days": 10,
+   "standards": [
+    "P-SCI 5",
+    "P-SCI 1"
+   ],
+   "brief": "Whole-class sowing of a radish tray from kit: spread, pat, mist, cover, wait. Picture-step sequence.",
+   "image_idea": "Four picture steps: fill, sprinkle, mist, cover",
+   "file": "lessons/pre-k/pk-04-plant-our-tiny-garden.md"
+  },
+  {
+   "id": "pk-05",
+   "slug": "wake-up-seed",
+   "title": "Wake Up, Seed!",
+   "band": "pre-k",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 15,
+   "grow_days": 5,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 4",
+    "P-SCI 6"
+   ],
+   "brief": "Pea/bean seeds on damp paper towel in a clear bag taped to window; draw daily; root comes first.",
+   "image_idea": "Clear zip bag with four peas at successive stages, day labels",
+   "file": "lessons/pre-k/pk-05-wake-up-seed.md"
+  },
+  {
+   "id": "pk-06",
+   "slug": "little-rain-clouds",
+   "title": "Little Rain Clouds",
+   "band": "pre-k",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 15,
+   "grow_days": 7,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 5"
+   ],
+   "brief": "Gentle mist vs hard pour on a practice tray of dry coir with loose seeds (or beans): seeds wash away. Children become the rain helpers.",
+   "image_idea": "Spray bottle mist on tray vs heavy pour with seeds washing to one corner",
+   "file": "lessons/pre-k/pk-06-little-rain-clouds.md"
+  },
+  {
+   "id": "pk-07",
+   "slug": "thirsty-sprouts",
+   "title": "Thirsty Sprouts",
+   "band": "pre-k",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 15,
+   "grow_days": 6,
+   "standards": [
+    "P-SCI 4",
+    "P-SCI 5",
+    "P-SCI 6"
+   ],
+   "brief": "Two small cups of sprouts, same place; one gets water, one does not; perky vs droopy; then rescue the droopy one.",
+   "image_idea": "Two cups: upright green sprouts vs wilted sprouts",
+   "file": "lessons/pre-k/pk-07-thirsty-sprouts.md"
+  },
+  {
+   "id": "pk-08",
+   "slug": "good-morning-sun",
+   "title": "Good Morning, Sun",
+   "band": "pre-k",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 15,
+   "grow_days": 5,
+   "standards": [
+    "P-SCI 4",
+    "P-SCI 6"
+   ],
+   "brief": "One cup of sprouts under a box, one by window. Yellow vs green after 3-4 days; then uncover and watch it green up.",
+   "image_idea": "Cup under lifted box with pale tall sprouts beside green ones at window",
+   "file": "lessons/pre-k/pk-08-good-morning-sun.md"
+  },
+  {
+   "id": "pk-09",
+   "slug": "sprout-stretch",
+   "title": "Sprout Stretch",
+   "band": "pre-k",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 15,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 2",
+    "P-SCI 1"
+   ],
+   "brief": "Movement lesson: act out seed, root, stem, leaves opening; match body poses to picture cards. Vocabulary.",
+   "image_idea": "Four-stage growth sequence big and bold with movement words (Curl, Reach down, Stretch up, Open)",
+   "file": "lessons/pre-k/pk-09-sprout-stretch.md"
+  },
+  {
+   "id": "pk-10",
+   "slug": "how-tall-today",
+   "title": "How Tall Today?",
+   "band": "pre-k",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 10,
+   "grow_days": 7,
+   "standards": [
+    "P-MATH 9",
+    "P-MATH 4"
+   ],
+   "brief": "Measure sprouts with stacking cubes/blocks each day and keep the paper strip; taller, shorter, same.",
+   "image_idea": "Three sprouts increasing beside cube towers of 2, 4, 6 cubes",
+   "file": "lessons/pre-k/pk-10-how-tall-today.md"
+  },
+  {
+   "id": "pk-11",
+   "slug": "count-the-sprouts",
+   "title": "Count the Sprouts",
+   "band": "pre-k",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 15,
+   "grow_days": 1,
+   "standards": [
+    "P-MATH 1",
+    "P-MATH 3"
+   ],
+   "brief": "Plant large seeds in egg-carton cells numbered 1 to 5; count seeds and later count sprouts.",
+   "image_idea": "Egg carton with numerals 1-5 and matching number of sprouts per cell",
+   "file": "lessons/pre-k/pk-11-count-the-sprouts.md"
+  },
+  {
+   "id": "pk-12",
+   "slug": "color-hunt",
+   "title": "Color Hunt",
+   "band": "pre-k",
+   "topic": "chemistry",
+   "phase": "grow",
+   "minutes": 20,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 3"
+   ],
+   "brief": "Match paint-sample cards to colors in the tray (green, pink, purple, yellow, white); press leaves on paper to leave a color mark.",
+   "image_idea": "Paint chips with matching sprout parts",
+   "file": "lessons/pre-k/pk-12-color-hunt.md"
+  },
+  {
+   "id": "pk-13",
+   "slug": "garden-senses",
+   "title": "Garden Senses",
+   "band": "pre-k",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 20,
+   "grow_days": 1,
+   "standards": [
+    "P-SCI 1",
+    "P-SCI 2"
+   ],
+   "brief": "Explore with eyes, nose, fingers, ears (snap a stem) not mouths; radish smells different from pea. Describing words.",
+   "image_idea": "Four sense icons around a sprout bunch (eye, nose, hand, ear)",
+   "file": "lessons/pre-k/pk-13-garden-senses.md"
+  },
+  {
+   "id": "pk-14",
+   "slug": "back-to-the-soil",
+   "title": "Back to the Soil",
+   "band": "pre-k",
+   "topic": "earth",
+   "phase": "harvest",
+   "minutes": 20,
+   "grow_days": 21,
+   "standards": [
+    "P-SCI 4",
+    "P-SCI 6"
+   ],
+   "brief": "After harvest, bury a leaf scrap and a plastic spoon in a clear tub of damp soil; check weekly; leaf disappears, spoon stays.",
+   "image_idea": "Clear soil tub: week 0 vs week 3 cut-away",
+   "file": "lessons/pre-k/pk-14-back-to-the-soil.md"
+  },
+  {
+   "id": "k2-01",
+   "slug": "whats-inside-a-seed",
+   "title": "What's Inside a Seed?",
+   "band": "k-2",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 35,
+   "grow_days": 2,
+   "standards": [
+    "1-LS1-1",
+    "K-LS1-1"
+   ],
+   "brief": "Soak pea or bean overnight, peel, open, find the baby plant, food store, coat; compare to dry seed. Draw and label.",
+   "image_idea": "Opened pea/bean cut-away with labels seed coat, baby plant, food store",
+   "file": "lessons/k-2/k2-01-whats-inside-a-seed.md"
+  },
+  {
+   "id": "k2-02",
+   "slug": "soil-feelers",
+   "title": "Soil Feelers",
+   "band": "k-2",
+   "topic": "water",
+   "phase": "ready",
+   "minutes": 40,
+   "grow_days": 1,
+   "standards": [
+    "2-PS1-1",
+    "2-PS1-2"
+   ],
+   "brief": "Test three materials (sand, potting mix, coir): look, feel, squeeze; pour same water, compare how much drips out.",
+   "image_idea": "Three funnel cups over jars with different drip amounts",
+   "file": "lessons/k-2/k2-02-soil-feelers.md"
+  },
+  {
+   "id": "k2-03",
+   "slug": "race-to-sprout",
+   "title": "Race to Sprout",
+   "band": "k-2",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 30,
+   "grow_days": 10,
+   "standards": [
+    "2-LS2-1",
+    "1.MD.C.4"
+   ],
+   "brief": "Radish, pea and basil (or sunflower) in clear cups; which germinates first; tally by day.",
+   "image_idea": "Three lane race track with seeds and day markers",
+   "file": "lessons/k-2/k2-03-race-to-sprout.md"
+  },
+  {
+   "id": "k2-04",
+   "slug": "does-a-seed-need-light-to-sprout",
+   "title": "Does a Seed Need Light to Sprout?",
+   "band": "k-2",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 30,
+   "grow_days": 5,
+   "standards": [
+    "2-LS2-1"
+   ],
+   "brief": "Radish seeds on damp towels, one in dark one in light: both sprout; seeds carry food. Contrast with later need for light.",
+   "image_idea": "Two plates, one under a box, both sprouted, dark one pale",
+   "file": "lessons/k-2/k2-04-does-a-seed-need-light-to-sprout.md"
+  },
+  {
+   "id": "k2-05",
+   "slug": "one-hundred-seeds",
+   "title": "One Hundred Seeds",
+   "band": "k-2",
+   "topic": "data",
+   "phase": "plant",
+   "minutes": 40,
+   "grow_days": 5,
+   "standards": [
+    "1.NBT.B.2",
+    "2.NBT.A.1"
+   ],
+   "brief": "Lay 100 radish seeds on a 10x10 grid on damp towel; count sprouted by tens and ones.",
+   "image_idea": "10x10 grid with sprouted and unsprouted seeds colored, count 87",
+   "file": "lessons/k-2/k2-05-one-hundred-seeds.md"
+  },
+  {
+   "id": "k2-06",
+   "slug": "which-way-is-up",
+   "title": "Which Way Is Up?",
+   "band": "k-2",
+   "topic": "structure",
+   "phase": "plant",
+   "minutes": 30,
+   "grow_days": 5,
+   "standards": [
+    "1-LS1-1"
+   ],
+   "brief": "Peas/beans placed pointing up, down, sideways against clear cup wall; roots always turn down, shoots up.",
+   "image_idea": "Clear cup with four seeds in different orientations, roots all bending down",
+   "file": "lessons/k-2/k2-06-which-way-is-up.md"
+  },
+  {
+   "id": "k2-07",
+   "slug": "four-cups-four-guesses",
+   "title": "Four Cups, Four Guesses",
+   "band": "k-2",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 35,
+   "grow_days": 8,
+   "standards": [
+    "2-LS2-1",
+    "K-LS1-1"
+   ],
+   "brief": "Four cups of radish: light+water, light only, water only, neither. Fair test language. Start after germination.",
+   "image_idea": "Two by two grid of cups with sun/water icons and outcomes",
+   "file": "lessons/k-2/k2-07-four-cups-four-guesses.md"
+  },
+  {
+   "id": "k2-08",
+   "slug": "how-much-water-is-just-right",
+   "title": "How Much Water Is Just Right?",
+   "band": "k-2",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 30,
+   "grow_days": 8,
+   "standards": [
+    "2-LS2-1",
+    "2.MD.D.10"
+   ],
+   "brief": "0, 1, 3, 8 spoonfuls a day in no-drain cups: too little, right, too much. Bar graph.",
+   "image_idea": "Row of four cups with spoon counts and plants thriving/drooping/soggy",
+   "file": "lessons/k-2/k2-08-how-much-water-is-just-right.md"
+  },
+  {
+   "id": "k2-09",
+   "slug": "turn-turn-turn",
+   "title": "Turn, Turn, Turn",
+   "band": "k-2",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 25,
+   "grow_days": 6,
+   "standards": [
+    "1-LS1-1",
+    "2-LS2-1"
+   ],
+   "brief": "Sprouts near window lean; draw arrow, turn the tray, watch re-bend.",
+   "image_idea": "Window at left, tray leaning, then rotated tray, curved arrow",
+   "file": "lessons/k-2/k2-09-turn-turn-turn.md"
+  },
+  {
+   "id": "k2-10",
+   "slug": "what-lets-the-light-through",
+   "title": "What Lets the Light Through?",
+   "band": "k-2",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 35,
+   "grow_days": 5,
+   "standards": [
+    "1-PS4-3"
+   ],
+   "brief": "Test clear, wax paper, foil/cardboard with flashlight; predict which lid grows the greenest sprouts; grow under each.",
+   "image_idea": "Three lids with light beams passing fully, partly, not at all",
+   "file": "lessons/k-2/k2-10-what-lets-the-light-through.md"
+  },
+  {
+   "id": "k2-11",
+   "slug": "drinking-stems",
+   "title": "Drinking Stems",
+   "band": "k-2",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 30,
+   "grow_days": 2,
+   "standards": [
+    "1-LS1-1"
+   ],
+   "brief": "Celery and cut pea shoots in colored water; color climbs tubes; cut across to see dots.",
+   "image_idea": "Celery stalk and pea shoot in blue water with inset cross-section dots",
+   "file": "lessons/k-2/k2-11-drinking-stems.md"
+  },
+  {
+   "id": "k2-12",
+   "slug": "measure-me",
+   "title": "Measure Me!",
+   "band": "k-2",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 30,
+   "grow_days": 8,
+   "standards": [
+    "2.MD.A.1",
+    "2.MD.D.9",
+    "K.MD.A.1"
+   ],
+   "brief": "Measure ten sprouts in centimeters from the soil line and build a line plot.",
+   "image_idea": "Ruler beside sprout from soil line, small line plot",
+   "file": "lessons/k-2/k2-12-measure-me.md"
+  },
+  {
+   "id": "k2-13",
+   "slug": "baby-leaves-grown-up-leaves",
+   "title": "Baby Leaves, Grown-Up Leaves",
+   "band": "k-2",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 30,
+   "grow_days": 14,
+   "standards": [
+    "1-LS3-1",
+    "1-LS1-1"
+   ],
+   "brief": "Seed leaves vs first true leaves in radish; look at shape differences; keep a few plants beyond harvest.",
+   "image_idea": "One radish seedling with seed leaves and true leaf labeled, zoom inset",
+   "file": "lessons/k-2/k2-13-baby-leaves-grown-up-leaves.md"
+  },
+  {
+   "id": "k2-14",
+   "slug": "same-family-not-twins",
+   "title": "Same Family, Not Twins",
+   "band": "k-2",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 30,
+   "grow_days": 1,
+   "standards": [
+    "1-LS3-1"
+   ],
+   "brief": "Compare ten radish seedlings from one packet: same pattern, small differences; compare to pea family.",
+   "image_idea": "Row of six radish seedlings with small differences and one pea outlier",
+   "file": "lessons/k-2/k2-14-same-family-not-twins.md"
+  },
+  {
+   "id": "k2-15",
+   "slug": "build-a-mini-greenhouse",
+   "title": "Build a Mini Greenhouse",
+   "band": "k-2",
+   "topic": "engineering",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 7,
+   "standards": [
+    "K-2-ETS1-1",
+    "K-2-ETS1-2",
+    "K-2-ETS1-3"
+   ],
+   "brief": "Use recycled clear containers to make a cover that keeps seeds moist; test against uncovered with thermometer/touch.",
+   "image_idea": "Clear container dome over tray with water droplets, uncovered dry tray beside",
+   "file": "lessons/k-2/k2-15-build-a-mini-greenhouse.md"
+  },
+  {
+   "id": "k2-16",
+   "slug": "the-gentle-rain-machine",
+   "title": "The Gentle Rain Machine",
+   "band": "k-2",
+   "topic": "engineering",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 1,
+   "standards": [
+    "K-2-ETS1-2",
+    "K-2-ETS1-3"
+   ],
+   "brief": "Design a bottle/cup sprinkler by poking different numbers/sizes of holes; test on dry sand so seeds stay put.",
+   "image_idea": "Three bottle caps with different holes and drop patterns",
+   "file": "lessons/k-2/k2-16-the-gentle-rain-machine.md"
+  },
+  {
+   "id": "k2-17",
+   "slug": "leaf-paint",
+   "title": "Leaf Paint",
+   "band": "k-2",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 40,
+   "grow_days": 4,
+   "standards": [
+    "2-PS1-1",
+    "1-LS1-1"
+   ],
+   "brief": "Rub greens, beet, red cabbage, turmeric on paper; make a color chart; put half under foil in sun to see fading.",
+   "image_idea": "Color swatches from leaves with half covered by foil strip",
+   "file": "lessons/k-2/k2-17-leaf-paint.md"
+  },
+  {
+   "id": "k2-18",
+   "slug": "can-it-change-back",
+   "title": "Can It Change Back?",
+   "band": "k-2",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 35,
+   "grow_days": 1,
+   "standards": [
+    "2-PS1-4"
+   ],
+   "brief": "Ice melts and refreezes; frozen or heated greens never turn back to crisp. Teacher does heating.",
+   "image_idea": "Two-way arrow ice-water, one-way arrow crisp to wilted greens",
+   "file": "lessons/k-2/k2-18-can-it-change-back.md"
+  },
+  {
+   "id": "k2-19",
+   "slug": "what-part-do-we-eat",
+   "title": "What Part Do We Eat?",
+   "band": "k-2",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 35,
+   "grow_days": 1,
+   "standards": [
+    "K-LS1-1",
+    "1-LS1-1"
+   ],
+   "brief": "Sort vegetables into root, stem, leaf, flower, seed; microgreens = stem + leaves. Tasting optional.",
+   "image_idea": "Whole plant diagram with foods lined to each part",
+   "file": "lessons/k-2/k2-19-what-part-do-we-eat.md"
+  },
+  {
+   "id": "k2-20",
+   "slug": "our-favorite-greens-graph",
+   "title": "Our Favorite Greens Graph",
+   "band": "k-2",
+   "topic": "data",
+   "phase": "harvest",
+   "minutes": 35,
+   "grow_days": 1,
+   "standards": [
+    "2.MD.D.10",
+    "1.MD.C.4"
+   ],
+   "brief": "Vote by smell or taste (option) on three greens; make picture graph then bar graph; ask how many more.",
+   "image_idea": "Picture graph converting to bar graph",
+   "file": "lessons/k-2/k2-20-our-favorite-greens-graph.md"
+  },
+  {
+   "id": "k2-21",
+   "slug": "seeds-on-the-move",
+   "title": "Seeds on the Move",
+   "band": "k-2",
+   "topic": "seeds",
+   "phase": "harvest",
+   "minutes": 45,
+   "grow_days": 1,
+   "standards": [
+    "2-LS2-2"
+   ],
+   "brief": "Model seed travel: fan, water tub, fuzzy sock. Build a traveling seed from craft bits around a pea.",
+   "image_idea": "Three ways: wind parachute, floating, sticking to sock",
+   "file": "lessons/k-2/k2-21-seeds-on-the-move.md"
+  },
+  {
+   "id": "k2-22",
+   "slug": "rot-or-not",
+   "title": "Rot or Not?",
+   "band": "k-2",
+   "topic": "earth",
+   "phase": "harvest",
+   "minutes": 30,
+   "grow_days": 28,
+   "standards": [
+    "K-ESS3-3",
+    "2-PS1-1"
+   ],
+   "brief": "Bury used root mat, paper, foil, plastic in soil; dig up after 4 weeks; what should we compost?",
+   "image_idea": "Buried item grid before/after four weeks",
+   "file": "lessons/k-2/k2-22-rot-or-not.md"
+  },
+  {
+   "id": "35-01",
+   "slug": "the-fair-test-challenge",
+   "title": "The Fair Test Challenge",
+   "band": "3-5",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 45,
+   "grow_days": 5,
+   "standards": [
+    "3-5-ETS1-3",
+    "5-LS1-1"
+   ],
+   "brief": "Does soaking help pea seeds sprout sooner? 0, 4, 12 h soak. Name the changed, measured, and kept-same variables.",
+   "image_idea": "Three-lane setup with change/measure/keep same tags",
+   "file": "lessons/3-5/35-01-the-fair-test-challenge.md"
+  },
+  {
+   "id": "35-02",
+   "slug": "the-growing-media-face-off",
+   "title": "The Growing Media Face-Off",
+   "band": "3-5",
+   "topic": "water",
+   "phase": "ready",
+   "minutes": 45,
+   "grow_days": 10,
+   "standards": [
+    "3-5-ETS1-2",
+    "5-PS1-3"
+   ],
+   "brief": "Coir, potting mix, paper towel/hemp mat: measure water held (mL) and growth; decision matrix.",
+   "image_idea": "Three trays with mL held bars",
+   "file": "lessons/3-5/35-02-the-growing-media-face-off.md"
+  },
+  {
+   "id": "35-03",
+   "slug": "germination-rate-lab",
+   "title": "Germination Rate Lab",
+   "band": "3-5",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 45,
+   "grow_days": 5,
+   "standards": [
+    "3-5-ETS1-3",
+    "4.NF.C.6",
+    "3.MD.B.3"
+   ],
+   "brief": "50 seeds each of three species; fraction, decimal, percent (5th); compare to packet label.",
+   "image_idea": "Three seed grids with fractions and percent",
+   "file": "lessons/3-5/35-03-germination-rate-lab.md"
+  },
+  {
+   "id": "35-04",
+   "slug": "too-cold-to-sprout",
+   "title": "Too Cold to Sprout?",
+   "band": "3-5",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 40,
+   "grow_days": 7,
+   "standards": [
+    "3-LS4-3",
+    "3-ESS2-2",
+    "5-LS1-1"
+   ],
+   "brief": "Same seeds in fridge (dark), room (dark box), warm spot (dark box). Measure temperature. Season connection.",
+   "image_idea": "Three thermometers with seeds at different stages",
+   "file": "lessons/3-5/35-04-too-cold-to-sprout.md"
+  },
+  {
+   "id": "35-05",
+   "slug": "the-crowded-tray",
+   "title": "The Crowded Tray",
+   "band": "3-5",
+   "topic": "data",
+   "phase": "plant",
+   "minutes": 45,
+   "grow_days": 9,
+   "standards": [
+    "3-LS4-3",
+    "3.MD.B.3",
+    "5.NBT.B.7"
+   ],
+   "brief": "Seeding density 5,10,20,40 mL-equivalents or 25,50,100,200 seeds per cup; harvest mass per cup and per plant.",
+   "image_idea": "Four cups top view with increasing density, two-mini charts",
+   "file": "lessons/3-5/35-05-the-crowded-tray.md"
+  },
+  {
+   "id": "35-06",
+   "slug": "design-a-seed-spacer",
+   "title": "Design a Seed Spacer",
+   "band": "3-5",
+   "topic": "engineering",
+   "phase": "plant",
+   "minutes": 60,
+   "grow_days": 7,
+   "standards": [
+    "3-5-ETS1-1",
+    "3-5-ETS1-2",
+    "3-5-ETS1-3"
+   ],
+   "brief": "Engineer a tool (stencil, shaker, folded card) to sow evenly; measure evenness by counting squares.",
+   "image_idea": "Three prototypes with grid counts",
+   "file": "lessons/3-5/35-06-design-a-seed-spacer.md"
+  },
+  {
+   "id": "35-07",
+   "slug": "root-hairs-up-close",
+   "title": "Root Hairs Up Close",
+   "band": "3-5",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 40,
+   "grow_days": 4,
+   "standards": [
+    "4-LS1-1"
+   ],
+   "brief": "Radish on damp black paper/petri; count and draw root hairs, compare surface with string/pipe-cleaner model.",
+   "image_idea": "Zoomed root with hairs, hand lens",
+   "file": "lessons/3-5/35-07-root-hairs-up-close.md"
+  },
+  {
+   "id": "35-08",
+   "slug": "same-seeds-different-homes",
+   "title": "Same Seeds, Different Homes",
+   "band": "3-5",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 8,
+   "standards": [
+    "3-LS3-2"
+   ],
+   "brief": "Same packet grown light vs dark: height and color; move one back to light. Traits influenced by environment.",
+   "image_idea": "Two trays: tall yellow and short green with rulers",
+   "file": "lessons/3-5/35-08-same-seeds-different-homes.md"
+  },
+  {
+   "id": "35-09",
+   "slug": "the-pea-shoot-maze",
+   "title": "The Pea Shoot Maze",
+   "band": "3-5",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 14,
+   "standards": [
+    "4-LS1-1",
+    "3-5-ETS1-2"
+   ],
+   "brief": "Shoebox maze with one light hole; pea shoot winds around baffles. Compare one with no baffles.",
+   "image_idea": "Cut-away shoebox with pea path winding to hole",
+   "file": "lessons/3-5/35-09-the-pea-shoot-maze.md"
+  },
+  {
+   "id": "35-10",
+   "slug": "how-far-from-the-lamp",
+   "title": "How Far From the Lamp?",
+   "band": "3-5",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 8,
+   "standards": [
+    "4-PS3-2",
+    "3-5-ETS1-3"
+   ],
+   "brief": "Trays at 10, 20, 40 cm from an LED; height, color, and light patch size measured on graph paper.",
+   "image_idea": "Lamp with light cone spreading over three distances",
+   "file": "lessons/3-5/35-10-how-far-from-the-lamp.md"
+  },
+  {
+   "id": "35-11",
+   "slug": "wicking-wonders",
+   "title": "Wicking Wonders",
+   "band": "3-5",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 7,
+   "standards": [
+    "5-PS1-1",
+    "3-5-ETS1-2"
+   ],
+   "brief": "Capillary action with strips of cotton, paper, plastic; build a self-watering tray.",
+   "image_idea": "Reservoir with wick climbing to tray, arrows",
+   "file": "lessons/3-5/35-11-wicking-wonders.md"
+  },
+  {
+   "id": "35-12",
+   "slug": "salty-seeds",
+   "title": "Salty Seeds",
+   "band": "3-5",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 6,
+   "standards": [
+    "5-ESS3-1",
+    "4-ESS3-2"
+   ],
+   "brief": "0, 1/4, 1/2, 1 tsp salt per cup; radish germination; road salt story.",
+   "image_idea": "Four petri dishes with salt levels and sprouts decreasing",
+   "file": "lessons/3-5/35-12-salty-seeds.md"
+  },
+  {
+   "id": "35-13",
+   "slug": "growth-curves",
+   "title": "Growth Curves",
+   "band": "3-5",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 40,
+   "grow_days": 10,
+   "standards": [
+    "5.G.A.2",
+    "4.MD.A.1",
+    "3-LS1-1"
+   ],
+   "brief": "Measure mean height of 5 tagged sprouts daily and plot line graph; describe slow-fast-slow.",
+   "image_idea": "Line graph with sprout icons along the curve",
+   "file": "lessons/3-5/35-13-growth-curves.md"
+  },
+  {
+   "id": "35-14",
+   "slug": "the-typical-sprout",
+   "title": "The Typical Sprout",
+   "band": "3-5",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 40,
+   "grow_days": 1,
+   "standards": [
+    "4.MD.B.4",
+    "5.MD.B.2"
+   ],
+   "brief": "Measure 20 sprouts to nearest 1/8 or 1/4 inch or 0.5 cm; line plot; find middle, most common, outlier; fair share mean in grade 5.",
+   "image_idea": "Line plot of heights with x marks, middle flagged",
+   "file": "lessons/3-5/35-14-the-typical-sprout.md"
+  },
+  {
+   "id": "35-15",
+   "slug": "seed-to-seed",
+   "title": "Seed to Seed",
+   "band": "3-5",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 45,
+   "standards": [
+    "3-LS1-1"
+   ],
+   "brief": "Life cycle: microgreen is a baby stage; grow on three radishes to flower (optional) and diagram; compare to pea and to a butterfly.",
+   "image_idea": "Circular life cycle radish with microgreen harvest point flagged",
+   "file": "lessons/3-5/35-15-seed-to-seed.md"
+  },
+  {
+   "id": "35-16",
+   "slug": "where-does-the-stuff-come-from",
+   "title": "Where Does the Stuff Come From?",
+   "band": "3-5",
+   "topic": "earth",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 12,
+   "standards": [
+    "5-LS1-1",
+    "5-LS2-1"
+   ],
+   "brief": "Weigh dry coir before and after (dry), and dried plants; van Helmont. Mass mainly from air and water. Honest caveat: microgreens draw much of early dry mass from seed; fresh mass gain is mostly water; full claim supported by van Helmont data.",
+   "image_idea": "Balance with coir before/after and plant pile, arrows CO2 + water",
+   "file": "lessons/3-5/35-16-where-does-the-stuff-come-from.md"
+  },
+  {
+   "id": "35-17",
+   "slug": "color-change-juice",
+   "title": "Color-Change Juice",
+   "band": "3-5",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "5-PS1-3",
+    "5-PS1-4"
+   ],
+   "brief": "Red cabbage microgreens (or cabbage) indicator on vinegar, water, baking soda.",
+   "image_idea": "Five cups from pink to green-yellow with labels",
+   "file": "lessons/3-5/35-17-color-change-juice.md"
+  },
+  {
+   "id": "35-18",
+   "slug": "hidden-colors",
+   "title": "Hidden Colors",
+   "band": "3-5",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "5-PS1-3",
+    "4-LS1-1"
+   ],
+   "brief": "Coffee-filter chromatography; teacher handles rubbing alcohol; green has yellow hiding.",
+   "image_idea": "Filter strip with bands and jar",
+   "file": "lessons/3-5/35-18-hidden-colors.md"
+  },
+  {
+   "id": "35-19",
+   "slug": "sun-to-supper",
+   "title": "Sun to Supper",
+   "band": "3-5",
+   "topic": "light",
+   "phase": "harvest",
+   "minutes": 40,
+   "grow_days": 1,
+   "standards": [
+    "5-PS3-1",
+    "5-LS2-1"
+   ],
+   "brief": "Trace energy: sun, leaf, eater, motion; build a chain and role-play tokens with heat loss.",
+   "image_idea": "Energy chain arrows sun to plant to child to motion with heat",
+   "file": "lessons/3-5/35-19-sun-to-supper.md"
+  },
+  {
+   "id": "35-20",
+   "slug": "mold-or-root-hair",
+   "title": "Mold or Root Hair?",
+   "band": "3-5",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 40,
+   "grow_days": 5,
+   "standards": [
+    "3-5-ETS1-3",
+    "4-LS1-1"
+   ],
+   "brief": "Detective cards + sealed bag comparison; decide with evidence tests (rinse, location, pattern); when in doubt throw it out.",
+   "image_idea": "Side by side fuzzy root vs web mold on stem",
+   "file": "lessons/3-5/35-20-mold-or-root-hair.md"
+  },
+  {
+   "id": "35-21",
+   "slug": "label-detectives",
+   "title": "Label Detectives",
+   "band": "3-5",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 45,
+   "grow_days": 1,
+   "standards": [
+    "5-PS3-1",
+    "5.NBT.A.3"
+   ],
+   "brief": "Compare sprout, microgreen, baby, mature greens; use FoodData Central tables per 100 g vs per serving.",
+   "image_idea": "Four growth stages sprout, micro, baby, mature",
+   "file": "lessons/3-5/35-21-label-detectives.md"
+  },
+  {
+   "id": "35-22",
+   "slug": "space-salad",
+   "title": "Space Salad",
+   "band": "3-5",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 7,
+   "standards": [
+    "3-5-ETS1-1",
+    "5-ESS3-1"
+   ],
+   "brief": "Design a garden for a crew with limits on water, space, light; NASA Veggie; test a sealed mini grow bag 'plant pillow'.",
+   "image_idea": "Plant pillow with greens under magenta light",
+   "file": "lessons/3-5/35-22-space-salad.md"
+  },
+  {
+   "id": "35-23",
+   "slug": "the-skyscraper-farm",
+   "title": "The Skyscraper Farm",
+   "band": "3-5",
+   "topic": "engineering",
+   "phase": "beyond",
+   "minutes": 60,
+   "grow_days": 1,
+   "standards": [
+    "3-5-ETS1-1",
+    "3-5-ETS1-2",
+    "4-PS3-4"
+   ],
+   "brief": "Cardboard shelf model: hold 3 trays, light reaches each, load test with books.",
+   "image_idea": "Three-level rack with lights",
+   "file": "lessons/3-5/35-23-the-skyscraper-farm.md"
+  },
+  {
+   "id": "35-24",
+   "slug": "the-water-budget",
+   "title": "The Water Budget",
+   "band": "3-5",
+   "topic": "earth",
+   "phase": "beyond",
+   "minutes": 45,
+   "grow_days": 7,
+   "standards": [
+    "5-ESS2-2",
+    "4.MD.A.2"
+   ],
+   "brief": "Measure mL added daily, weigh tray, covered vs uncovered; total and per gram; compare with a tap left on.",
+   "image_idea": "Bar graph with drops per day and tray on scale",
+   "file": "lessons/3-5/35-24-the-water-budget.md"
+  },
+  {
+   "id": "68-01",
+   "slug": "seeds-breathe-too",
+   "title": "Seeds Breathe, Too",
+   "band": "6-8",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 50,
+   "grow_days": 2,
+   "standards": [
+    "MS-LS1-7",
+    "MS-LS2-3"
+   ],
+   "brief": "Germinating vs dry vs boiled peas with bromothymol blue in sealed jars; CO2 turns it yellow. Never blow/suck; no straw.",
+   "image_idea": "Three jars with indicator blue/green/yellow",
+   "file": "lessons/6-8/68-01-seeds-breathe-too.md"
+  },
+  {
+   "id": "68-02",
+   "slug": "the-drinking-seed",
+   "title": "The Drinking Seed",
+   "band": "6-8",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-PS1-4",
+    "MS-LS1-3",
+    "7.RP.A.3"
+   ],
+   "brief": "Imbibition: mass of 20 peas at 0, 0.5, 1, 2, 4, 24 h; percent change graph; boiled (dead) seeds also imbibe, so it's physical.",
+   "image_idea": "Curve of % mass gain over time with pea icons swelling",
+   "file": "lessons/6-8/68-02-the-drinking-seed.md"
+  },
+  {
+   "id": "68-03",
+   "slug": "chemical-neighbors",
+   "title": "Chemical Neighbors",
+   "band": "6-8",
+   "topic": "seeds",
+   "phase": "plant",
+   "minutes": 50,
+   "grow_days": 5,
+   "standards": [
+    "MS-LS2-2",
+    "MS-LS2-1"
+   ],
+   "brief": "Allelopathy bioassay with sunflower leaf/shoot or hull extract dilutions on radish/mustard germination; mixed results OK.",
+   "image_idea": "Dilution series of dishes 0,25,50,100%",
+   "file": "lessons/6-8/68-03-chemical-neighbors.md"
+  },
+  {
+   "id": "68-04",
+   "slug": "scale-it-up",
+   "title": "Scale It Up",
+   "band": "6-8",
+   "topic": "data",
+   "phase": "plant",
+   "minutes": 45,
+   "grow_days": 1,
+   "standards": [
+    "7.RP.A.1",
+    "7.RP.A.2",
+    "MS-ETS1-1"
+   ],
+   "brief": "Seeding rate ratios: cup to 10x20 tray to farm; cost per tray, unit price, break-even simple.",
+   "image_idea": "Scale figure cup-tray-rack with proportional table",
+   "file": "lessons/6-8/68-04-scale-it-up.md"
+  },
+  {
+   "id": "68-05",
+   "slug": "pack-it-in-quadrat-sampling",
+   "title": "Pack It In: Quadrat Sampling",
+   "band": "6-8",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "7.SP.A.1",
+    "7.SP.A.2",
+    "MS-LS2-1"
+   ],
+   "brief": "Random 2x2 cm quadrats, estimate total plants; compare sample sizes with full count.",
+   "image_idea": "Tray top view with random squares and counts",
+   "file": "lessons/6-8/68-05-pack-it-in-quadrat-sampling.md"
+  },
+  {
+   "id": "68-06",
+   "slug": "cells-under-stain",
+   "title": "Cells Under Stain",
+   "band": "6-8",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-LS1-1",
+    "MS-LS1-2"
+   ],
+   "brief": "Wet mount of radish hypocotyl peel or onion skin; stain with iodine or methylene blue; label wall, nucleus; estimate size.",
+   "image_idea": "Microscope field circle with stained cells labeled",
+   "file": "lessons/6-8/68-06-cells-under-stain.md"
+  },
+  {
+   "id": "68-07",
+   "slug": "leaf-pores",
+   "title": "Leaf Pores",
+   "band": "6-8",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-LS1-3",
+    "MS-LS1-2"
+   ],
+   "brief": "Nail polish impression of sunflower/pea leaf; count stomata; density per mm2; upper vs lower.",
+   "image_idea": "Stomata impression field with open/closed inset",
+   "file": "lessons/6-8/68-07-leaf-pores.md"
+  },
+  {
+   "id": "68-08",
+   "slug": "floating-leaf-disks",
+   "title": "Floating Leaf Disks",
+   "band": "6-8",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 55,
+   "grow_days": 1,
+   "standards": [
+    "MS-LS1-6",
+    "MS-PS1-2"
+   ],
+   "brief": "Pea/sunflower/spinach leaf disks in bicarbonate; light vs dark; count floating per min; ET50.",
+   "image_idea": "Cups with sunk and floating disks and small curve",
+   "file": "lessons/6-8/68-08-floating-leaf-disks.md"
+  },
+  {
+   "id": "68-09",
+   "slug": "the-color-of-light",
+   "title": "The Color of Light",
+   "band": "6-8",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 9,
+   "standards": [
+    "MS-LS1-5",
+    "MS-PS4-2"
+   ],
+   "brief": "Red, blue, white LED or filters; heights; MSU data; equal brightness caveat.",
+   "image_idea": "Three trays under red, blue, white with relative heights",
+   "file": "lessons/6-8/68-09-the-color-of-light.md"
+  },
+  {
+   "id": "68-10",
+   "slug": "how-long-is-enough",
+   "title": "How Long Is Enough?",
+   "band": "6-8",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 9,
+   "standards": [
+    "MS-LS1-5",
+    "6.SP.B.5"
+   ],
+   "brief": "8, 16, 24 h photoperiod with timer; fresh mass, height; DLI idea as rate x time.",
+   "image_idea": "Three clock faces with trays and light bar lengths",
+   "file": "lessons/6-8/68-10-how-long-is-enough.md"
+  },
+  {
+   "id": "68-11",
+   "slug": "the-transpiration-trap",
+   "title": "The Transpiration Trap",
+   "band": "6-8",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 2,
+   "standards": [
+    "MS-ESS2-4",
+    "MS-LS1-3"
+   ],
+   "brief": "Tray on scale, bagged vs unbagged, fan vs still; mass lost; water cycle.",
+   "image_idea": "Bagged tray with droplets, scale reading, arrows",
+   "file": "lessons/6-8/68-11-the-transpiration-trap.md"
+  },
+  {
+   "id": "68-12",
+   "slug": "acid-rain-tray",
+   "title": "Acid Rain Tray",
+   "band": "6-8",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 8,
+   "standards": [
+    "MS-LS1-5",
+    "MS-ESS3-3"
+   ],
+   "brief": "Water at pH ~3,4,5.5,7,9 with vinegar/baking soda; test strips; note vinegar's acetate confounds.",
+   "image_idea": "pH scale strip with trays under each",
+   "file": "lessons/6-8/68-12-acid-rain-tray.md"
+  },
+  {
+   "id": "68-13",
+   "slug": "feed-me-or-leave-me",
+   "title": "Feed Me or Leave Me?",
+   "band": "6-8",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 11,
+   "standards": [
+    "MS-LS1-5",
+    "MS-LS2-1"
+   ],
+   "brief": "Plain water vs half vs full strength fertilizer from true-leaf stage; seed reserves run out; extensions disagree - evaluate sources.",
+   "image_idea": "Mass bars and seed reserve gauge depleting",
+   "file": "lessons/6-8/68-13-feed-me-or-leave-me.md"
+  },
+  {
+   "id": "68-14",
+   "slug": "purple-power",
+   "title": "Purple Power",
+   "band": "6-8",
+   "topic": "chemistry",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 8,
+   "standards": [
+    "MS-LS1-5",
+    "MS-PS4-2"
+   ],
+   "brief": "Anthocyanin more in bright light; red cabbage/ red radish under bright vs dim; phone photo RGB measurement.",
+   "image_idea": "Bright vs dim seedlings with RGB bars",
+   "file": "lessons/6-8/68-14-purple-power.md"
+  },
+  {
+   "id": "68-15",
+   "slug": "big-seed-big-start",
+   "title": "Big Seed, Big Start?",
+   "band": "6-8",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 50,
+   "grow_days": 8,
+   "standards": [
+    "8.SP.A.1",
+    "8.SP.A.2",
+    "MS-LS1-5"
+   ],
+   "brief": "Weigh individual sunflower/pea seeds, track, scatter plot mass vs height day 8; line of fit; correlation not cause.",
+   "image_idea": "Scatter plot with line of fit",
+   "file": "lessons/6-8/68-15-big-seed-big-start.md"
+  },
+  {
+   "id": "68-16",
+   "slug": "one-species-six-vegetables",
+   "title": "One Species, Six Vegetables",
+   "band": "6-8",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 45,
+   "grow_days": 10,
+   "standards": [
+    "MS-LS4-5",
+    "MS-LS4-4"
+   ],
+   "brief": "Grow kale, broccoli, cabbage, kohlrabi microgreens; look nearly identical; Brassica oleracea artificial selection.",
+   "image_idea": "Center wild cabbage with six descendants",
+   "file": "lessons/6-8/68-16-one-species-six-vegetables.md"
+  },
+  {
+   "id": "68-17",
+   "slug": "the-smart-sprinkler",
+   "title": "The Smart Sprinkler",
+   "band": "6-8",
+   "topic": "engineering",
+   "phase": "grow",
+   "minutes": 90,
+   "grow_days": 7,
+   "standards": [
+    "MS-ETS1-2",
+    "MS-ETS1-4",
+    "MS-PS4-3"
+   ],
+   "brief": "micro:bit moisture sensor + pump/ LED alert; calibrate dry/wet; threshold; pseudo-code.",
+   "image_idea": "Wiring block diagram sensor-microbit-pump-tray with loop",
+   "file": "lessons/6-8/68-17-the-smart-sprinkler.md"
+  },
+  {
+   "id": "68-18",
+   "slug": "stop-the-rot",
+   "title": "Stop the Rot",
+   "band": "6-8",
+   "topic": "engineering",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 8,
+   "standards": [
+    "MS-ETS1-1",
+    "MS-ETS1-3",
+    "MS-LS2-4"
+   ],
+   "brief": "Damping-off: test airflow designs with small fan, vents; humidity measure; criteria/constraints. Keep sealed discard rules.",
+   "image_idea": "Tray cross-section with airflow arrows, humid vs vented",
+   "file": "lessons/6-8/68-18-stop-the-rot.md"
+  },
+  {
+   "id": "68-19",
+   "slug": "foaming-enzymes",
+   "title": "Foaming Enzymes",
+   "band": "6-8",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-PS1-2",
+    "MS-LS1-7"
+   ],
+   "brief": "Catalase in radish/pea seedlings + 3% peroxide + dish soap; foam height; raw vs boiled tissue.",
+   "image_idea": "Graduated cylinders with foam heights",
+   "file": "lessons/6-8/68-19-foaming-enzymes.md"
+  },
+  {
+   "id": "68-20",
+   "slug": "break-the-contamination-chain",
+   "title": "Break the Contamination Chain",
+   "band": "6-8",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-LS1-5",
+    "MS-ETS1-2"
+   ],
+   "brief": "Glitter/UV powder/cornstarch simulation of pathogens from seed to salad; find control points; no culturing.",
+   "image_idea": "Chain links seed-water-hands-tools-storage with control points",
+   "file": "lessons/6-8/68-20-break-the-contamination-chain.md"
+  },
+  {
+   "id": "68-21",
+   "slug": "per-gram-or-per-bite",
+   "title": "Per Gram or Per Bite?",
+   "band": "6-8",
+   "topic": "food",
+   "phase": "harvest",
+   "minutes": 45,
+   "grow_days": 1,
+   "standards": [
+    "6.RP.A.3",
+    "MS-LS1-7"
+   ],
+   "brief": "Nutrient density per 100 g vs realistic serving using Xiao vitamin C range and FoodData; proportional reasoning.",
+   "image_idea": "Two-panel bars per 100 g vs per serving",
+   "file": "lessons/6-8/68-21-per-gram-or-per-bite.md"
+  },
+  {
+   "id": "68-22",
+   "slug": "food-miles-food-truths",
+   "title": "Food Miles, Food Truths",
+   "band": "6-8",
+   "topic": "earth",
+   "phase": "beyond",
+   "minutes": 50,
+   "grow_days": 1,
+   "standards": [
+    "MS-ESS3-4",
+    "MS-ESS3-3"
+   ],
+   "brief": "Claims: local always greener? OWID data 6% transport; classroom tray electricity; argue from evidence.",
+   "image_idea": "Stacked bar of food emissions with transport slice",
+   "file": "lessons/6-8/68-22-food-miles-food-truths.md"
+  },
+  {
+   "id": "hs-01",
+   "slug": "germination-on-the-clock",
+   "title": "Germination on the Clock",
+   "band": "9-12",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 60,
+   "grow_days": 5,
+   "standards": [
+    "HS-LS1-3",
+    "HSF-IF.B.6"
+   ],
+   "brief": "Germination rate vs temperature; 5 temps; T50, 1/T50 vs T, base temperature extrapolation, Q10.",
+   "image_idea": "Rate vs temperature line crossing x-axis at base temp",
+   "file": "lessons/9-12/hs-01-germination-on-the-clock.md"
+  },
+  {
+   "id": "hs-02",
+   "slug": "prime-time",
+   "title": "Prime Time",
+   "band": "9-12",
+   "topic": "seeds",
+   "phase": "ready",
+   "minutes": 60,
+   "grow_days": 4,
+   "standards": [
+    "HS-LS1-3",
+    "HSS-IC.B.5"
+   ],
+   "brief": "Hydropriming radish/sunflower: 0, 6, 12 h then dry back; cumulative germination curves; T50 interpolation; randomization test.",
+   "image_idea": "Cumulative germination curves primed vs control",
+   "file": "lessons/9-12/hs-02-prime-time.md"
+  },
+  {
+   "id": "hs-03",
+   "slug": "design-it-like-a-statistician",
+   "title": "Design It Like a Statistician",
+   "band": "9-12",
+   "topic": "data",
+   "phase": "plant",
+   "minutes": 60,
+   "grow_days": 9,
+   "standards": [
+    "HSS-IC.B.3",
+    "HSS-IC.B.5",
+    "HS-LS1-5"
+   ],
+   "brief": "Randomized block design on a light shelf, three seeding rates; ANOVA or simulation; pseudoreplication warning.",
+   "image_idea": "Shelf plan with 4 blocks x 3 treatments",
+   "file": "lessons/9-12/hs-03-design-it-like-a-statistician.md"
+  },
+  {
+   "id": "hs-04",
+   "slug": "purple-or-green",
+   "title": "Purple or Green?",
+   "band": "9-12",
+   "topic": "structure",
+   "phase": "plant",
+   "minutes": 60,
+   "grow_days": 7,
+   "standards": [
+    "HS-LS3-3",
+    "HS-LS3-2"
+   ],
+   "brief": "Fast Plants F2 seedling stem color; chi-square against 3:1. Practice first with Mendel's F2 flower data (705:224, chi-square about 0.39), then own tray.",
+   "image_idea": "F2 tray with purple and green stems plus Punnett square",
+   "file": "lessons/9-12/hs-04-purple-or-green.md"
+  },
+  {
+   "id": "hs-05",
+   "slug": "roots-by-the-numbers",
+   "title": "Roots by the Numbers",
+   "band": "9-12",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 2,
+   "standards": [
+    "HS-LS1-3",
+    "HS-LS1-2"
+   ],
+   "brief": "Gravitropism time-lapse of radish roots rotated 90 deg; ImageJ angle; curve rate; decapped root option.",
+   "image_idea": "Root angle sequence with protractor arcs over time",
+   "file": "lessons/9-12/hs-05-roots-by-the-numbers.md"
+  },
+  {
+   "id": "hs-06",
+   "slug": "dividing-lines",
+   "title": "Dividing Lines",
+   "band": "9-12",
+   "topic": "structure",
+   "phase": "grow",
+   "minutes": 75,
+   "grow_days": 1,
+   "standards": [
+    "HS-LS1-4"
+   ],
+   "brief": "Root tip squash/prepared slides; mitotic index by zone; estimate time in phases.",
+   "image_idea": "Root tip zones with phase cells labeled",
+   "file": "lessons/9-12/hs-06-dividing-lines.md"
+  },
+  {
+   "id": "hs-07",
+   "slug": "light-budget",
+   "title": "Light Budget",
+   "band": "9-12",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 9,
+   "standards": [
+    "HS-LS1-5",
+    "HS-PS4-4"
+   ],
+   "brief": "Phone lux to PPFD to DLI; map a shelf; growth vs DLI; saturation.",
+   "image_idea": "Shelf light map heat grid and DLI formula",
+   "file": "lessons/9-12/hs-07-light-budget.md"
+  },
+  {
+   "id": "hs-08",
+   "slug": "reading-the-shade",
+   "title": "Reading the Shade",
+   "band": "9-12",
+   "topic": "light",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 8,
+   "standards": [
+    "HS-PS4-4",
+    "HS-LS1-3"
+   ],
+   "brief": "Red:far-red; far-red LED or leaf filter; hypocotyl length; phytochrome toggles; safety on IR.",
+   "image_idea": "Pr/Pfr switch with sun vs shade seedlings",
+   "file": "lessons/9-12/hs-08-reading-the-shade.md"
+  },
+  {
+   "id": "hs-09",
+   "slug": "pulling-water-uphill",
+   "title": "Pulling Water Uphill",
+   "band": "9-12",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 6,
+   "standards": [
+    "HS-LS1-3",
+    "HS-PS1-7"
+   ],
+   "brief": "Salt dose-response 0,25,50,100,150,200 mM NaCl; osmotic potential psi=-iCRT; EC50.",
+   "image_idea": "Dose-response curve with psi axis",
+   "file": "lessons/9-12/hs-09-pulling-water-uphill.md"
+  },
+  {
+   "id": "hs-10",
+   "slug": "mixing-molecules-for-roots",
+   "title": "Mixing Molecules for Roots",
+   "band": "9-12",
+   "topic": "water",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 10,
+   "standards": [
+    "HS-PS1-7",
+    "HSN-Q.A.1"
+   ],
+   "brief": "Hydroponic nutrient math: ppm N, molarity, dilution, EC; 0,50,100,200 ppm N trial.",
+   "image_idea": "Dilution diagram stock to tank to tray with ppm",
+   "file": "lessons/9-12/hs-10-mixing-molecules-for-roots.md"
+  },
+  {
+   "id": "hs-11",
+   "slug": "modeling-the-curve",
+   "title": "Modeling the Curve",
+   "band": "9-12",
+   "topic": "data",
+   "phase": "grow",
+   "minutes": 60,
+   "grow_days": 12,
+   "standards": [
+    "HSF-LE.A.1",
+    "HSF-IF.C.7",
+    "HSS-ID.B.6"
+   ],
+   "brief": "Linear vs exponential vs logistic fit to height data; residuals; meaning of parameters; spreadsheet/Python.",
+   "image_idea": "Data with logistic curve K, midpoint marked, residual strip",
+   "file": "lessons/9-12/hs-11-modeling-the-curve.md"
+  },
+  {
+   "id": "hs-12",
+   "slug": "teach-a-computer-to-see-green",
+   "title": "Teach a Computer to See Green",
+   "band": "9-12",
+   "topic": "engineering",
+   "phase": "grow",
+   "minutes": 90,
+   "grow_days": 7,
+   "standards": [
+    "HS-ETS1-4",
+    "HSN-Q.A.3"
+   ],
+   "brief": "Python threshold (excess green) canopy cover from photos; include short tested code; calibration & error.",
+   "image_idea": "Photo to mask pipeline with percent cover",
+   "file": "lessons/9-12/hs-12-teach-a-computer-to-see-green.md"
+  },
+  {
+   "id": "hs-13",
+   "slug": "spool-the-genome",
+   "title": "Spool the Genome",
+   "band": "9-12",
+   "topic": "structure",
+   "phase": "harvest",
+   "minutes": 60,
+   "grow_days": 1,
+   "standards": [
+    "HS-LS1-1"
+   ],
+   "brief": "DNA extraction from 5 g microgreens; yield comparison; precipitated stuff includes RNA/protein; polyploid strawberry comparison.",
+   "image_idea": "Tube layers with DNA strands at interface",
+   "file": "lessons/9-12/hs-13-spool-the-genome.md"
+  },
+  {
+   "id": "hs-14",
+   "slug": "chasing-vitamin-c",
+   "title": "Chasing Vitamin C",
+   "band": "9-12",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 75,
+   "grow_days": 3,
+   "standards": [
+    "HS-PS1-7",
+    "HS-PS1-5"
+   ],
+   "brief": "Iodine titration with standard; mg/100 g; storage day 0, 1, 3; compare with Xiao range.",
+   "image_idea": "Titration setup and bar over storage days",
+   "file": "lessons/9-12/hs-14-chasing-vitamin-c.md"
+  },
+  {
+   "id": "hs-15",
+   "slug": "beer-lambert-and-chlorophyll",
+   "title": "Beer, Lambert, and Chlorophyll",
+   "band": "9-12",
+   "topic": "chemistry",
+   "phase": "harvest",
+   "minutes": 75,
+   "grow_days": 1,
+   "standards": [
+    "HS-PS4-4",
+    "HS-LS1-5"
+   ],
+   "brief": "Extract chlorophyll in ethanol; dilution series; absorbance phone or spectrophotometer; A=εlc; light vs shade trays.",
+   "image_idea": "Cuvettes dilution with straight line graph",
+   "file": "lessons/9-12/hs-15-beer-lambert-and-chlorophyll.md"
+  },
+  {
+   "id": "hs-16",
+   "slug": "watts-per-bite",
+   "title": "Watts Per Bite",
+   "band": "9-12",
+   "topic": "engineering",
+   "phase": "beyond",
+   "minutes": 60,
+   "grow_days": 9,
+   "standards": [
+    "HS-PS3-3",
+    "HS-ETS1-3",
+    "HS-ESS3-2"
+   ],
+   "brief": "Plug-in watt meter: kWh per kg; compare to published; redesign light; Barbosa.",
+   "image_idea": "Energy flow kWh in to grams out with loss",
+   "file": "lessons/9-12/hs-16-watts-per-bite.md"
+  },
+  {
+   "id": "hs-17",
+   "slug": "are-they-really-40-times-better",
+   "title": "Are They Really 40 Times Better?",
+   "band": "9-12",
+   "topic": "food",
+   "phase": "beyond",
+   "minutes": 60,
+   "grow_days": 1,
+   "standards": [
+    "HSS-IC.B.6",
+    "HS-ETS1-3"
+   ],
+   "brief": "Media claims vs Xiao 2012; reading an abstract; comparisons, sample size n, commercial samples, water content; FDA sprouts.",
+   "image_idea": "Headline vs evidence magnifier with range bars",
+   "file": "lessons/9-12/hs-17-are-they-really-40-times-better.md"
+  },
+  {
+   "id": "hs-18",
+   "slug": "the-whole-tray-footprint",
+   "title": "The Whole-Tray Footprint",
+   "band": "9-12",
+   "topic": "earth",
+   "phase": "beyond",
+   "minutes": 90,
+   "grow_days": 10,
+   "standards": [
+    "HS-ESS3-4",
+    "HS-LS2-7",
+    "HS-ETS1-1"
+   ],
+   "brief": "Capstone life cycle inventory: seed, medium, water, electricity, tray, waste; functional unit; sensitivity; improvement proposal.",
+   "image_idea": "LCA system boundary flow diagram",
+   "file": "lessons/9-12/hs-18-the-whole-tray-footprint.md"
+  }
+ ]
+}

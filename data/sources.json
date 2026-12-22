@@ -1,0 +1,1181 @@
+{
+ "psu-guide": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "A Step-By-Step Guide for Growing Microgreens at Home",
+  "year": null,
+  "url": "https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home",
+  "level": "teacher",
+  "supports": "How to grow microgreens at home; harvest about 7-21 days after germination, cut just above the medium once cotyledons are open / first true leaves appear."
+ },
+ "psu-abcs": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "The ABCs of Microgreens",
+  "year": null,
+  "url": "https://extension.psu.edu/the-abcs-of-microgreens",
+  "level": "teacher",
+  "supports": "Seeding density logic: large seeds (pea, sunflower) about 2 seeds per square inch; small seeds up to about 12 per square inch."
+ },
+ "psu-growing": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "Growing Microgreens",
+  "year": null,
+  "url": "https://extension.psu.edu/growing-microgreens",
+  "level": "teacher",
+  "supports": "Microgreens are harvested so soon that little or no fertilizer is needed; if feeding, about 50-100 ppm nitrogen is enough. Sow thickly."
+ },
+ "usu-grow": {
+  "org": "Utah State University Extension",
+  "author": null,
+  "title": "Grow Your Own Microgreens",
+  "year": null,
+  "url": "https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens",
+  "level": "teacher",
+  "supports": "10x20 tray seeding weights: pea ~150 g, radish ~42 g, sunflower ~48 g. Presoak pea ~6 h, sunflower ~12 h. Covered dark phase: ~3 days pea/sunflower, 1-2 days radish. Harvest: pea 8-10, radish 8-12, sunflower 9-10 days. Weighted cover keeps roots growing down. Lights 18 h on / 6 h off."
+ },
+ "umd-grow": {
+  "org": "University of Maryland Extension",
+  "author": null,
+  "title": "Growing Microgreens and Baby Greens Indoors",
+  "year": null,
+  "url": "https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors",
+  "level": "teacher",
+  "supports": "A few days without light after germination lengthens stems and makes harvest easier. No fertilizer needed: seed reserves carry seedlings to harvest."
+ },
+ "uiuc-pdf": {
+  "org": "University of Illinois Extension",
+  "author": null,
+  "title": "Growing Microgreens (PDF)",
+  "year": null,
+  "url": "https://extension.illinois.edu/sites/default/files/growing_microgreens_1.pdf",
+  "level": "teacher",
+  "supports": "About 2-2.5 tablespoons of radish seed per standard 10x20 flat; harvest in about 1-3 weeks."
+ },
+ "umn-micro": {
+  "org": "University of Minnesota Extension",
+  "author": null,
+  "title": "Mini greens, mega benefits: Growing microgreens at home",
+  "year": null,
+  "url": "https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home",
+  "level": "teacher",
+  "supports": "General introduction to growing microgreens at home."
+ },
+ "uiuc-easy": {
+  "org": "University of Illinois Extension",
+  "author": null,
+  "title": "Small, but mighty microgreens are easy to grow indoors",
+  "year": null,
+  "url": "https://extension.illinois.edu/news-releases/small-mighty-microgreens-are-easy-grow-indoors",
+  "level": "teacher",
+  "supports": "General introduction: microgreens are easy to grow indoors."
+ },
+ "mdpi-fert": {
+  "org": "Horticulturae",
+  "author": "Li, T., Arthur, J. D., & Bi, G.",
+  "title": "Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate (corrected title)",
+  "year": 2023,
+  "url": "https://mdpi.com/2311-7524/9/11/1217",
+  "level": "advanced",
+  "supports": "Fertigation at 140 mg/L nitrogen was likely enough: higher rates gave similar shoot weights. A 2025 correction changed 'Six' to 'Five' because pea is not in the Brassicaceae family - a good example of science correcting itself."
+ },
+ "agris-fert": {
+  "org": "AGRIS / FAO",
+  "author": null,
+  "title": "Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species",
+  "year": null,
+  "url": "https://agris.fao.org/search/fr/records/675ac6390ce2cede71d10ffb",
+  "level": "advanced",
+  "supports": "A single post-emergence feed (20-20-20 at 100 mg/L N) raised fresh shoot weight and nutrient concentrations across ten species in one or both experiments."
+ },
+ "xiao-2012": {
+  "org": "Journal of Agricultural and Food Chemistry",
+  "author": "Xiao, Z., Lester, G. E., Luo, Y., & Wang, Q.",
+  "title": "Assessment of Vitamin and Carotenoid Concentrations of Emerging Food Products: Edible Microgreens",
+  "year": 2012,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22812633/",
+  "level": "advanced",
+  "supports": "Measured 25 commercially available microgreens. Total ascorbic acid 20.4-147.0 mg/100 g fresh weight; beta-carotene 0.6-12.1 mg/100 g; lutein/zeaxanthin 1.3-10.1 mg/100 g. Cotyledon leaves had higher nutrient densities than mature leaves in the USDA database."
+ },
+ "ars-punch": {
+  "org": "USDA Agricultural Research Service",
+  "author": null,
+  "title": "Specialty Greens Pack a Nutritional Punch",
+  "year": 2014,
+  "url": "https://www.ars.usda.gov/news-events/news/research-news/2014/specialty-greens-pack-a-nutritional-punch/",
+  "level": "teacher",
+  "supports": "Red cabbage microgreens had the highest vitamin C, cilantro the highest carotenoids, garnet amaranth the highest vitamin K and green daikon radish the highest vitamin E."
+ },
+ "turner-2020": {
+  "org": "Journal of Food Science (AGRIS record)",
+  "author": "Turner, E. R., Luo, Y., & Buchanan, R. L.",
+  "title": "Microgreen nutrition, food safety, and shelf life: A review",
+  "year": 2020,
+  "url": "https://agris.fao.org/search/en/records/65dfb0ed0f3e94b9e5db72f7",
+  "level": "advanced",
+  "supports": "As of the review, no outbreaks had been linked to microgreens but they had been the subject of seven recalls, so the potential to carry pathogens exists. After harvest they dehydrate, wilt, decay and lose nutrients quickly."
+ },
+ "cdc-under5": {
+  "org": "CDC",
+  "author": null,
+  "title": "Safer Food Choices for Children Under 5 Years Old",
+  "year": null,
+  "url": "https://www.cdc.gov/food-safety/foods/children-under-5.html",
+  "level": "teacher",
+  "supports": "Raw or undercooked sprouts are a riskier choice for children under 5; sprouts cooked until steaming hot are safer."
+ },
+ "cdc-sprouts": {
+  "org": "CDC (archive)",
+  "author": null,
+  "title": "Raw Sprouts: Advice to Consumers, Restaurants, and Retailers",
+  "year": 2018,
+  "url": "https://archive.cdc.gov/www_cdc_gov/salmonella/montevideo-01-18/advice.html",
+  "level": "teacher",
+  "supports": "Children, older adults, pregnant people and people with weakened immune systems should avoid raw or lightly cooked sprouts of any kind; thorough cooking kills harmful bacteria."
+ },
+ "psu-sprouts": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "What You Should Know About Sprouts",
+  "year": null,
+  "url": "https://extension.psu.edu/what-you-should-know-about-sprouts",
+  "level": "teacher",
+  "supports": "All raw sprouts may pose a risk because they are produced under similar warm, humid conditions that favor bacteria; alfalfa and clover most often involved."
+ },
+ "fda-sprouts-2026": {
+  "org": "U.S. Food and Drug Administration",
+  "author": null,
+  "title": "Outbreak Investigation of Shiga Toxin-Producing E. coli and Salmonella: Sprouts (August 2026)",
+  "year": 2026,
+  "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-shiga-toxin-producing-e-coli-salmonella-sprouts-august-2026",
+  "level": "advanced",
+  "supports": "FDA outbreak notice linking alfalfa sprouts to Shiga toxin-producing E. coli and Salmonella illnesses in August 2026."
+ },
+ "cdc-hands": {
+  "org": "CDC",
+  "author": null,
+  "title": "About Handwashing",
+  "year": null,
+  "url": "https://www.cdc.gov/clean-hands/about/index.html",
+  "level": "teacher",
+  "supports": "Wet, lather, scrub at least 20 seconds, rinse, dry. Wash before, during and after preparing food and before eating."
+ },
+ "fda-allergen": {
+  "org": "U.S. Food and Drug Administration",
+  "author": null,
+  "title": "The FASTER Act: Sesame Is the Ninth Major Food Allergen",
+  "year": null,
+  "url": "https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen",
+  "level": "teacher",
+  "supports": "Nine major US food allergens: milk, eggs, fish, shellfish, tree nuts, wheat, peanuts, soybeans, sesame. (Mustard, pea and sunflower are not on this list, so labels may not flag them.)"
+ },
+ "mustard-allergy": {
+  "org": "Health Canada",
+  "author": null,
+  "title": "Mustard: A Priority Food Allergen in Canada",
+  "year": null,
+  "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html",
+  "level": "teacher",
+  "supports": "Mustard is a priority allergen in Canada; it belongs to the Brassicaceae family with cabbage and broccoli, and cross-reactivity within the family is reported."
+ },
+ "aaaai-pea": {
+  "org": "American Academy of Allergy, Asthma & Immunology",
+  "author": null,
+  "title": "Potential Cross-Reactivity Between Pea and Peanuts",
+  "year": null,
+  "url": "https://www.aaaai.org/allergist-resources/ask-the-expert/answers/old-ask-the-experts/cross-reactivity-pea-and-peanuts",
+  "level": "teacher",
+  "supports": "Clinical cross-reactivity between pea and peanut is rare but real; ask a clinician."
+ },
+ "nsta-k2": {
+  "org": "National Science Teaching Association",
+  "author": null,
+  "title": "Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols",
+  "year": null,
+  "url": "https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols",
+  "level": "teacher",
+  "supports": "Choose materials with no choking or poison hazard for young children; teach children not to put any plant part in their mouths without adult supervision."
+ },
+ "nsta-seeds": {
+  "org": "National Science Teaching Association",
+  "author": null,
+  "title": "Scope on Safety: Plant the Seeds of Safety",
+  "year": null,
+  "url": "https://www.nsta.org/resources/scope-safety-plant-seeds-safety",
+  "level": "teacher",
+  "supports": "Classroom safety guidance for working with plants and seeds."
+ },
+ "psu-betterkid": {
+  "org": "Penn State Extension Better Kid Care",
+  "author": null,
+  "title": "Botany for Beginners",
+  "year": null,
+  "url": "https://extension.psu.edu/programs/betterkidcare/content-areas/environment-curriculum/activities/all-activities/botany-for-beginners",
+  "level": "teacher",
+  "supports": "Early-childhood plant activities; be sure seeds used with children are not poisonous or coated with a pesticide."
+ },
+ "fdc": {
+  "org": "USDA",
+  "author": null,
+  "title": "FoodData Central",
+  "year": null,
+  "url": "https://fdc.nal.usda.gov/",
+  "level": "teacher",
+  "supports": "Searchable database of nutrient values per 100 g for foods. (Have students look values up; do not quote specific numbers from it.)"
+ },
+ "snap-broccoli": {
+  "org": "USDA SNAP-Ed Connection",
+  "author": null,
+  "title": "Seasonal Produce Guide: Broccoli",
+  "year": null,
+  "url": "https://snaped.fna.usda.gov/resources/nutrition-education-materials/seasonal-produce-guide/broccoli",
+  "level": "teacher",
+  "supports": "Broccoli nutrition and serving information for families."
+ },
+ "snap-cup": {
+  "org": "USDA SNAP-Ed Connection",
+  "author": null,
+  "title": "Vegetables and Fruits: Simple Solutions (what counts as 1 cup?)",
+  "year": null,
+  "url": "https://snaped.fns.usda.gov/sites/default/files/documents/VegetablesandFruits_SimpleSolutionsHandouts.pdf",
+  "level": "teacher",
+  "supports": "1 cup of vegetables counts as 1 cup raw or cooked vegetables, or 2 cups leafy salad greens, or 1 cup 100% vegetable juice."
+ },
+ "os-photo": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "8.1 Overview of Photosynthesis",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+  "level": "advanced",
+  "supports": "Photosynthesis uses light energy, carbon dioxide and water to make sugars and releases oxygen; chlorophyll in thylakoid membranes starts the interaction with light."
+ },
+ "os-light": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "8.2 The Light-Dependent Reactions of Photosynthesis",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+  "level": "advanced",
+  "supports": "Chlorophyll a absorbs blue and red light, not green, so leaves look green; chlorophyll a, b and beta-carotene each have a distinct absorption spectrum."
+ },
+ "os-senses": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "30.6 Plant Sensory Systems and Responses",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+  "level": "advanced",
+  "supports": "Phototropism is a blue-light response mediated by phototropins; auxin collects on the shaded side and those cells elongate. Phytochrome: red converts Pr to Pfr, far-red reverses it; shade is rich in far-red. Gravitropism: amyloplasts settle; roots grow down, shoots up. Darwins (1880): light sensed at tip. Dormancy: ABA maintains, gibberellins break. Some small seeds (e.g. lettuce) need light to germinate."
+ },
+ "os-seed": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "32.2 Pollination and Fertilization",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+  "level": "advanced",
+  "supports": "Embryo parts: plumule forms leaves, hypocotyl forms stem, radicle forms root; cotyledons store/deliver food. Dormancy = very low metabolic activity; growth resumes at germination."
+ },
+ "os-roots": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "30.3 Roots",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+  "level": "advanced",
+  "supports": "Root hairs are extensions of epidermal cells that increase surface area for absorbing water and minerals. Root tip zones: cell division, elongation, maturation."
+ },
+ "os-water": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "30.5 Transport of Water and Solutes in Plants",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+  "level": "advanced",
+  "supports": "Water potential (psi, MPa): water moves from higher to lower potential. Transpiration through stomata pulls water up xylem without ATP; stomata balance photosynthesis and water loss."
+ },
+ "os-nutrition": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "31.1 Nutritional Requirements of Plants",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants",
+  "level": "advanced",
+  "supports": "Plants need water, carbon dioxide and mineral macro- and micronutrients such as nitrogen, phosphorus and potassium."
+ },
+ "os-cycle": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "10.2 The Cell Cycle",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+  "level": "advanced",
+  "supports": "Interphase (growth and DNA replication) and the mitotic phase: prophase, prometaphase, metaphase, anaphase, telophase, cytokinesis."
+ },
+ "os-lab": {
+  "org": "OpenStax",
+  "author": null,
+  "title": "College Biology for AP Courses: Student Lab Manual (PDF)",
+  "year": null,
+  "url": "https://assets.openstax.org/oscms-prodcms/media/documents/STUDENT_-_AP_Biology_Lab_Manual_Full.pdf",
+  "level": "advanced",
+  "supports": "Includes an onion root tip mitosis investigation."
+ },
+ "hf-pigments": {
+  "org": "Harvard Forest",
+  "author": null,
+  "title": "Leaf Pigments",
+  "year": null,
+  "url": "https://harvardforest.fas.harvard.edu/leaf-pigments/",
+  "level": "teacher",
+  "supports": "Chlorophyll is green and masks carotenoids (yellow/orange); anthocyanins are red/purple and actively made."
+ },
+ "wisc-color": {
+  "org": "University of Wisconsin-Madison Extension",
+  "author": null,
+  "title": "Leaf Color Change in Autumn",
+  "year": null,
+  "url": "https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/",
+  "level": "teacher",
+  "supports": "Leaves in direct sun develop more red pigment than shaded leaves; red pigments shade leaf tissue."
+ },
+ "mabry-2021": {
+  "org": "Molecular Biology and Evolution",
+  "author": "Mabry, M. E., et al.",
+  "title": "The Evolutionary History of Wild, Domesticated, and Feral Brassica oleracea (Brassicaceae)",
+  "year": 2021,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8476135/",
+  "level": "advanced",
+  "supports": "Broccoli, Brussels sprouts, cabbage, cauliflower, kale and kohlrabi are all varieties of one species, Brassica oleracea; a model for the power of artificial selection. Its wild origins are still debated."
+ },
+ "explor-broccoli": {
+  "org": "Exploratorium",
+  "author": null,
+  "title": "Garden Variety: Broccoli",
+  "year": null,
+  "url": "https://annex.exploratorium.edu/gardening/feed/garden-variety/broccoli.html",
+  "level": "student",
+  "supports": "Student-friendly page on broccoli, its relatives and artificial selection."
+ },
+ "fastplants-f2": {
+  "org": "Wisconsin Fast Plants",
+  "author": null,
+  "title": "Non-Purple Stem F1/F2 Seed Guide (PDF)",
+  "year": null,
+  "url": "https://fastplants.org/wp-content/uploads/2017/02/F12NonPurpleStem.pdf",
+  "level": "teacher",
+  "supports": "Brassica rapa: purple stem (ANL) dominant over non-purple (anl/anl); F1 all purple; F2 approximately 3:1 purple to non-purple."
+ },
+ "fastplants-gene": {
+  "org": "PLoS ONE",
+  "author": "Wendell, D. L., Vaziri, A., & Shergill, G.",
+  "title": "The Gene Encoding Dihydroflavonol 4-Reductase Is a Candidate for the anthocyaninless Locus of Rapid Cycling Brassica rapa",
+  "year": 2016,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4993499",
+  "level": "advanced",
+  "supports": "The DFR gene (dihydroflavonol 4-reductase, an enzyme in the anthocyanin pathway) is the candidate for the anthocyaninless locus; non-purple (anl/anl) plants carry a transposon-related insertion predicted to disrupt it."
+ },
+ "helmont": {
+  "org": "California State University, Northridge",
+  "author": null,
+  "title": "Where Does the Mass in Plant Growth Come From?",
+  "year": null,
+  "url": "https://www.csun.edu/scied/2-longitudinal/plant_mass/index.htm",
+  "level": "teacher",
+  "supports": "Classroom investigation of where plant mass comes from, with van Helmont's willow experiment background."
+ },
+ "helmont-bio": {
+  "org": "Linda Hall Library",
+  "author": null,
+  "title": "Scientist of the Day: Joan Baptista van Helmont",
+  "year": null,
+  "url": "https://www.lindahall.org/joan-baptista-van-helmont/",
+  "level": "teacher",
+  "supports": "Van Helmont grew a willow for five years adding only water; tree gained about 164 pounds while the soil lost about two ounces. He wrongly credited water alone."
+ },
+ "kg-center": {
+  "org": "KidsGardening",
+  "author": null,
+  "title": "Journey to the Center of a Seed (Grades K-4)",
+  "year": null,
+  "url": "https://kidsgardening.org/resources/lesson-plans-journey-to-the-center-of-a-seed/",
+  "level": "teacher",
+  "supports": "Sort seeds by outside traits, soak a bean, look inside, observe germination for about a week."
+ },
+ "kg-germ": {
+  "org": "KidsGardening",
+  "author": null,
+  "title": "Germination Exploration (Grades 2-5)",
+  "year": null,
+  "url": "https://kidsgardening.org/resources/lesson-plans-germination-exploration/",
+  "level": "teacher",
+  "supports": "Students calculate and graph germination rates for old and new seed."
+ },
+ "kg-viewer": {
+  "org": "KidsGardening",
+  "author": null,
+  "title": "Seed Viewer",
+  "year": null,
+  "url": "https://kidsgardening.org/resources/garden-activities-seed-viewer/",
+  "level": "teacher",
+  "supports": "Beans in clear cups: seed coat wrinkles as it takes in water; roots usually show within two to three days."
+ },
+ "kg-parts": {
+  "org": "KidsGardening",
+  "author": null,
+  "title": "Plant Parts: Seeds (packet, PDF)",
+  "year": 2020,
+  "url": "https://kidsgardening.org/wp-content/uploads/2020/10/Plant-Parts-Seeds-Complete-Packet.pdf",
+  "level": "teacher",
+  "supports": "Inside a seed: embryo with epicotyl (first leaves), hypocotyl (stem), radicle (root); activities."
+ },
+ "agc-grow": {
+  "org": "National Agriculture in the Classroom",
+  "author": null,
+  "title": "How Does Your Garden Grow? (Grades K-2)",
+  "year": null,
+  "url": "https://agclassroom.org/matrix/lessons/364/",
+  "level": "teacher",
+  "supports": "Free K-2 lesson on what plants need to grow."
+ },
+ "osu-temp": {
+  "org": "Oregon State University Extension",
+  "author": null,
+  "title": "Soil Temperature Conditions for Vegetable Seed Germination",
+  "year": null,
+  "url": "https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination",
+  "level": "teacher",
+  "supports": "Germination temperatures: radish min 40F, optimum range 45-90F, optimum 85F, max 95F; pea min 40F, range 40-75F, optimum 75F, max 85F."
+ },
+ "uc-temp": {
+  "org": "University of California Agriculture and Natural Resources",
+  "author": null,
+  "title": "Soil Temperature Conditions for Vegetable Seed Germination",
+  "year": null,
+  "url": "https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing",
+  "level": "teacher",
+  "supports": "Cabbage germination: min 40F, optimum range 60-85F, max 95F."
+ },
+ "psu-seedbio": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "Seed and Seedling Biology",
+  "year": null,
+  "url": "https://extension.psu.edu/seed-and-seedling-biology",
+  "level": "teacher",
+  "supports": "Seed structure, imbibition, germination and seedling development overview."
+ },
+ "psu-gdd": {
+  "org": "Penn State Extension",
+  "author": null,
+  "title": "Understanding Growing Degree Days",
+  "year": null,
+  "url": "https://extension.psu.edu/understanding-growing-degree-days",
+  "level": "teacher",
+  "supports": "Growing degree days: daily average temperature minus a crop-specific base temperature, added up over time."
+ },
+ "resp-lab": {
+  "org": "Biology LibreTexts",
+  "author": null,
+  "title": "Respiration and Fermentation (lab)",
+  "year": null,
+  "url": "https://bio.libretexts.org/Courses/Harrisburg_Area_Community_College/BIOL_101%3A_Lab_Manual-_Version_2/07%3A_Respiration_and_Fermentation",
+  "level": "advanced",
+  "supports": "CO2 is hard to detect directly, so an indicator that responds to pH change is used to track CO2 from respiration."
+ },
+ "resp-pea": {
+  "org": "Biology LibreTexts",
+  "author": null,
+  "title": "Cellular Respiration Lab Report (germinating vs. dormant peas)",
+  "year": null,
+  "url": "https://bio.libretexts.org/Courses/Evergreen_Valley_College/BIO_Majors_4A_4B_Lab_Manual_2023/12%3A_Cellular_Respiration_and_Fermentation/12.03%3A_Lab_Report",
+  "level": "advanced",
+  "supports": "Indicator color recorded at 2 h and 24 h for a control, germinating peas and dormant peas."
+ },
+ "priming": {
+  "org": "Current Issues in Molecular Biology",
+  "author": null,
+  "title": "Chemical Seed Priming: Molecules and Mechanisms for Enhancing Plant Germination, Growth, and Stress Tolerance",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11941364",
+  "level": "advanced",
+  "supports": "Calls hydropriming the simplest form of seed priming: cost-effective, safe and eco-friendly."
+ },
+ "priming-sun": {
+  "org": "Plant, Soil and Environment",
+  "author": null,
+  "title": "Seed priming and sunflower germination under high temperature (PDF)",
+  "year": 2021,
+  "url": "https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf",
+  "level": "advanced",
+  "supports": "Priming 12-18 h improved sunflower germination percentage and vigour under high temperature; T50 calculated with the Farooq et al. (2005) equation."
+ },
+ "allelo": {
+  "org": "Biologia Plantarum",
+  "author": "Bogatek, R., Gniazdowska, A., Zakrzewska, W., Oracz, K., & Gawronski, S. W.",
+  "title": "Allelopathic Effects of Sunflower Extracts on Mustard Seed Germination and Seedling Growth",
+  "year": 2006,
+  "url": "https://bp.ueb.cas.cz/pdfs/bpl/2006/01/28.pdf",
+  "level": "advanced",
+  "supports": "Water extracts of sunflower leaves at 2.5, 5 and 10% (mass/volume) inhibited white mustard germination, up to almost complete failure as concentration rose."
+ },
+ "allelo-weed": {
+  "org": "Weed Science",
+  "author": null,
+  "title": "Sunflowers (Helianthus annuus) Are Allelopathic to Weeds",
+  "year": null,
+  "url": "https://resolve.cambridge.org/core/journals/weed-science/article/sunflowers-helianthus-annuus-are-allelopathic-to-weeds/6DDA677815E80834C84A6AAE891B792F",
+  "level": "advanced",
+  "supports": "Results depend on plant part and species: some sunflower extracts suppressed seedlings while stem extracts stimulated wild mustard germination."
+ },
+ "salt-bmc": {
+  "org": "BMC Plant Biology",
+  "author": "Almagro-Lopez, C., et al.",
+  "title": "Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages",
+  "year": 2025,
+  "url": "https://link.springer.com/article/10.1186/s12870-025-06723-3",
+  "level": "advanced",
+  "supports": "Germination and seedling stages are both highly susceptible to salt; broccoli seedling length and growth rate fell as salinity rose; arugula germination dropped at 100 and 150 mM."
+ },
+ "salt-brassica": {
+  "org": "Journal of Plant Growth Regulation",
+  "author": null,
+  "title": "Salt Stress in Brassica: Effects, Tolerance Mechanisms, and Management",
+  "year": 2021,
+  "url": "https://link.springer.com/10.1007/s00344-021-10338-x",
+  "level": "advanced",
+  "supports": "Brassica tolerance mechanisms: osmolytes, sodium exclusion, potassium retention."
+ },
+ "disperse-pbs": {
+  "org": "PBS KIDS, Plum Landing",
+  "author": null,
+  "title": "Seed Travels (educator activity)",
+  "year": null,
+  "url": "https://pbskids.org/plumlanding/educators/activities/seed_travels_ed.html",
+  "level": "student",
+  "supports": "Kids' activity on how wind, water and animals move seeds."
+ },
+ "disperse-nps": {
+  "org": "National Park Service",
+  "author": null,
+  "title": "Seed Travelers (PreK-2)",
+  "year": null,
+  "url": "https://www.nps.gov/teachers/classrooms/seed-travelers.htm",
+  "level": "teacher",
+  "supports": "PreK-2 lesson on seed dispersal."
+ },
+ "disperse-nsta": {
+  "org": "National Science Teaching Association",
+  "author": null,
+  "title": "How Do Seeds Get Around?",
+  "year": null,
+  "url": "https://www.nsta.org/lesson-plan/how-do-seeds-get-around",
+  "level": "teacher",
+  "supports": "Seed dispersal lesson plan."
+ },
+ "maze-cm": {
+  "org": "The Children's Museum of Indianapolis",
+  "author": null,
+  "title": "Saturday Science: Plant Maze",
+  "year": null,
+  "url": "https://childrensmuseum.org/blog/saturday-science-plant-maze",
+  "level": "student",
+  "supports": "How to build a shoebox plant maze: hole at one end, cardboard baffles, tape over light leaks."
+ },
+ "maze-cbg": {
+  "org": "Chicago Botanic Garden",
+  "author": null,
+  "title": "How to Train Your Plant",
+  "year": null,
+  "url": "https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii",
+  "level": "teacher",
+  "supports": "Plants are rooted in place but can bend toward light; hands-on tropism activities."
+ },
+ "usgs-cap": {
+  "org": "USGS Water Science School",
+  "author": null,
+  "title": "Capillary Action and Water",
+  "year": null,
+  "url": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water",
+  "level": "teacher",
+  "supports": "Capillary action moves water through porous material by adhesion, cohesion and surface tension; it helps bring water into roots and plants."
+ },
+ "usgs-cohesion": {
+  "org": "USGS Water Science School",
+  "author": null,
+  "title": "Adhesion and Cohesion of Water",
+  "year": null,
+  "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water",
+  "level": "teacher",
+  "supports": "Cohesion: water sticks to water; adhesion: water sticks to other things."
+ },
+ "usgs-et": {
+  "org": "USGS Water Science School",
+  "author": null,
+  "title": "Evapotranspiration and the Water Cycle",
+  "year": null,
+  "url": "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+  "level": "teacher",
+  "supports": "Evapotranspiration = evaporation + transpiration through stomata; an acre of corn gives off about 3,000-4,000 gallons a day; transpiration falls as humidity rises."
+ },
+ "usgs-kids": {
+  "org": "USGS Water Science School",
+  "author": null,
+  "title": "Interactive Water Cycle Diagram for Kids",
+  "year": null,
+  "url": "https://water.usgs.gov/edu/watercycle-kids-adv.html",
+  "level": "student",
+  "supports": "Interactive water-cycle diagram for students."
+ },
+ "sdsu-soil": {
+  "org": "South Dakota State University Extension",
+  "author": null,
+  "title": "How Soil Holds Water",
+  "year": null,
+  "url": "https://extension.sdstate.edu/how-soil-holds-water",
+  "level": "teacher",
+  "supports": "How pore size and texture affect how much water soil holds."
+ },
+ "wisc-soil": {
+  "org": "University of Wisconsin-Madison Extension",
+  "author": null,
+  "title": "The Important Role of Soil Texture on Water",
+  "year": null,
+  "url": "https://cropsandsoils.extension.wisc.edu/articles/the-important-role-of-soil-texture-on-water/",
+  "level": "teacher",
+  "supports": "Sandy soils drain fast and hold little water; clay is slowest to let water in and holds more."
+ },
+ "uf-lettuce": {
+  "org": "UF/IFAS Extension",
+  "author": null,
+  "title": "Growing Lettuce in Small Hydroponic Systems (HS1422)",
+  "year": null,
+  "url": "https://ask.ifas.ufl.edu/publication/HS1422",
+  "level": "teacher",
+  "supports": "Small-scale hydroponics guide with pH and electrical conductivity targets for lettuce."
+ },
+ "cornell-recipes": {
+  "org": "Cornell University Greenhouse Horticulture",
+  "author": null,
+  "title": "Recipes for Hydroponic Nutrient Solutions (PDF)",
+  "year": null,
+  "url": "http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf",
+  "level": "advanced",
+  "supports": "Target nitrogen by crop: about 125 ppm N for propagation, 150 ppm N for lettuce, 175-200 ppm N for kale, chard and mustard greens."
+ },
+ "purdue-hydro": {
+  "org": "Purdue University",
+  "author": "Langenhoven, P.",
+  "title": "How to Select the Right Fertilizer for Hydroponics (PDF)",
+  "year": 2018,
+  "url": "https://www.purdue.edu/hla/sites/cea/wp-content/uploads/sites/15/2018/10/PetrusLangenhoven9-5-18.pdf",
+  "level": "advanced",
+  "supports": "Reading fertilizer labels, dilution and electrical conductivity for hydroponics."
+ },
+ "msu-dli": {
+  "org": "Michigan State University Extension",
+  "author": null,
+  "title": "Daily Light Integral Defined",
+  "year": null,
+  "url": "https://www.canr.msu.edu/resources/daily_light_integral_defined",
+  "level": "teacher",
+  "supports": "DLI is the total photosynthetic light received in a day (mol per square meter per day)."
+ },
+ "purdue-dli": {
+  "org": "Purdue Extension",
+  "author": null,
+  "title": "Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF)",
+  "year": null,
+  "url": "https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf",
+  "level": "advanced",
+  "supports": "Greenhouse DLI seldom exceeds 25 mol/m2/d; shading and season can cut it to 1-5. PPFD to DLI = PPFD x seconds of light / 1,000,000."
+ },
+ "msu-sensors": {
+  "org": "Michigan State University",
+  "author": null,
+  "title": "Making Sense of Light Sensors (PDF)",
+  "year": null,
+  "url": "https://www.canr.msu.edu/floriculture/uploads/files/MakingSenseofLightSensors.pdf",
+  "level": "advanced",
+  "supports": "Lux and foot-candles measure brightness to human eyes, so the conversion to PPFD depends on the light source; 1 foot-candle is about 10.8 lux."
+ },
+ "vt-light": {
+  "org": "Virginia Cooperative Extension",
+  "author": "Stallknecht, E.",
+  "title": "Calculating and Using Daily Light Integral (DLI): An Introductory Guide (SPES-720)",
+  "year": null,
+  "url": "https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html",
+  "level": "advanced",
+  "supports": "PPFD-to-foot-candle factors by source: sunlight about 5.01, cool-white fluorescent about 6.87 (multiply PPFD by the factor to get foot-candles)."
+ },
+ "msu-leds": {
+  "org": "Michigan State University Extension",
+  "author": null,
+  "title": "Growing Seedlings Under LEDs, Part 2 (PDF)",
+  "year": null,
+  "url": "https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf",
+  "level": "advanced",
+  "supports": "Blue light keeps seedlings short and compact; plants under red alone grow taller and larger; more blue can be used if seedlings are too tall."
+ },
+ "msu-wavebands": {
+  "org": "Michigan State University Extension",
+  "author": null,
+  "title": "Light Wavebands and Their Effects on Plants (PDF)",
+  "year": null,
+  "url": "https://www.canr.msu.edu/uploads/resources/pdfs/light-wavebands.pdf",
+  "level": "advanced",
+  "supports": "Blue inhibits extension growth and increases pigmentation; far-red promotes extension and usually decreases pigmentation."
+ },
+ "doe-led": {
+  "org": "U.S. Department of Energy",
+  "author": null,
+  "title": "Consumer Guide to Energy-Efficient Lighting (PDF)",
+  "year": 2021,
+  "url": "https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf",
+  "level": "teacher",
+  "supports": "LEDs use up to 90% less energy and last up to 25 times longer than incandescent bulbs, which lose about 90% of their energy as heat."
+ },
+ "purdue-lighting": {
+  "org": "Purdue University Controlled Environment Agriculture",
+  "author": null,
+  "title": "Energy-Efficient Lighting Strategies for Vertical or Indoor Farms",
+  "year": null,
+  "url": "https://www.purdue.edu/hla/sites/cea/energy-efficient-lighting-strategies-for-vertical-or-indoor-farms/",
+  "level": "advanced",
+  "supports": "Lighting energy can cost 40-50% of the return from selling lettuce."
+ },
+ "sb-disks": {
+  "org": "Science Buddies",
+  "author": null,
+  "title": "Measure Photosynthesis with Floating Leaves",
+  "year": null,
+  "url": "https://www.sciencebuddies.org/stem-activities/photosynthesis-floating-leaves",
+  "level": "teacher",
+  "supports": "Floating leaf disk method: oxygen from photosynthesis makes sunken leaf disks rise; count floating disks over time; ET50 = time for half to float."
+ },
+ "sb-chrom": {
+  "org": "Science Buddies",
+  "author": null,
+  "title": "What Color Are the Leaves Really Turning?",
+  "year": null,
+  "url": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/PlantBio_p032/plant-biology/leaves-turn-color-pigments",
+  "level": "teacher",
+  "supports": "Paper chromatography separates leaf pigments; the solvent is the mobile phase."
+ },
+ "sb-vitc": {
+  "org": "Science Buddies",
+  "author": null,
+  "title": "Which Orange Juice Has the Most Vitamin C?",
+  "year": null,
+  "url": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/Chem_p044/chemistry/which-orange-juice-has-the-most-vitamin-c",
+  "level": "teacher",
+  "supports": "Iodine titration with starch indicator; make a fresh vitamin C standard each day because vitamin C oxidizes in air."
+ },
+ "sb-stomata": {
+  "org": "Science Buddies",
+  "author": null,
+  "title": "Stomata Printing: Microscope Investigation",
+  "year": null,
+  "url": "https://www.sciencebuddies.org/teacher-resources/lesson-plans/stomata-printing-microscope-investigation",
+  "level": "teacher",
+  "supports": "Clear nail polish makes an impression of the leaf surface that can be lifted with clear tape and viewed under a microscope."
+ },
+ "saps-stomata": {
+  "org": "Science & Plants for Schools (SAPS)",
+  "author": null,
+  "title": "Measuring Stomatal Density",
+  "year": null,
+  "url": "https://www.saps.org.uk/teaching-resources/resources/299/measuring-stomatal-density/",
+  "level": "teacher",
+  "supports": "Counting stomata in a known field of view to calculate density."
+ },
+ "acs-cabbage": {
+  "org": "American Chemical Society",
+  "author": null,
+  "title": "Red Cabbage Indicator",
+  "year": null,
+  "url": "https://acs.org/education/activities/red-cabbage-indicator.html",
+  "level": "teacher",
+  "supports": "Red cabbage contains anthocyanin, a natural acid-base indicator, blue in neutral substances such as plain water. Suited for ages 8-12, 45-60 minutes."
+ },
+ "te-cabbage": {
+  "org": "TeachEngineering",
+  "author": null,
+  "title": "Red Cabbage Chemistry",
+  "year": null,
+  "url": "https://www.teachengineering.org/activities/view/wst_environmental_lesson02_activity3",
+  "level": "teacher",
+  "supports": "Hands-on activity using red cabbage juice to test pH."
+ },
+ "rsc-catalase": {
+  "org": "Royal Society of Chemistry Education",
+  "author": null,
+  "title": "Hydrogen Peroxide Decomposition Using Different Catalysts",
+  "year": null,
+  "url": "https://edu.rsc.org/resources/hydrogen-peroxide-decomposition/831.article",
+  "level": "teacher",
+  "supports": "Heating tissue in boiling water about five minutes nearly removes its catalytic effect; foam height can be measured and graphed."
+ },
+ "rsc-enzymes": {
+  "org": "Royal Society of Chemistry Education",
+  "author": null,
+  "title": "Testing for Enzymes",
+  "year": null,
+  "url": "https://edu.rsc.org/resources/testing-for-enzymes/425.article",
+  "level": "teacher",
+  "supports": "Class practical comparing liver, potato and celery by the oxygen released from hydrogen peroxide; wear eye protection; 20-30 minutes."
+ },
+ "ndsu-dna": {
+  "org": "North Dakota State University",
+  "author": null,
+  "title": "Strawberry DNA Extraction Lesson Plan (PDF)",
+  "year": 2024,
+  "url": "https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf",
+  "level": "teacher",
+  "supports": "Extraction with detergent, salt and water in a sealed bag, then cold alcohol; detergent dissolves membranes, DNA appears where layers meet."
+ },
+ "nhgri-dna": {
+  "org": "National Human Genome Research Institute",
+  "author": null,
+  "title": "NHGRI Booth at the USA Science & Engineering Festival",
+  "year": 2014,
+  "url": "https://www.genome.gov/27557090/2014-news-feature-science-lovers-flock-to-nhgri-booth-at-the-usa-science--engineering-festival",
+  "level": "teacher",
+  "supports": "NHGRI strawberry DNA extraction resources (PDF and video links)."
+ },
+ "umn-damping": {
+  "org": "University of Minnesota Extension",
+  "author": null,
+  "title": "How to Prevent Seedling Damping Off",
+  "year": null,
+  "url": "https://extension.umn.edu/solve-problem/how-prevent-seedling-damping",
+  "level": "teacher",
+  "supports": "Avoid garden soil; soak used trays 30 minutes in 10% household bleach solution; avoid overwatering."
+ },
+ "ncsu-damping": {
+  "org": "NC State Extension",
+  "author": null,
+  "title": "Damping-off in Flower and Vegetable Seedlings",
+  "year": null,
+  "url": "https://content.ces.ncsu.edu/damping-off-in-flower-and-vegetable-seedlings",
+  "level": "teacher",
+  "supports": "Risk factors include poor air movement from thick stands and overly wet media; increase ventilation once an outbreak starts."
+ },
+ "wisc-seedstart": {
+  "org": "University of Wisconsin-Madison Extension",
+  "author": null,
+  "title": "Seed Starting",
+  "year": null,
+  "url": "https://hort.extension.wisc.edu/articles/seed-starting/",
+  "level": "teacher",
+  "supports": "A fan keeps air moving and helps seedlings grow stronger stems."
+ },
+ "horti-fuzz": {
+  "org": "HortiDaily",
+  "author": null,
+  "title": "Demystifying the 'Fuzz' in the Microgreen Tray",
+  "year": null,
+  "url": "https://hortidaily.com/article/9628469/demystifying-the-fuzz-in-microgreen-tray",
+  "level": "teacher",
+  "supports": "White fuzz on roots is most often root hairs, not mold."
+ },
+ "epa-compost": {
+  "org": "U.S. Environmental Protection Agency",
+  "author": null,
+  "title": "Composting at Home",
+  "year": null,
+  "url": "https://www.epa.gov/recycle/composting-home",
+  "level": "teacher",
+  "supports": "Use two to three times as much browns as greens by volume; keep it as damp as a wrung-out sponge; leave out meat, dairy, oils and diseased plants."
+ },
+ "epa-methane": {
+  "org": "U.S. Environmental Protection Agency",
+  "author": null,
+  "title": "Quantifying Methane Emissions from Landfilled Food Waste",
+  "year": 2023,
+  "url": "https://www.epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste",
+  "level": "advanced",
+  "supports": "Food waste is about 24% of landfilled municipal solid waste but an estimated 58% of fugitive methane from those landfills (modeled estimate)."
+ },
+ "epa-food": {
+  "org": "U.S. Environmental Protection Agency",
+  "author": null,
+  "title": "Sustainable Management of Food Basics",
+  "year": null,
+  "url": "https://www.epa.gov/sustainable-management-food/sustainable-management-food-basics",
+  "level": "teacher",
+  "supports": "Preventing food from being wasted is the most environmentally beneficial option."
+ },
+ "owid-local": {
+  "org": "Our World in Data",
+  "author": "Ritchie, H.",
+  "title": "You want to reduce the carbon footprint of your food? Focus on what you eat, not whether your food is local",
+  "year": 2020,
+  "url": "https://ourworldindata.org/food-choice-vs-eating-local",
+  "level": "teacher",
+  "supports": "Transport is about 6% of food emissions overall; what you eat matters more than distance; air freight is the exception."
+ },
+ "owid-mode": {
+  "org": "Our World in Data",
+  "author": "Ritchie, H.",
+  "title": "Very little of global food is transported by air",
+  "year": 2020,
+  "url": "https://ourworldindata.org/food-transport-by-mode",
+  "level": "teacher",
+  "supports": "Only 0.16% of food miles are by air; most are by boat."
+ },
+ "barbosa": {
+  "org": "International Journal of Environmental Research and Public Health",
+  "author": "Barbosa, G. L., et al.",
+  "title": "Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods",
+  "year": 2015,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4483736",
+  "level": "advanced",
+  "supports": "Modeled lettuce in Yuma, Arizona. Conventional: 3.9 kg/m2/y, 250 L/kg/y water, 1,100 kJ/kg/y energy. Hydroponic greenhouse: 41 kg/m2/y, 20 L/kg/y, 90,000 kJ/kg/y."
+ },
+ "nasa-plants": {
+  "org": "NASA",
+  "author": null,
+  "title": "Growing Plants in Space",
+  "year": null,
+  "url": "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/",
+  "level": "teacher",
+  "supports": "Veggie is a space garden on the International Space Station; seeds grow in fabric plant pillows; LEDs glow magenta pink; has grown lettuces, mizuna mustard, red Russian kale, zinnias and more."
+ },
+ "nasa-101": {
+  "org": "NASA",
+  "author": null,
+  "title": "Station Science 101: Plant Research",
+  "year": null,
+  "url": "https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/",
+  "level": "teacher",
+  "supports": "Overview of plant research on the space station, including microgreens as compact, nutrient-rich space crops."
+ },
+ "nasa-film": {
+  "org": "NASA",
+  "author": null,
+  "title": "Seed Film Brings New Way to Grow Plants in Space",
+  "year": null,
+  "url": "https://www.nasa.gov/science-research/seed-film-brings-new-way-to-grow-plants-in-space/",
+  "level": "teacher",
+  "supports": "A water-soluble film holds seeds in place for planting without gravity."
+ },
+ "nasa-gbe": {
+  "org": "NASA Science",
+  "author": null,
+  "title": "Growing Beyond Earth",
+  "year": null,
+  "url": "https://science.nasa.gov/citizen-science/growing-beyond-earth-2/",
+  "level": "student",
+  "supports": "Classroom citizen-science project (middle and high school) testing edible plants for NASA in habitats modeled on Veggie, led by Fairchild Tropical Botanic Garden."
+ },
+ "jpl-quadrat": {
+  "org": "NASA Jet Propulsion Laboratory",
+  "author": null,
+  "title": "Estimating the Population of Pencils at Your School (PDF)",
+  "year": null,
+  "url": "https://sealevel.jpl.nasa.gov/files/archive/activities/ts3meac2.pdf",
+  "level": "teacher",
+  "supports": "Drop quadrats at random spots, count, average per square meter, scale up to total area."
+ },
+ "nu-quadrat": {
+  "org": "Northeastern University",
+  "author": null,
+  "title": "Practice Quadrats Worksheet (PDF)",
+  "year": 2025,
+  "url": "https://cos.northeastern.edu/wp-content/uploads/2025/10/Student_NUMC-Practice-Quadrats.pdf",
+  "level": "teacher",
+  "supports": "Number in quadrat x (total area / area of quadrat) = approximate population."
+ },
+ "nist-chi": {
+  "org": "NIST/SEMATECH e-Handbook of Statistical Methods",
+  "author": null,
+  "title": "1.3.5.15 Chi-Square Goodness-of-Fit Test",
+  "year": null,
+  "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm",
+  "level": "advanced",
+  "supports": "Chi-square statistic = sum of (observed - expected)^2 / expected."
+ },
+ "nist-anova": {
+  "org": "NIST/SEMATECH e-Handbook of Statistical Methods",
+  "author": null,
+  "title": "7.4.2.2 The 1-Way ANOVA Model and Assumptions",
+  "year": null,
+  "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc422.htm",
+  "level": "advanced",
+  "supports": "One-way ANOVA model; errors assumed independent and normal with mean zero."
+ },
+ "nist-block": {
+  "org": "NIST/SEMATECH e-Handbook of Statistical Methods",
+  "author": null,
+  "title": "5.3.3.2 Randomized Block Designs",
+  "year": null,
+  "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+  "level": "advanced",
+  "supports": "Blocking removes the effect of a known nuisance factor."
+ },
+ "imagej": {
+  "org": "National Institutes of Health",
+  "author": null,
+  "title": "ImageJ User Guide (PDF)",
+  "year": 2012,
+  "url": "https://imagej.nih.gov/docs/user-guide.pdf",
+  "level": "advanced",
+  "supports": "Free image-analysis software; includes line, area and angle measurement tools."
+ },
+ "plantcv": {
+  "org": "Donald Danforth Plant Science Center",
+  "author": null,
+  "title": "PlantCV Tutorial: VIS Image Workflow",
+  "year": null,
+  "url": "https://plantcv.readthedocs.io/en/v3.7/vis_tutorial/",
+  "level": "advanced",
+  "supports": "Separate plant from background by converting to HSV or LAB color and applying a threshold; thresholds need adjusting to the lighting."
+ },
+ "psu-cover": {
+  "org": "Penn State College of Agricultural Sciences",
+  "author": null,
+  "title": "Determination of Ground Cover by Image Analysis",
+  "year": null,
+  "url": "https://plantscience.psu.edu/research/labs/roots/methods/methods-info/determination-of-ground-cover/method-development-i",
+  "level": "advanced",
+  "supports": "Canopy cover = percent of total area covered by plant material, measured from photos by hue."
+ },
+ "microbit-make": {
+  "org": "Microsoft MakeCode for micro:bit",
+  "author": null,
+  "title": "Soil Moisture project",
+  "year": null,
+  "url": "https://makecode.microbit.org/v0/projects/soil-moisture/code",
+  "level": "student",
+  "supports": "Code a micro:bit to read soil moisture."
+ },
+ "microbit-water": {
+  "org": "Microsoft MakeCode for micro:bit",
+  "author": null,
+  "title": "Plant Watering project",
+  "year": null,
+  "url": "https://makecode.microbit.org/projects/plant-watering/code",
+  "level": "student",
+  "supports": "Code a micro:bit to water a plant when the soil is dry."
+ },
+ "core-moist": {
+  "org": "Core Electronics",
+  "author": null,
+  "title": "Micro:bit Soil Moisture Sensor",
+  "year": null,
+  "url": "https://core-electronics.com.au/guides/microbit-soil-moisture-sensor/",
+  "level": "student",
+  "supports": "Step-by-step moisture sensor tutorial with calibration in MakeCode."
+ },
+ "ngss": {
+  "org": "NGSS Lead States",
+  "author": null,
+  "title": "Next Generation Science Standards",
+  "year": null,
+  "url": "https://www.nextgenscience.org/",
+  "level": "teacher",
+  "supports": "The performance expectations referenced in these lessons."
+ },
+ "ngss-5ls": {
+  "org": "NGSS Lead States",
+  "author": null,
+  "title": "Grade 5: Matter and Energy in Organisms and Ecosystems",
+  "year": null,
+  "url": "https://www.nextgenscience.org/topic-arrangement/5matter-and-energy-organisms-and-ecosystems",
+  "level": "teacher",
+  "supports": "5-LS1-1: plants acquire their material for growth chiefly from air and water, not from the soil."
+ },
+ "elof": {
+  "org": "Office of Head Start",
+  "author": null,
+  "title": "Preschool Science (Head Start Early Learning Outcomes Framework)",
+  "year": null,
+  "url": "https://headstart.gov/school-readiness/article/science-preschool",
+  "level": "teacher",
+  "supports": "Preschool science goals: observing, talking, comparing, predicting, investigating, communicating."
+ },
+ "vf-review": {
+  "org": "Agronomy for Sustainable Development",
+  "author": null,
+  "title": "Vertical farming: productivity, environmental impact, and resource use. A review",
+  "year": 2025,
+  "url": "https://link.springer.com/article/10.1007/s13593-025-01055-w",
+  "level": "advanced",
+  "supports": "Reports energy use efficiency of about 0.08-0.13 kg fresh weight per kWh for vertical farms (roughly 8-13 kWh per kg)."
+ },
+ "vf-lca": {
+  "org": "PubMed Central",
+  "author": null,
+  "title": "Environmental implications of lettuce sourcing: Comparison of sourcing from vertical farms and conventional production",
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759643/",
+  "level": "advanced",
+  "supports": "Life-cycle comparison; model assumes 10 kWh per kg of lettuce while the literature average is roughly 20 kWh/kg."
+ },
+ "cdc-choking": {
+  "org": "CDC",
+  "author": null,
+  "title": "Choking Hazards",
+  "year": null,
+  "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+  "level": "teacher",
+  "supports": "Whole or chopped nuts and seeds are choking hazards for young children."
+ },
+ "aap-choking": {
+  "org": "American Academy of Pediatrics, HealthyChildren.org",
+  "author": null,
+  "title": "Choking Prevention for Babies & Children",
+  "year": null,
+  "url": "https://www.healthychildren.org/english/health-issues/injuries-emergencies/pages/choking-prevention.aspx",
+  "level": "teacher",
+  "supports": "Keep choking-risk foods such as nuts and seeds (including sunflower seeds) away from children until at least age 4."
+ },
+ "os-resp": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "Chapter 7 Summary: Cellular Respiration",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/7-chapter-summary",
+  "level": "advanced",
+  "supports": "ATP is the cell's energy currency; energy from glucose breakdown is used to remake ATP."
+ },
+ "os-mendel": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "12.1 Mendel's Experiments and the Laws of Probability",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+  "level": "advanced",
+  "supports": "F2 traits in roughly 3:1; Mendel's F2 flower color was about 3.15:1 (705 violet : 224 white)."
+ },
+ "os-cells": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "4.3 Eukaryotic Cells",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+  "level": "advanced",
+  "supports": "Plant cells have a cell wall (cellulose), chloroplasts, other plastids and a large central vacuole, which animal cells lack."
+ },
+ "os-enzymes": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "6.5 Enzymes",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+  "level": "advanced",
+  "supports": "Substrates bind at the active site; high heat eventually denatures enzymes; enzymes work best in a certain pH and temperature range."
+ },
+ "os-logistic": {
+  "org": "OpenStax, Biology 2e",
+  "author": null,
+  "title": "45.3 Environmental Limits to Population Growth",
+  "year": null,
+  "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+  "level": "advanced",
+  "supports": "Exponential versus logistic (S-shaped) growth and carrying capacity."
+ }
+}
