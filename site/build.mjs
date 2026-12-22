@@ -149,7 +149,7 @@ const tint = (t) => `--tint:${TINT[t]}`;
 /* ---------- home ---------- */
 page('', 'Microgreen Lessons: 100 STEM lessons from one small tray', (root) => `
 <section class="hero"><div class="wrap"><h1><span>One tray of microgreens.</span> <span>${lessons.length} STEM lessons.</span></h1>
-<p class="lede">Hands-on science, math and engineering for Pre-K to grade 12, with growing steps, diagrams, safety notes and sources.</p>
+<p class="lede">Hands-on science, math and engineering for Pre-K to grade 12, ready to teach.</p>
 <form class="find" action="${root}lessons/" role="search"><label class="vh" for="home-q">Search lessons</label>${I.search}<input id="home-q" type="search" name="q" placeholder="Try roots, pH or bar graph" autocomplete="off"><button class="btn">Search</button></form>
 <p class="pick">Or pick a grade</p></div>
 ${heroTray(root)}</section>
