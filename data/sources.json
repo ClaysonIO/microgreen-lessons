@@ -225,20 +225,20 @@
   "supports": "Searchable database of nutrient values per 100 g for foods. (Have students look values up; do not quote specific numbers from it.)"
  },
  "snap-broccoli": {
-  "org": "USDA SNAP-Ed Connection",
+  "org": "University of Nebraska-Lincoln Food",
   "author": null,
-  "title": "Seasonal Produce Guide: Broccoli",
+  "title": "Broccoli",
   "year": null,
-  "url": "https://snaped.fna.usda.gov/resources/nutrition-education-materials/seasonal-produce-guide/broccoli",
+  "url": "https://food.unl.edu/article/broccoli/",
   "level": "teacher",
   "supports": "Broccoli nutrition and serving information for families."
  },
  "snap-cup": {
-  "org": "USDA SNAP-Ed Connection",
+  "org": "USDA MyPlate",
   "author": null,
-  "title": "Vegetables and Fruits: Simple Solutions (what counts as 1 cup?)",
+  "title": "Vegetables",
   "year": null,
-  "url": "https://snaped.fns.usda.gov/sites/default/files/documents/VegetablesandFruits_SimpleSolutionsHandouts.pdf",
+  "url": "https://www.myplate.gov/eat-healthy/vegetables",
   "level": "teacher",
   "supports": "1 cup of vegetables counts as 1 cup raw or cooked vegetables, or 2 cups leafy salad greens, or 1 cup 100% vegetable juice."
  },
