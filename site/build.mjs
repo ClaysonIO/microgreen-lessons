@@ -67,7 +67,7 @@ const topicArt = {
   chemistry: D.jar(16, 8, { w: 40, h: 58, liquid: D.C.purple, level: 0.6 }),
   data: D.rect(10, 40, 13, 24, D.C.water, { r: 2 }) + D.rect(29, 26, 13, 38, D.C.pink, { r: 2 }) + D.rect(48, 10, 13, 54, D.C.leaf, { r: 2 }),
   engineering: D.fan(36, 28, { s: 0.4, wind: false }),
-  food: D.bunch(36, 66, { h: 44, n: 5 }),
+  food: D.bunch(36, 60, { h: 30, n: 5 }),
   earth: D.rect(8, 40, 56, 24, D.C.soil, { r: 5 }) + D.sprout(36, 42, { h: 24, leaf: 17 }),
 };
 const topicIcon = (t) => svg(topicArt[t], 72, 72, 'ticon');
@@ -151,19 +151,20 @@ page('lessons/', 'All lessons', (root) => `<div class="wrap pagehead"><h1>All le
 <label>Seed<select name="seed"><option value="">Any</option>${seedNames.map((s) => `<option>${s}</option>`).join('')}</select></label>
 <label>Time needed<select name="days"><option value="">Any</option><option value="1">Same day</option><option value="7">Up to a week</option><option value="14">Up to two weeks</option></select></label></form>
 <p class="found" aria-live="polite" data-found>${plural(lessons.length, 'lesson')}</p>
-<ol class="lrows" data-filterable>${lessons.map((l) => rowHtml(l, root, { showBand: true, num: false }).replace('<li ', `<li data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join(' ')}" data-text="${esc([l.title, l.summary, l.question, l.standards.join(' '), l.standards.map((s) => STD[s]).join(' '), topicOf[l.topic].name, l.sel.join(' '), (l.rest.match(/\*\*[^*]+\*\*(?=:)/g) || []).join(' ').replace(/\*/g, '')].join(' ').toLowerCase())}" `)).join('')}</ol><p class="none" hidden data-none>No lessons match. <button type="button" data-clear>Clear the filters</button></p></div>`, { active: 'lessons/' });
+<ol class="lrows" data-filterable>${lessons.map((l) => rowHtml(l, root, { showBand: true, num: false }).replace('<li ', `<li data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join("|")}" data-text="${esc([l.title, l.summary, l.question, l.standards.join(' '), l.standards.map((s) => STD[s]).join(' '), topicOf[l.topic].name, l.sel.join(' '), (l.rest.match(/\*\*[^*]+\*\*(?=:)/g) || []).join(' ').replace(/\*/g, '')].join(' ').toLowerCase())}" `)).join('')}</ol><p class="none" hidden data-none>No lessons match. <button type="button" data-clear>Clear the filters</button></p></div>`, { active: 'lessons/' });
 
 /* ---------- lesson pages ---------- */
 lessons.forEach((l, i) => {
   const prev = lessons[i - 1], next = lessons[i + 1], b = bandOf[l.band], t = topicOf[l.topic];
   page(l.url, l.title, (root) => {
-    const { html, toc } = renderBody(l.rest, `${root}images/`);
+    const { html, toc } = renderBody(`${l.intro}\n\n${l.rest}`, `${root}images/`);
+    if (/\[\^[a-z]/.test(html)) throw new Error(`${l.id}: unresolved source marker`);
     return `<div class="wrap lesson">
 <div class="crumb"><a href="${root}grades/${l.band}/">${b.name}</a><span class="bar" style="--p:${(l.n / l.of) * 100}%" role="img" aria-label="Lesson ${l.n} of ${l.of}"></span><span>Lesson ${l.n} of ${l.of}</span></div>
 <header class="lhead"><h1>${esc(l.title)}</h1><p class="question">${esc(l.question)}</p>
 <dl class="facts"><div><dt>Grades</dt><dd>${esc(l.grades)}</dd></div><div><dt>Class time</dt><dd>${l.minutes} min</dd></div><div><dt>Start to finish</dt><dd>${daysText(l)}</dd></div><div><dt>Topic</dt><dd><a href="${root}topics/${l.topic}/">${t.name}</a></dd></div>${l.sel.length ? `<div><dt>Seeds</dt><dd>${l.sel.join(', ')}</dd></div>` : ''}</dl></header>
 <figure class="cover"><img src="${root}images/${l.id}.svg" alt="${esc(l.image_alt)}" width="960" height="600"></figure>
-<div class="cols"><article class="prose">${md.render(l.intro).replace('<p>', '<p class="intro">')}${html}</article>
+<div class="cols"><article class="prose">${html.replace('<p>', '<p class="intro">')}</article>
 <aside><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>${toc.map(([id, n]) => `<li><a href="#${id}">${n}</a></li>`).join('')}</ul></nav>
 <section class="stds"><h2>Standards</h2><ul>${l.standards.map((s) => `<li><b>${s}</b> ${STD[s]}</li>`).join('')}</ul><p class="fine">Wording is shortened. Check your state's version.</p></section>
 <p class="tools"><button type="button" data-print>Print lesson</button><a href="${REPO}/blob/HEAD/${l.file}">Markdown file</a></p></aside></div>

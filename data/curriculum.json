@@ -178,7 +178,7 @@
    "topic": "seeds",
    "phase": "plant",
    "minutes": 15,
-   "grow_days": 5,
+   "grow_days": 7,
    "standards": [
     "P-SCI 1",
     "P-SCI 4",
@@ -213,7 +213,7 @@
    "topic": "water",
    "phase": "grow",
    "minutes": 15,
-   "grow_days": 6,
+   "grow_days": 12,
    "standards": [
     "P-SCI 4",
     "P-SCI 5",
@@ -231,7 +231,7 @@
    "topic": "light",
    "phase": "grow",
    "minutes": 15,
-   "grow_days": 5,
+   "grow_days": 8,
    "standards": [
     "P-SCI 4",
     "P-SCI 6"
@@ -265,7 +265,7 @@
    "topic": "data",
    "phase": "grow",
    "minutes": 10,
-   "grow_days": 7,
+   "grow_days": 8,
    "standards": [
     "P-MATH 9",
     "P-MATH 4"
@@ -282,7 +282,7 @@
    "topic": "data",
    "phase": "grow",
    "minutes": 15,
-   "grow_days": 1,
+   "grow_days": 10,
    "standards": [
     "P-MATH 1",
     "P-MATH 3"
@@ -352,8 +352,8 @@
    "minutes": 35,
    "grow_days": 2,
    "standards": [
-    "1-LS1-1",
-    "K-LS1-1"
+    "K-LS1-1",
+    "1-LS1-1"
    ],
    "brief": "Soak pea or bean overnight, peel, open, find the baby plant, food store, coat; compare to dry seed. Draw and label.",
    "image_idea": "Opened pea/bean cut-away with labels seed coat, baby plant, food store",
@@ -384,10 +384,10 @@
    "topic": "seeds",
    "phase": "plant",
    "minutes": 30,
-   "grow_days": 10,
+   "grow_days": 7,
    "standards": [
-    "2-LS2-1",
-    "1.MD.C.4"
+    "1.MD.C.4",
+    "2-LS2-1"
    ],
    "brief": "Radish, pea and basil (or sunflower) in clear cups; which germinates first; tally by day.",
    "image_idea": "Three lane race track with seeds and day markers",
@@ -420,7 +420,8 @@
    "grow_days": 5,
    "standards": [
     "1.NBT.B.2",
-    "2.NBT.A.1"
+    "2.NBT.A.1",
+    "2-LS2-1"
    ],
    "brief": "Lay 100 radish seeds on a 10x10 grid on damp towel; count sprouted by tens and ones.",
    "image_idea": "10x10 grid with sprouted and unsprouted seeds colored, count 87",
@@ -434,7 +435,7 @@
    "topic": "structure",
    "phase": "plant",
    "minutes": 30,
-   "grow_days": 5,
+   "grow_days": 7,
    "standards": [
     "1-LS1-1"
    ],
@@ -484,7 +485,7 @@
    "topic": "light",
    "phase": "grow",
    "minutes": 25,
-   "grow_days": 6,
+   "grow_days": 7,
    "standards": [
     "1-LS1-1",
     "2-LS2-1"
@@ -501,9 +502,10 @@
    "topic": "light",
    "phase": "grow",
    "minutes": 35,
-   "grow_days": 5,
+   "grow_days": 6,
    "standards": [
-    "1-PS4-3"
+    "1-PS4-3",
+    "2-LS2-1"
    ],
    "brief": "Test clear, wax paper, foil/cardboard with flashlight; predict which lid grows the greenest sprouts; grow under each.",
    "image_idea": "Three lids with light beams passing fully, partly, not at all",
@@ -551,7 +553,7 @@
    "topic": "structure",
    "phase": "grow",
    "minutes": 30,
-   "grow_days": 14,
+   "grow_days": 16,
    "standards": [
     "1-LS3-1",
     "1-LS1-1"
@@ -584,7 +586,7 @@
    "topic": "engineering",
    "phase": "grow",
    "minutes": 45,
-   "grow_days": 7,
+   "grow_days": 5,
    "standards": [
     "K-2-ETS1-1",
     "K-2-ETS1-2",
@@ -619,7 +621,7 @@
    "topic": "chemistry",
    "phase": "harvest",
    "minutes": 40,
-   "grow_days": 4,
+   "grow_days": 5,
    "standards": [
     "2-PS1-1",
     "1-LS1-1"
@@ -654,8 +656,8 @@
    "minutes": 35,
    "grow_days": 1,
    "standards": [
-    "K-LS1-1",
-    "1-LS1-1"
+    "1-LS1-1",
+    "K-LS1-1"
    ],
    "brief": "Sort vegetables into root, stem, leaf, flower, seed; microgreens = stem + leaves. Tasting optional.",
    "image_idea": "Whole plant diagram with foods lined to each part",
@@ -671,8 +673,8 @@
    "minutes": 35,
    "grow_days": 1,
    "standards": [
-    "2.MD.D.10",
-    "1.MD.C.4"
+    "1.MD.C.4",
+    "2.MD.D.10"
    ],
    "brief": "Vote by smell or taste (option) on three greens; make picture graph then bar graph; ask how many more.",
    "image_idea": "Picture graph converting to bar graph",
@@ -688,7 +690,8 @@
    "minutes": 45,
    "grow_days": 1,
    "standards": [
-    "2-LS2-2"
+    "2-LS2-2",
+    "K-2-ETS1-2"
    ],
    "brief": "Model seed travel: fan, water tub, fuzzy sock. Build a traveling seed from craft bits around a pea.",
    "image_idea": "Three ways: wind parachute, floating, sticking to sock",
@@ -929,6 +932,7 @@
    "standards": [
     "5.G.A.2",
     "4.MD.A.1",
+    "5.NBT.B.7",
     "3-LS1-1"
    ],
    "brief": "Measure mean height of 5 tagged sprouts daily and plot line graph; describe slow-fast-slow.",
@@ -946,7 +950,8 @@
    "grow_days": 1,
    "standards": [
     "4.MD.B.4",
-    "5.MD.B.2"
+    "5.MD.B.2",
+    "5.NBT.B.7"
    ],
    "brief": "Measure 20 sprouts to nearest 1/8 or 1/4 inch or 0.5 cm; line plot; find middle, most common, outlier; fair share mean in grade 5.",
    "image_idea": "Line plot of heights with x marks, middle flagged",
@@ -979,7 +984,8 @@
    "grow_days": 12,
    "standards": [
     "5-LS1-1",
-    "5-LS2-1"
+    "5-LS2-1",
+    "5.NBT.B.7"
    ],
    "brief": "Weigh dry coir before and after (dry), and dried plants; van Helmont. Mass mainly from air and water. Honest caveat: microgreens draw much of early dry mass from seed; fresh mass gain is mostly water; full claim supported by van Helmont data.",
    "image_idea": "Balance with coir before/after and plant pile, arrows CO2 + water",
@@ -1063,8 +1069,9 @@
    "minutes": 45,
    "grow_days": 1,
    "standards": [
-    "5-PS3-1",
-    "5.NBT.A.3"
+    "5.NBT.A.3",
+    "5.NBT.B.7",
+    "5-PS3-1"
    ],
    "brief": "Compare sprout, microgreen, baby, mature greens; use FoodData Central tables per 100 g vs per serving.",
    "image_idea": "Four growth stages sprout, micro, baby, mature",
@@ -1081,6 +1088,7 @@
    "grow_days": 7,
    "standards": [
     "3-5-ETS1-1",
+    "3-5-ETS1-3",
     "5-ESS3-1"
    ],
    "brief": "Design a garden for a crew with limits on water, space, light; NASA Veggie; test a sealed mini grow bag 'plant pillow'.",
@@ -1099,6 +1107,7 @@
    "standards": [
     "3-5-ETS1-1",
     "3-5-ETS1-2",
+    "3-5-ETS1-3",
     "4-PS3-4"
    ],
    "brief": "Cardboard shelf model: hold 3 trays, light reaches each, load test with books.",
@@ -1115,8 +1124,10 @@
    "minutes": 45,
    "grow_days": 7,
    "standards": [
+    "4.MD.A.2",
     "5-ESS2-2",
-    "4.MD.A.2"
+    "5.NBT.B.7",
+    "3-5-ETS1-3"
    ],
    "brief": "Measure mL added daily, weigh tray, covered vs uncovered; total and per gram; compare with a tap left on.",
    "image_idea": "Bar graph with drops per day and tray on scale",
@@ -1168,7 +1179,8 @@
    "grow_days": 5,
    "standards": [
     "MS-LS2-2",
-    "MS-LS2-1"
+    "MS-LS2-1",
+    "7.RP.A.3"
    ],
    "brief": "Allelopathy bioassay with sunflower leaf/shoot or hull extract dilutions on radish/mustard germination; mixed results OK.",
    "image_idea": "Dilution series of dishes 0,25,50,100%",
@@ -1221,7 +1233,8 @@
    "grow_days": 1,
    "standards": [
     "MS-LS1-1",
-    "MS-LS1-2"
+    "MS-LS1-2",
+    "6.RP.A.3"
    ],
    "brief": "Wet mount of radish hypocotyl peel or onion skin; stain with iodine or methylene blue; label wall, nucleus; estimate size.",
    "image_idea": "Microscope field circle with stained cells labeled",
@@ -1238,7 +1251,8 @@
    "grow_days": 1,
    "standards": [
     "MS-LS1-3",
-    "MS-LS1-2"
+    "MS-LS1-2",
+    "6.RP.A.3"
    ],
    "brief": "Nail polish impression of sunflower/pea leaf; count stomata; density per mm2; upper vs lower.",
    "image_idea": "Stomata impression field with open/closed inset",
@@ -1255,7 +1269,8 @@
    "grow_days": 1,
    "standards": [
     "MS-LS1-6",
-    "MS-PS1-2"
+    "MS-PS1-2",
+    "6.RP.A.3"
    ],
    "brief": "Pea/sunflower/spinach leaf disks in bicarbonate; light vs dark; count floating per min; ET50.",
    "image_idea": "Cups with sunk and floating disks and small curve",
@@ -1289,7 +1304,8 @@
    "grow_days": 9,
    "standards": [
     "MS-LS1-5",
-    "6.SP.B.5"
+    "6.SP.B.5",
+    "6.RP.A.3"
    ],
    "brief": "8, 16, 24 h photoperiod with timer; fresh mass, height; DLI idea as rate x time.",
    "image_idea": "Three clock faces with trays and light bar lengths",
@@ -1306,7 +1322,8 @@
    "grow_days": 2,
    "standards": [
     "MS-ESS2-4",
-    "MS-LS1-3"
+    "MS-LS1-3",
+    "6.RP.A.3"
    ],
    "brief": "Tray on scale, bagged vs unbagged, fan vs still; mass lost; water cycle.",
    "image_idea": "Bagged tray with droplets, scale reading, arrows",
@@ -1340,7 +1357,8 @@
    "grow_days": 11,
    "standards": [
     "MS-LS1-5",
-    "MS-LS2-1"
+    "MS-LS2-1",
+    "7.RP.A.3"
    ],
    "brief": "Plain water vs half vs full strength fertilizer from true-leaf stage; seed reserves run out; extensions disagree - evaluate sources.",
    "image_idea": "Mass bars and seed reserve gauge depleting",
@@ -1357,7 +1375,8 @@
    "grow_days": 8,
    "standards": [
     "MS-LS1-5",
-    "MS-PS4-2"
+    "MS-PS4-2",
+    "6.RP.A.3"
    ],
    "brief": "Anthocyanin more in bright light; red cabbage/ red radish under bright vs dim; phone photo RGB measurement.",
    "image_idea": "Bright vs dim seedlings with RGB bars",
@@ -1462,7 +1481,8 @@
    "grow_days": 1,
    "standards": [
     "MS-LS1-5",
-    "MS-ETS1-2"
+    "MS-ETS1-2",
+    "7.RP.A.3"
    ],
    "brief": "Glitter/UV powder/cornstarch simulation of pathogens from seed to salad; find control points; no culturing.",
    "image_idea": "Chain links seed-water-hands-tools-storage with control points",
@@ -1479,6 +1499,7 @@
    "grow_days": 1,
    "standards": [
     "6.RP.A.3",
+    "7.RP.A.2",
     "MS-LS1-7"
    ],
    "brief": "Nutrient density per 100 g vs realistic serving using Xiao vitamin C range and FoodData; proportional reasoning.",
@@ -1496,7 +1517,8 @@
    "grow_days": 1,
    "standards": [
     "MS-ESS3-4",
-    "MS-ESS3-3"
+    "MS-ESS3-3",
+    "7.RP.A.1"
    ],
    "brief": "Claims: local always greener? OWID data 6% transport; classroom tray electricity; argue from evidence.",
    "image_idea": "Stacked bar of food emissions with transport slice",
@@ -1513,7 +1535,9 @@
    "grow_days": 5,
    "standards": [
     "HS-LS1-3",
-    "HSF-IF.B.6"
+    "HSF-IF.B.6",
+    "HSS-ID.B.6",
+    "HS-PS1-5"
    ],
    "brief": "Germination rate vs temperature; 5 temps; T50, 1/T50 vs T, base temperature extrapolation, Q10.",
    "image_idea": "Rate vs temperature line crossing x-axis at base temp",
@@ -1530,7 +1554,8 @@
    "grow_days": 4,
    "standards": [
     "HS-LS1-3",
-    "HSS-IC.B.5"
+    "HSS-IC.B.5",
+    "HSF-IF.B.6"
    ],
    "brief": "Hydropriming radish/sunflower: 0, 6, 12 h then dry back; cumulative germination curves; T50 interpolation; randomization test.",
    "image_idea": "Cumulative germination curves primed vs control",
@@ -1548,7 +1573,7 @@
    "standards": [
     "HSS-IC.B.3",
     "HSS-IC.B.5",
-    "HS-LS1-5"
+    "HSN-Q.A.1"
    ],
    "brief": "Randomized block design on a light shelf, three seeding rates; ANOVA or simulation; pseudoreplication warning.",
    "image_idea": "Shelf plan with 4 blocks x 3 treatments",
@@ -1582,7 +1607,8 @@
    "grow_days": 2,
    "standards": [
     "HS-LS1-3",
-    "HS-LS1-2"
+    "HS-LS1-2",
+    "HSF-IF.B.6"
    ],
    "brief": "Gravitropism time-lapse of radish roots rotated 90 deg; ImageJ angle; curve rate; decapped root option.",
    "image_idea": "Root angle sequence with protractor arcs over time",
@@ -1598,7 +1624,8 @@
    "minutes": 75,
    "grow_days": 1,
    "standards": [
-    "HS-LS1-4"
+    "HS-LS1-4",
+    "HSN-Q.A.3"
    ],
    "brief": "Root tip squash/prepared slides; mitotic index by zone; estimate time in phases.",
    "image_idea": "Root tip zones with phase cells labeled",
@@ -1615,7 +1642,8 @@
    "grow_days": 9,
    "standards": [
     "HS-LS1-5",
-    "HS-PS4-4"
+    "HS-PS4-4",
+    "HSN-Q.A.1"
    ],
    "brief": "Phone lux to PPFD to DLI; map a shelf; growth vs DLI; saturation.",
    "image_idea": "Shelf light map heat grid and DLI formula",
@@ -1632,7 +1660,8 @@
    "grow_days": 8,
    "standards": [
     "HS-PS4-4",
-    "HS-LS1-3"
+    "HS-LS1-3",
+    "HSS-IC.B.5"
    ],
    "brief": "Red:far-red; far-red LED or leaf filter; hypocotyl length; phytochrome toggles; safety on IR.",
    "image_idea": "Pr/Pfr switch with sun vs shade seedlings",
@@ -1649,7 +1678,8 @@
    "grow_days": 6,
    "standards": [
     "HS-LS1-3",
-    "HS-PS1-7"
+    "HS-PS1-7",
+    "HSN-Q.A.1"
    ],
    "brief": "Salt dose-response 0,25,50,100,150,200 mM NaCl; osmotic potential psi=-iCRT; EC50.",
    "image_idea": "Dose-response curve with psi axis",
@@ -1666,7 +1696,8 @@
    "grow_days": 10,
    "standards": [
     "HS-PS1-7",
-    "HSN-Q.A.1"
+    "HSN-Q.A.1",
+    "HSS-IC.B.5"
    ],
    "brief": "Hydroponic nutrient math: ppm N, molarity, dilution, EC; 0,50,100,200 ppm N trial.",
    "image_idea": "Dilution diagram stock to tank to tray with ppm",
@@ -1751,7 +1782,8 @@
    "grow_days": 1,
    "standards": [
     "HS-PS4-4",
-    "HS-LS1-5"
+    "HS-LS1-5",
+    "HSS-ID.B.6"
    ],
    "brief": "Extract chlorophyll in ethanol; dilution series; absorbance phone or spectrophotometer; A=εlc; light vs shade trays.",
    "image_idea": "Cuvettes dilution with straight line graph",

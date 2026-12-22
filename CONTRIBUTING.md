@@ -53,7 +53,7 @@ Quote any YAML string that contains a colon.
 
 Stop after Safety. `npm run finalize` adds *Learn more* and *Sources*.
 
-Length: Pre-K 350–600 words, K–2 500–800, 3–5 650–1000, 6–8 800–1200, 9–12 950–1500.
+Length, counting tables: Pre-K about 600–750 words, K–2 750–900, 3–5 950–1100, 6–8 1100–1400, 9–12 1300–1700. Cut before you add.
 
 ## House facts (keep these consistent)
 

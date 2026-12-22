@@ -77,3 +77,15 @@ Soaking, covering and harvest times draw on Utah State University Extension's gr
 
 ## Sources
 
+[^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>
+[^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
+[^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
+[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^fda-allergen]: U.S. Food and Drug Administration. “The FASTER Act: Sesame Is the Ninth Major Food Allergen.” <https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen>
+[^cdc-choking]: CDC. “Choking Hazards.” <https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html>
+[^cdc-under5]: CDC. “Safer Food Choices for Children Under 5 Years Old.” <https://www.cdc.gov/food-safety/foods/children-under-5.html>
+[^turner-2020]: Turner, E. R., Luo, Y., & Buchanan, R. L. Journal of Food Science (AGRIS record). “Microgreen nutrition, food safety, and shelf life: A review.” 2020. <https://agris.fao.org/search/en/records/65dfb0ed0f3e94b9e5db72f7>
+[^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>
+[^horti-fuzz]: HortiDaily. “Demystifying the 'Fuzz' in the Microgreen Tray.” <https://hortidaily.com/article/9628469/demystifying-the-fuzz-in-microgreen-tray>
+[^umn-damping]: University of Minnesota Extension. “How to Prevent Seedling Damping Off.” <https://extension.umn.edu/solve-problem/how-prevent-seedling-damping>

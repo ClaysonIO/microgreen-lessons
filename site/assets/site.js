@@ -32,7 +32,7 @@
     const items = $$('.lrow', list), found = $('[data-found]'), none = $('[data-none]');
     const run = (push = true) => {
       const f = Object.fromEntries(new FormData(form)), words = f.q.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
-      items.forEach((li) => { const d = li.dataset, ok = (!f.band || d.band === f.band) && (!f.topic || d.topic === f.topic) && (!f.days || +d.days <= +f.days) && (!f.seed || d.seeds.split(' ').includes(f.seed)) && words.every((w) => d.text.includes(w)); li.hidden = !ok; n += ok; });
+      items.forEach((li) => { const d = li.dataset, ok = (!f.band || d.band === f.band) && (!f.topic || d.topic === f.topic) && (!f.days || +d.days <= +f.days) && (!f.seed || d.seeds.split('|').includes(f.seed)) && words.every((w) => d.text.includes(w)); li.hidden = !ok; n += ok; });
       found.textContent = `${n} lesson${n === 1 ? '' : 's'}`; none.hidden = n > 0;
       if (push) { const p = new URLSearchParams(Object.entries(f).filter(([, v]) => v)); history.replaceState(null, '', p.size ? '?' + p : location.pathname); }
     };
