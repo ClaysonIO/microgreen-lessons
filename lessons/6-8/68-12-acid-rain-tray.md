@@ -7,13 +7,13 @@ topic: water
 phase: grow
 minutes: 50
 grow_days: 8
-summary: Students water radish with model rain from about pH 3 to pH 8 and use an extra control to ask whether acidity alone explains the damage.
+summary: Students water radish with model rain from about pH 3 to pH 8 and use an extra control to check that the acid, not the rest of the vinegar, does the damage.
 question: How does the pH of water affect how radish seeds sprout and grow?
 seeds: [radish]
 standards: [MS-LS1-5, MS-ESS3-3]
 image: ../images/68-12.svg
 image_alt: "A pH scale from 3 to 9 with five cups of radish below it. In this example the pH 3 cup has almost no seedlings, the pH 4 cup has short ones, and the cups at pH 5.5, 7 and 8 look alike. A sixth cup holds pH 4 water brought back to pH 7."
-learn_more: [te-cabbage, acs-cabbage, uf-lettuce]
+learn_more: [os-nutrition, acs-cabbage, uf-lettuce]
 ---
 
 # Acid Rain Tray
@@ -96,9 +96,9 @@ Vinegar is not a perfect stand-in for acid rain. Real acid rain contains mostly 
 
 ![Two beakers at pH 4. The sulfuric acid beaker shows four hydrogen ions. The vinegar beaker shows the same four plus 23 whole acetic acid molecules.](../images/68-12-b.svg)
 
-So vinegar water has a large extra supply of acid at the same pH. Acetic acid can also harm plant cells directly. That makes it a **confounding variable**. Cup C helps separate the two. It holds the same vinegar as cup 4, but most of the acid has been turned into acetate at a neutral pH.
+So vinegar water has a large extra supply of acid at the same pH. Acetic acid can also harm plant cells directly. That makes it a **confounding variable**. Cup C checks one part of this. It holds the same vinegar as cup 4, but most of the acid has been turned into acetate at a neutral pH.
 
-- If C grows like 7 and 4 does not, the acid was the problem, not the acetate.
+- If C grows like 7 and 4 does not, the acid was the problem, not the acetate. Cup C cannot tell low pH from whole acetic acid molecules, because neutralizing removes both. A second acid, such as citric, would.
 - If C also grows poorly, something other than pH is at work. Sodium from the baking soda is one suspect, because seedlings are sensitive to salt.[^salt-bmc]
 
 Results vary. Often pH 5.5, 7 and 8 look alike, because the coir and tap water buffer small changes. Finding no difference there is a real result.
@@ -141,12 +141,12 @@ Results vary. Often pH 5.5, 7 and 8 look alike, because the coir and tap water b
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Red Cabbage Chemistry](https://www.teachengineering.org/activities/view/wst_environmental_lesson02_activity3) (TeachEngineering)
+- [31.1 Nutritional Requirements of Plants](https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants) (OpenStax, Biology 2e)
 - [Red Cabbage Indicator](https://acs.org/education/activities/red-cabbage-indicator.html) (American Chemical Society)
 - [Growing Lettuce in Small Hydroponic Systems (HS1422)](https://ask.ifas.ufl.edu/publication/HS1422) (UF/IFAS Extension)
 
 ## Sources
 
 [^os-nutrition]: OpenStax, Biology 2e. “31.1 Nutritional Requirements of Plants.” <https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants>
-[^salt-bmc]: Almagro-Lopez, C., et al. BMC Plant Biology. “Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages.” 2025. <https://link.springer.com/article/10.1186/s12870-025-06723-3>
+[^salt-bmc]: Almagro-Lopez, A., et al. BMC Plant Biology. “Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages.” 2025. <https://link.springer.com/article/10.1186/s12870-025-06723-3>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

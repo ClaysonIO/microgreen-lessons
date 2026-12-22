@@ -80,6 +80,8 @@ For the class:
 
 **Days 2 to 9: grow (5 minutes a day)**
 
+Before a weekend, water well on Friday afternoon and again first thing on Monday. Skip the weekend log entries and note the gap.
+
 9. Run the lamp 16 hours a day. Give every container water when it needs it, aiming for equal dampness. Bright spots dry faster, so equal volumes would not be fair here.
 10. Measure light at each level again on day 5, and temperature at each level daily.
 
@@ -147,7 +149,7 @@ Example data, invented (means of three containers):
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
 [^msu-sensors]: Michigan State University. “Making Sense of Light Sensors (PDF).” <https://www.canr.msu.edu/floriculture/uploads/files/MakingSenseofLightSensors.pdf>
 [^vt-light]: Stallknecht, E. Virginia Cooperative Extension. “Calculating and Using Daily Light Integral (DLI): An Introductory Guide (SPES-720).” <https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html>
-[^msu-dli]: Michigan State University Extension. “Daily Light Integral Defined.” <https://www.canr.msu.edu/resources/daily_light_integral_defined>
-[^purdue-dli]: Purdue Extension. “Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF).” <https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf>
+[^msu-dli]: Runkle, E. Michigan State University Extension. “Daily Light Integral Defined.” 2006. <https://www.canr.msu.edu/resources/daily_light_integral_defined>
+[^purdue-dli]: Torres, A. P., & Lopez, R. G. Purdue Extension. “Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF).” <https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf>
 [^os-photo]: OpenStax, Biology 2e. “8.1 Overview of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>

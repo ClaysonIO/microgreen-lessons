@@ -10,7 +10,7 @@ grow_days: 1
 summary: Teams run a paper salad line with a glowing tracer, map how contamination spreads, then spend a small budget on controls and measure the drop.
 question: Where should a grower act to stop germs from traveling from seed to salad?
 seeds: []
-standards: [MS-LS1-5, MS-ETS1-2, 7.RP.A.3]
+standards: [MS-ETS1-2, 7.RP.A.3]
 image: ../images/68-20.svg
 image_alt: "Two chains with five links each: seeds, water bottle, hands, scissors and box. In the top chain, glowing dots start on the bottle handle and reach the hands, scissors and box. In the bottom chain, hands are washed after touching the bottle, so the hands, scissors and box stay clean."
 learn_more: [turner-2020, psu-sprouts, cdc-hands]
@@ -149,7 +149,7 @@ Your counts depend on how much powder was used and how much people touched. A sm
 
 ## Sources
 
-[^psu-sprouts]: Penn State Extension. “What You Should Know About Sprouts.” <https://extension.psu.edu/what-you-should-know-about-sprouts>
+[^psu-sprouts]: Penn State Extension. “What You Should Know About Sprouts.” 2005. <https://extension.psu.edu/what-you-should-know-about-sprouts>
 [^cdc-sprouts]: CDC (archive). “Raw Sprouts: Advice to Consumers, Restaurants, and Retailers.” 2018. <https://archive.cdc.gov/www_cdc_gov/salmonella/montevideo-01-18/advice.html>
 [^fda-sprouts-2026]: U.S. Food and Drug Administration. “Outbreak Investigation of Shiga Toxin-Producing E. coli and Salmonella: Sprouts (August 2026).” 2026. <https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-shiga-toxin-producing-e-coli-salmonella-sprouts-august-2026>
 [^turner-2020]: Turner, E. R., Luo, Y., & Buchanan, R. L. Journal of Food Science (AGRIS record). “Microgreen nutrition, food safety, and shelf life: A review.” 2020. <https://agris.fao.org/search/en/records/65dfb0ed0f3e94b9e5db72f7>

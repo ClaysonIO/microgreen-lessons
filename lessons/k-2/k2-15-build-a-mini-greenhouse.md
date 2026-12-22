@@ -43,7 +43,6 @@ For each group of four:
 - Clear plastic wrap, tape, craft sticks and rubber bands
 - 1 tablespoon and water
 
-For the class: a room thermometer
 
 ## Before class
 

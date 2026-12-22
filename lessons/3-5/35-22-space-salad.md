@@ -116,7 +116,7 @@ If few seeds grew, that is useful. Look at whether the coir was soaked, dry or n
 ## Adapt it
 
 - **Make it simpler:** All crews build the same bag with two 3 cm slits, and focus on the log.
-- **Go further:** Build a second bag with your one improvement. Older students can join NASA's plant challenge, Growing Beyond Earth.[^nasa-gbe]
+- **Go further:** Build a second bag with your one improvement. Middle and high school classes can take part in Growing Beyond Earth, a Fairchild Tropical Botanic Garden project with NASA.[^nasa-gbe]
 - **No kit? No time?** Do steps 1 to 4 and make a labeled poster of the design.
 
 ## Safety

@@ -73,7 +73,7 @@ For each group of three or four:
 
 **Measure (15 minutes, plus the next day)**
 
-9. Take readings at 0, 30 and 60 minutes. Let the camera run on for at least 6 hours, or take single photos through the day.
+9. Take readings at 0 and 30 minutes in class. Read 60 minutes and later from the time-lapse next class. Let the camera run on for at least 6 hours, or take single photos through the day.
 10. Next class, measure the later frames. Then plot tip angle against time for each root in a pale color and the group mean in a dark one.
 11. Calculate the average rate of turning for each interval: change in angle divided by change in time, in degrees per hour.
 

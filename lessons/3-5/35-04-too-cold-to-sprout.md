@@ -10,7 +10,7 @@ grow_days: 7
 summary: Students keep radish seeds in a fridge, a room and a warm spot, track the temperature, then warm the cold seeds to see if they wake up.
 question: How does temperature change whether and when radish seeds sprout?
 seeds: [radish]
-standards: [3-LS4-3, 3-ESS2-2, 5-LS1-1]
+standards: [3-LS4-3, 3-ESS2-2]
 image: ../images/35-04.svg
 image_alt: "Three dark boxes with thermometers on day 3. In the fridge at 4 degrees Celsius the seeds have not changed. At 21 degrees they have roots. At 28 degrees the roots are longer. On day 4 the cold bag moves to the room, and by day 7 its seeds have roots too."
 learn_more: [osu-temp, uc-temp, psu-gdd]
@@ -125,17 +125,18 @@ This helps seeds survive outdoors. A seed that sprouted during one mild winter d
 - An adult sets up the heat mat or warm spot, keeps water away from the plug and checks that it stays below 35 °C.
 - Use thermometers without mercury. Report broken ones and do not touch the pieces.
 - Radish is related to mustard, so check for mustard allergy.[^mustard-allergy] Do not eat the seeds. Wash hands afterward.
+- If a bag or towel shows mold or smells bad, do not open it. Seal it in a second bag and put it in the trash.
 
 ## Learn more
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Soil Temperature Conditions for Vegetable Seed Germination](https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination) (Oregon State University Extension)
-- [Soil Temperature Conditions for Vegetable Seed Germination](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) (University of California Agriculture and Natural Resources)
+- [Seed Germination Temperature and Timing](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) (University of California Agriculture and Natural Resources)
 - [Understanding Growing Degree Days](https://extension.psu.edu/understanding-growing-degree-days) (Penn State Extension)
 
 ## Sources
 
 [^osu-temp]: Oregon State University Extension. “Soil Temperature Conditions for Vegetable Seed Germination.” <https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination>
-[^uc-temp]: University of California Agriculture and Natural Resources. “Soil Temperature Conditions for Vegetable Seed Germination.” <https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing>
-[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
+[^uc-temp]: University of California Agriculture and Natural Resources. “Seed Germination Temperature and Timing.” <https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen.” 2017. <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html>

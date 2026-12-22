@@ -51,12 +51,12 @@ For each group of three or four:
 
 - Burette (25 or 50 mL), stand, 100 mL flasks, 10 mL and 25 mL pipettes, 100 mL volumetric flask or cylinder
 - Mortar, pestle, pinch of clean sand, funnel, coffee filters, ice, balance, 2 zip-top bags
-- White paper to stand the flask on, and goggles
+- White paper to stand the flask on, goggles and gloves
 
 ## Before class
 
 - Plan for testing on days 0, 1 and 3 of storage, such as Tuesday, Wednesday and Friday. Sow the trays 8 to 12 days before.
-- Make fresh standard on every testing day, because vitamin C oxidizes in air.[^sb-vitc]
+- Make fresh standard on every testing day,[^sb-vitc] because vitamin C oxidizes in air.
 - Test one titration yourself. If a standard needs less than 8 mL or more than 20 mL, adjust the iodine.
 - If your trays fall short, halve every mass and volume in the extraction, or buy the greens.
 
@@ -126,6 +126,7 @@ After harvest, microgreens wilt, decay and lose nutrients quickly.[^turner-2020]
 ## Safety
 
 - Iodine tincture contains alcohol and is flammable. Dilute it away from flames. It stains skin and cloth and irritates eyes. Wear goggles and gloves, and give students with iodine sensitivity another role.
+- Check stored bags through the plastic first. If you see mold or slime, do not open the bag. Record "spoiled", put it in the trash still sealed, and use the class data.
 - Do not eat stored, ground or titrated greens, and do not drink the standard.
 - Before disposal, add ascorbic acid until the iodine color is gone, then rinse down the sink with plenty of water if your school allows.
 - Radish is related to mustard. Check for allergies.

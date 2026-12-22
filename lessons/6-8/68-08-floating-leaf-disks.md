@@ -41,6 +41,7 @@ For each group of four:
 
 - 40 leaf disks, about 6 mm wide, cut with a hole punch or firm straw
 - 10 mL plastic syringe **without a needle**
+- Goggles
 - 3 clear cups, 150 mL or larger
 - 250 mL bicarbonate solution and 125 mL plain solution (recipes below)
 - Bright LED lamp, foil or a box that covers one cup, timer, soft paintbrush for stirring
@@ -121,7 +122,7 @@ In the example, 4 disks float at 8 minutes and 6 at 9 minutes, so the ET50 is ab
 ## Safety
 
 - Use needle-free syringes only. Count them out and back in.
-- Never point a syringe at anyone's face. The plunger can pop free.
+- Wear goggles while sinking the disks. Never point a syringe at anyone's face. The plunger can pop free and the solution can squirt.
 - Keep the lamp and plug away from the cups, dry your hands before you touch either, and do not look straight at a bright LED.
 - Wipe up soapy spills, which are slippery.
 - Check for sunflower, seed, pea and other legume allergies when choosing leaves.

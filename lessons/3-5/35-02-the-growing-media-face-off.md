@@ -122,7 +122,7 @@ This decision matrix uses example data. Water held counts double.
 
 ## Safety
 
-- Only an adult handles dry coir and potting mix. Wet them before students touch them, and keep faces away from the dust.
+- Only an adult fills the cups with dry coir and potting mix. Students do not stir, tip or blow on the dry cups, and they keep faces back while pouring the water slowly.
 - Mop up spills quickly. Wet floors are slippery.
 - Check for mustard allergy, because radish is a close relative. Do not taste these plants.
 - Wash hands with soap for 20 seconds after handling the media.[^cdc-hands]

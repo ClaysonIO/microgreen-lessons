@@ -110,5 +110,5 @@ You may find a surprise, such as a sprout with three seed leaves. This happens n
 
 ## Sources
 
-[^nsta-k2]: National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>
+[^nsta-k2]: Roy, K. National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” 2024. <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

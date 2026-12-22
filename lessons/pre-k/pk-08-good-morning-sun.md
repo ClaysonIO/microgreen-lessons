@@ -6,7 +6,7 @@ grades: "Pre-K"
 topic: light
 phase: grow
 minutes: 15
-grow_days: 8
+grow_days: 11
 summary: Children keep one cup of sprouts in the light and one under a box, then watch yellow sprouts turn green.
 question: What does light do for sprouts?
 seeds: [radish]
@@ -109,10 +109,10 @@ Leaves use light to make the plant's food.[^os-photo] The yellow sprouts were li
 
 - [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 - [How Does Your Garden Grow? (Grades K-2)](https://agclassroom.org/matrix/lessons/364/) (National Agriculture in the Classroom)
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 
 ## Sources
 
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^os-photo]: OpenStax, Biology 2e. “8.1 Overview of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis>

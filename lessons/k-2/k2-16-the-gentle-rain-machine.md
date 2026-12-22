@@ -128,4 +128,4 @@ Tiny holes have a cost. They empty slowly and can clog. An engineer looks for a 
 ## Sources
 
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>
-[^nsta-k2]: National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>
+[^nsta-k2]: Roy, K. National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” 2024. <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>

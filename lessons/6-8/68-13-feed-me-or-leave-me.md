@@ -50,6 +50,7 @@ Per group of four:
 - Coir with no added fertilizer (check the bag), 2.5 cm deep
 - Radish seed, 3 g per tray
 - 50 mL measuring cup, scissors, ruler, 3 paper towels
+- Goggles for students who mix or pour the solutions
 
 ## Before class
 
@@ -160,6 +161,6 @@ Look at the spread as well as the means. In this example the two fed groups over
 [^os-nutrition]: OpenStax, Biology 2e. “31.1 Nutritional Requirements of Plants.” <https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^psu-growing]: Penn State Extension. “Growing Microgreens.” <https://extension.psu.edu/growing-microgreens>
-[^agris-fert]: AGRIS / FAO. “Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species.” <https://agris.fao.org/search/fr/records/675ac6390ce2cede71d10ffb>
+[^agris-fert]: Li, T., Lalk, G. T., & Bi, G. Horticulturae. “Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species.” 2021. <https://www.mdpi.com/2311-7524/7/2/14>
 [^mdpi-fert]: Li, T., Arthur, J. D., & Bi, G. Horticulturae. “Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate.” 2023. <https://mdpi.com/2311-7524/9/11/1217>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

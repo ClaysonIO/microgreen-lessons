@@ -6,7 +6,7 @@ grades: "K–2"
 topic: structure
 phase: plant
 minutes: 30
-grow_days: 7
+grow_days: 8
 summary: Students press beans against a clear cup pointing four different ways and watch where the roots and stems go.
 question: If we plant a seed upside down, will its root grow the wrong way?
 seeds: [bean]
@@ -55,7 +55,7 @@ For each group of four:
 
 **Day 1: plant (30 minutes)**
 
-1. Find the scar on the curved side of a bean. Say, "The root will come out close to this scar."
+1. Find the scar on the inside edge of a bean, where it dips in. Say, "The root will come out close to this scar."
 2. Fold one paper towel to line the inside of the cup. Stuff the rest into the middle so the lining presses against the wall. Spray until all of it is damp. Pour off any puddle.
 3. Slide in four beans between the lining and the wall. Put them halfway up and well apart. Point one scar up, one down, one left and one right.
 4. On the outside of the cup, write U, D, L or R above each bean.

@@ -49,7 +49,7 @@ For the class: one extra box with a hole but no baffles, and a bright window or 
 
 ## Before class
 
-- **Five days ahead (a Wednesday):** soak peas 6 to 12 hours, then plant four in each small cup of damp coir, no taller than 8 cm. Keep them covered for 3 days, then in ordinary light. Building day is Monday, day 5. The maze ends on day 14, a Wednesday.
+- **Five days ahead (a Wednesday):** start the soak on Tuesday afternoon or first thing Wednesday (6 to 12 hours), then plant four in each small cup of damp coir, no taller than 8 cm. Cover them, and uncover on Friday afternoon so they are in ordinary light over the weekend. Building day is Monday, day 5. The maze ends on day 14, a Wednesday.
 - Sow two more cups than you need, and choose cups with similar plants.
 - Cut a 3 cm hole near one top corner of every box when the box stands on its short end. An adult uses the craft knife.
 - Build the no-baffle box yourself.

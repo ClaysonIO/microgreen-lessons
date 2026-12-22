@@ -46,7 +46,7 @@ For one class tray, about 25 x 50 cm:
 
 ## Before class
 
-- Plant on a Monday or Tuesday, so the first changes come on school days.
+- Plant on a Monday, so drawing days are school days.
 - Wet the coir yourself. It should feel like a wrung-out sponge.
 - Plan for three children at the tray while the rest sing. Swap for each step.
 - Plant a small spare cup the same day in case the tray fails.
@@ -66,10 +66,10 @@ For one class tray, about 25 x 50 cm:
 **Days 2 to 10: care (5 minutes a day)**
 
 8. Mist once a day if the top looks dry.
-9. When most seeds have a root and small stems are pushing up, usually day 2 or 3, take the cover off for good. Move the tray to a bright window or under a lamp.
-10. Once the plants stand up, pour a little water in the bottom tray instead of spraying. Tip out what is left after 20 minutes.
+9. When most seeds have a root and small stems are pushing up, usually day 2 or 3, take the cover off for good. Move the tray to a bright window or under a lamp (adults handle the plug).
+10. Once the plants stand up, pour a little water in the bottom tray instead of spraying. Tip out what is left after 20 minutes. On Fridays, water from below and move the tray out of sun.
 
-![What the tray may look like: seeds on day 1, small hooked stems on day 3, open leaves on day 6, and tall green plants on day 10.](../images/pk-04-b.svg)
+![What the tray may look like: seeds on day 1, small hooked stems on day 3, open leaves on day 5, and tall green plants on day 10.](../images/pk-04-b.svg)
 
 ## What is happening
 
@@ -81,7 +81,7 @@ Your days may not match the picture. A cool room slows everything down. A few se
 
 Choose one "garden reporter" each day to draw what is there.
 
-| Day 1 | Day 3 | Day 6 | Day 10 |
+| Day 1 | Day 3 | Day 5 | Day 10 |
 | --- | --- | --- | --- |
 | *(draw)* | *(draw)* | *(draw)* | *(draw)* |
 

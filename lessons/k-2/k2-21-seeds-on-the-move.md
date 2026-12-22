@@ -82,9 +82,9 @@ For the stations:
 
 ## What is happening
 
-Seeds that land far from the parent plant have more room, light and water. Wind, water and animals all move seeds.[^disperse-pbs]
+Seeds that land far from the parent plant have more room, light and water. Wind, water and animals all move seeds.[^disperse-nps]
 
-Wind seeds are light and have fluff or wings that catch the air. Water seeds float. Some seeds have hooks that catch on fur, and the animal drops them somewhere else. The sock is a model of an animal's fur. Animals also carry seeds inside fruits they eat, or bury them and forget them.[^disperse-nps]
+Wind seeds are light and have fluff or wings that catch the air. Water seeds float. Some seeds have hooks that catch on fur, and the animal drops them somewhere else.[^disperse-pbs] The sock is a model of an animal's fur. Animals also carry seeds inside fruits they eat, or bury them and forget them.
 
 A real pea has none of these parts. Peas grow in pods, and dry pods can split and flick the peas a short way. People do most of the moving now.
 
@@ -131,5 +131,5 @@ A dry pea is much heavier than a dandelion seed. A parachute may only slow it do
 
 ## Sources
 
-[^disperse-pbs]: Royal Horticultural Society. “Seed Dispersal.” <https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/seed-dispersal>
 [^disperse-nps]: Project Learning Tree. “Family Activity: Have Seeds, Will Travel.” <https://www.plt.org/family-activity/have-seeds-will-travel/>
+[^disperse-pbs]: Royal Horticultural Society. “Seed Dispersal.” <https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/seed-dispersal>

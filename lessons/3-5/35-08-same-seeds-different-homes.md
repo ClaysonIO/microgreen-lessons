@@ -131,11 +131,11 @@ Its leaves often turn green within a day or two. Its long stem does not shrink b
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [Seed and Seedling Biology](https://extension.psu.edu/seed-and-seedling-biology) (Penn State Extension)
 
 ## Sources
 
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
-[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen.” 2017. <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html>

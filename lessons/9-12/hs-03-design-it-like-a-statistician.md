@@ -77,6 +77,8 @@ For one class experiment:
 
 **Days 2 to 8: treat everything alike (5 minutes a day)**
 
+Before the weekend, give every container the same larger measured volume on Friday afternoon, by block.
+
 7. Uncover all the containers on the same day, usually day 2 or 3, and turn the lights on. Water by block: finish one block before starting the next, and give every container the same measured volume.
 8. Note any mold, tipping or missed watering, with the container's label.
 

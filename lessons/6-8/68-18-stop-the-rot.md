@@ -54,6 +54,7 @@ Per class:
 
 ## Before class
 
+- Check your calendar: the daily readings must cross a weekend. Sow on a Monday and build on Wednesday. Take the version 1 readings on Thursday, Friday and the next Monday, redesign that Monday, and retest Tuesday to Thursday. On Friday, pour back the lost water and switch the fans off. Monday's water loss then covers three days, so divide it by 3.
 - Sow every tray 2 days ahead with exactly 100 seeds, spread evenly. Keep them covered until the build. Sow the baseline too, plus a spare.
 - An adult makes the vent holes. Use a hand drill or a hot nail, 6 mm wide, where teams mark them.
 - Use new or cleaned trays and fresh coir. Do not use garden soil. Used trays can be soaked for 30 minutes in 10% household bleach by an adult, then rinsed.[^umn-damping]
@@ -78,7 +79,7 @@ Per class:
 4. Build it. Stand the hygrometer on a bottle cap at leaf height, not on wet coir.
 5. Weigh the whole box and record its mass. Set all boxes under the same light.
 
-**Days 3 to 5: test (5 minutes a day)**
+**Days 3 to 5: test (5 minutes a day on three school days)**
 
 6. At the same time each day, read the humidity and temperature without lifting the lid.
 7. Weigh the box. The mass it lost is water that evaporated and left. 1 g of water is 1 mL.
@@ -90,7 +91,7 @@ Per class:
 10. Post every team's price, humidity, water loss and fallen count.
 11. Find the best feature in at least two other designs. Combine them with yours in version 2. Stay within 10 points.
 
-**Days 6 to 8: retest (5 minutes a day)**
+**Days 6 to 8: retest (5 minutes a day on three school days)**
 
 12. Repeat steps 6 to 9. Compare version 2 with version 1 and the baseline.
 

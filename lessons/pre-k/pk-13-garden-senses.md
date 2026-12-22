@@ -65,7 +65,7 @@ Each sense tells us something different. Eyes find color. Fingers find out if a 
 
 Radish belongs to the mustard family. When its leaves are crushed, it makes a sharp, peppery smell. Peas are in a different family and smell mild and green, a bit like cut grass. Fresh stems are full of water, so they can snap. A wilted stem just bends.
 
-People do eat microgreens. We do not taste them at school because raw sprouts can carry germs that make children under 5 sick.[^cdc-under5] Young children should not put any part of a plant in their mouths unless an adult says it is safe.[^nsta-k2]
+People do eat microgreens. We do not taste them at school. Raw sprouts, their close cousins, can carry germs that make children under 5 sick,[^cdc-under5] and raw microgreens are not risk-free either.[^turner-2020] Young children should not put any part of a plant in their mouths unless an adult says it is safe.[^nsta-k2]
 
 ## Record and discuss
 
@@ -106,4 +106,5 @@ People do eat microgreens. We do not taste them at school because raw sprouts ca
 ## Sources
 
 [^cdc-under5]: CDC. “Safer Food Choices for Children Under 5 Years Old.” <https://www.cdc.gov/food-safety/foods/children-under-5.html>
-[^nsta-k2]: National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>
+[^turner-2020]: Turner, E. R., Luo, Y., & Buchanan, R. L. Journal of Food Science (AGRIS record). “Microgreen nutrition, food safety, and shelf life: A review.” 2020. <https://agris.fao.org/search/en/records/65dfb0ed0f3e94b9e5db72f7>
+[^nsta-k2]: Roy, K. National Science Teaching Association. “Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols.” 2024. <https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols>

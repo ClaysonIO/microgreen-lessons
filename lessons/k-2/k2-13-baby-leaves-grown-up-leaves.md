@@ -10,7 +10,7 @@ grow_days: 16
 summary: Students let some radish plants grow past harvest and compare their first two leaves with the new ones that follow.
 question: Do a plant's first leaves look like its later leaves?
 seeds: [radish]
-standards: [1-LS3-1, 1-LS1-1]
+standards: [1-LS3-1]
 image: ../images/k2-13.svg
 image_alt: "A young radish plant with two smooth, heart-shaped seed leaves on the stem and two bumpy true leaves above them. At the left, a large seed leaf: smooth edge, heart shape, 2 of them. At the right, a large true leaf: bumpy edge, often hairy, more keep coming."
 learn_more: [kg-parts, psu-guide, agc-grow]
@@ -74,7 +74,7 @@ True leaves grow later, from the tip between the seed leaves. In radish they hav
 
 A common mix-up is that the seed leaves *turn into* the true leaves. They do not. Both kinds are on the plant at the same time, which students can see for themselves.
 
-Young plants look like their parents, but not exactly. Growers use the first true leaves as a sign too. Many cut microgreens when the seed leaves are open or the first true leaves appear.[^psu-guide]
+Young plants look like their parents, but not exactly. Growers use the first true leaves as a sign too. Many cut microgreens when the seed leaves are open or the first true leaves appear.[^psu-abcs]
 
 ## Record and discuss
 
@@ -118,4 +118,4 @@ Young plants look like their parents, but not exactly. Growers use the first tru
 ## Sources
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^psu-guide]: Penn State Extension. “A Step-By-Step Guide for Growing Microgreens at Home.” <https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home>
+[^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>

@@ -6,7 +6,7 @@ grades: "1–2"
 topic: seeds
 phase: plant
 minutes: 30
-grow_days: 5
+grow_days: 8
 summary: Students sprout radish seeds in the light and under a dark box, then find out what light does and does not do.
 question: Will radish seeds sprout in the dark?
 seeds: [radish]

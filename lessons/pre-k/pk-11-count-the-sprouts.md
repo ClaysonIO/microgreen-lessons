@@ -57,7 +57,7 @@ For a group of three to five:
 2. Children spoon damp coir into the cells, almost to the top.
 3. Point to the first number. Ask, "How many holes does this one need?" A child pokes that many holes, one knuckle deep. Count each poke aloud.
 4. Drop one pea into each hole yourself. Children count along: "One, two, three."
-5. Children push the coir over the holes and mist five times.
+5. Push the coir over the holes yourself. Children mist five times.
 6. Children tape paper dots in the *Seeds* row of the chart, one dot for each seed.
 
 **Days 2 to 7: care (2 minutes)**
@@ -75,7 +75,7 @@ For a group of three to five:
 
 One seed makes one new plant, so the biggest number you can get is the number you planted. You may get fewer. Some seeds are old or damaged, and some are just slow. A cell marked 5 with four sprouts is not a mistake. It is what we found.
 
-Growers cut pea shoots about 8 to 10 days after planting,[^usu-grow] so most of yours should show by then. The pea itself stays under the coir. To find a missing one, dig gently and look.
+Growers cut pea shoots about 8 to 10 days after planting,[^usu-grow] so most of yours should show by then. The pea itself stays under the coir. To find a missing one, an adult digs gently and shows it.
 
 ## Record and discuss
 
@@ -100,7 +100,7 @@ Growers cut pea shoots about 8 to 10 days after planting,[^usu-grow] so most of 
 
 ## Safety
 
-- Whole peas are a choking hazard, so only adults handle them.[^cdc-choking]
+- Whole peas are a choking hazard, so only adults handle them.[^cdc-choking] Keep the planted carton out of reach between sessions. Count the peas in, and take out any that have not sprouted at the end.
 - Check for pea, peanut and other legume allergies.
 - Used egg cartons can carry germs and traces of egg. Use new ones.
 - Do not taste the peas or shoots. Wash hands with soap at the end.

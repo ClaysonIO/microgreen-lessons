@@ -87,7 +87,7 @@ For the class: one screen or printouts from USDA FoodData Central
 
 ![Two bar charts of example data. In 100 grams, the microgreen has 80 milligrams and the full-grown leaf 40. In one serving, 10 grams of microgreens give 8 milligrams and 60 grams of full-grown leaf give 24.](../images/35-21-b.svg)
 
-What about real microgreens? Scientists measured 25 kinds from stores. Vitamin C ranged from 20.4 to 147.0 mg in 100 g.[^xiao-2012] That is a huge spread, so "microgreens" is not one number. The highest vitamin C was in red cabbage microgreens, but other kinds led for other nutrients.[^ars-punch]
+What about real microgreens? Scientists measured 25 kinds sold commercially. Vitamin C ranged from 20.4 to 147.0 mg in 100 g.[^xiao-2012] That is a huge spread, so "microgreens" is not one number. The highest vitamin C was in red cabbage microgreens, but other kinds led for other nutrients.[^ars-punch]
 
 The seed leaves tested were generally richer than full-grown leaves, gram for gram.[^xiao-2012] That does not make big leaves poor food. A mix of greens in amounts you enjoy is a good plan.
 

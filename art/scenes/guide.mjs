@@ -1,6 +1,6 @@
 import * as D from '../draw.mjs';
 const { C } = D;
-const stages = [['Day 0', 'Sow'], ['Day 2', 'Roots'], ['Day 4', 'Uncover'], ['Day 7', 'Green up'], ['Day 10', 'Harvest']];
+const stages = [['Day 0', 'Sow'], ['Day 2', 'Roots'], ['Day 3', 'Uncover'], ['Day 7', 'Green up'], ['Day 10', 'Harvest']];
 const w = 208, gap = 24, x0 = 32;
 let s = '';
 stages.forEach(([d, t], i) => {

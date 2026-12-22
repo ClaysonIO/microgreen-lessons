@@ -169,7 +169,7 @@ scenes['hs-05-b'] = (() => {
   o += D.line(ax.X(60), ax.Y(14), ax.X(90), ax.Y(14), C.ink, 3) + D.line(ax.X(90), ax.Y(14), ax.X(90), ax.Y(27), C.ink, 3);
   o += D.rect(694, 180, 232, 212, D.TINT.light, { r: 14 }) + B(810, 218, 'Steepest part', 23) + T(810, 256, '13° in 30 min', 23) + B(810, 292, '= 26° per hour', 24) + T(810, 334, 'Then it slows as', 21) + T(810, 362, 'the tip nears 90°', 21);
   o += D.exampleTag(810, 540);
-  return D.scene({ title: 'Root tip angle over time', desc: 'The whole root bends fastest between 60 and 120 minutes and levels off near 77 degrees. The root without its tip stays almost horizontal.', topic: 'structure' }, o);
+  return D.scene({ title: 'Root tip angle over time', desc: 'The whole root bends fastest between 60 and 90 minutes and levels off near 77 degrees. The root without its tip stays almost horizontal.', topic: 'structure' }, o);
 })();
 
 /* ---------- hs-06 ---------- */

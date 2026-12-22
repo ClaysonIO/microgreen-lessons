@@ -10,7 +10,7 @@ grow_days: 5
 summary: Students plan and run a fair test to find out whether soaking pea seeds for 0, 4 or 12 hours helps them sprout sooner.
 question: Does soaking pea seeds help them sprout sooner?
 seeds: [pea]
-standards: [3-5-ETS1-3, 5-LS1-1]
+standards: [3-5-ETS1-3]
 image: ../images/35-01.svg
 image_alt: "Three lanes. Peas soak for 0, 4 or 12 hours, then ten peas from each soak go into their own bag with a damp towel. Tags underneath read: change the soak time, measure the peas with roots, keep the same ten peas, 15 mL of water and one shelf."
 learn_more: [kg-viewer, usu-grow, psu-seedbio]
@@ -57,6 +57,7 @@ Work back from your class time so that both soaks end when students plant.
 | 12:00 | midnight | 8:00 that morning |
 
 - Put 65 peas in each cup with 250 mL of water. That is enough for six groups and a few spares. Set another 65 aside dry.
+- Late and early soaks can start at home.
 - If you cannot hit 4 and 12 hours, use the times you can and have students write the real numbers. Do not go far past 12 hours. Peas left under water run short of air.
 - Start on a Monday so the four daily checks fall on school days. Graph the results on Friday or the next Monday.
 
@@ -119,7 +120,7 @@ There is a subtle point here. The 12-hour peas also touched water 12 hours earli
 
 ## Safety
 
-- Ask about pea, peanut and other legume allergies first. Some people with peanut allergy also react to pea.[^aaaai-pea]
+- Ask about pea, peanut and other legume allergies first. Pea and peanut cross-reactions are rare but real.[^aaaai-pea]
 - Use untreated seed. Keep peas out of mouths, noses and ears.
 - Do not eat these peas. Throw away any bag that smells bad or shows mold without opening it.
 - Wash hands with soap after handling the peas, and wipe up spilled water.
@@ -136,4 +137,4 @@ There is a subtle point here. The 12-hour peas also touched water 12 hours earli
 
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>

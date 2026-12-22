@@ -132,4 +132,4 @@ The example rows are invented data.
 [^sb-stomata]: Science Buddies. “Stomata Printing: Microscope Investigation.” <https://www.sciencebuddies.org/teacher-resources/lesson-plans/stomata-printing-microscope-investigation>
 [^saps-stomata]: Science & Plants for Schools (SAPS). “Measuring Stomatal Density.” <https://www.saps.org.uk/teaching-resources/resources/299/measuring-stomatal-density/>
 [^os-water]: OpenStax, Biology 2e. “30.5 Transport of Water and Solutes in Plants.” <https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>

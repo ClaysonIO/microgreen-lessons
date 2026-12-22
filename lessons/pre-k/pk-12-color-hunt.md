@@ -99,11 +99,11 @@ Children put a dot of crayon in the box where they found each color.
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [How Does Your Garden Grow? (Grades K-2)](https://agclassroom.org/matrix/lessons/364/) (National Agriculture in the Classroom)
 - [Preschool Science (Head Start Early Learning Outcomes Framework)](https://headstart.gov/school-readiness/article/science-preschool) (Office of Head Start)
 
 ## Sources
 
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

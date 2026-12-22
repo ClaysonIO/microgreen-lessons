@@ -75,7 +75,7 @@ One number cannot describe the whole group. A line plot shows every sprout at on
 
 In this example, 5 cm and 6 cm are tied for most common. The tallest sprout is 4 cm taller than the shortest, because 8 take away 4 is 4.
 
-Growers look at leaves as well as height. Microgreens are ready to cut when the seed leaves are open.[^psu-guide] For radish this is about 8 to 12 days after planting.[^usu-grow]
+Growers look at leaves as well as height. Microgreens are ready to cut when the seed leaves are open.[^psu-abcs] For radish this is about 8 to 12 days after planting.[^usu-grow]
 
 ## Record and discuss
 
@@ -115,5 +115,5 @@ Growers look at leaves as well as height. Microgreens are ready to cut when the 
 
 ## Sources
 
-[^psu-guide]: Penn State Extension. “A Step-By-Step Guide for Growing Microgreens at Home.” <https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home>
+[^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>

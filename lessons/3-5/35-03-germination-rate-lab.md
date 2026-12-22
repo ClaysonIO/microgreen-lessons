@@ -10,7 +10,7 @@ grow_days: 5
 summary: Two groups test 50 seeds of each kind, pool their counts out of 100, and compare the fraction, decimal and percent with the packet label.
 question: Do seeds sprout as often as the packet says they will?
 seeds: [radish, broccoli, pea]
-standards: [3-5-ETS1-3, 4.NF.C.6, 3.MD.B.3]
+standards: [4.NF.C.6, 3.MD.B.3]
 image: ../images/35-03.svg
 image_alt: "Grids of 50 squares for radish, broccoli and pea seeds, with green squares for seeds that sprouted. Radish has 46 of 50, which is 92 of 100, 0.92 or 92 percent. Broccoli has 43 of 50, or 86 percent. Pea has 40 of 50, or 80 percent. Example data."
 learn_more: [kg-germ, psu-seedbio, psu-guide]
@@ -70,7 +70,7 @@ For the class: the three seed packets or printouts of the seller's seed informat
 **Day 5: final count and math (40 minutes)**
 
 8. Color one square on the recording grid for each sprouted seed.
-9. Write the count as a fraction of 50. Double the top and bottom to get a fraction of 100. Then write it as a decimal and a percent.
+9. Write the count as a fraction of 50. Double the top and bottom to get a fraction of 100. Then write it as a decimal. Grade 5: write it as a percent too, which is another way to say hundredths.
 10. Meet the other group that tested your seed. Add your two counts. You now have a result out of 100, so you can read off the decimal straight away.
 11. Draw a class bar graph with three bars, one for each kind of seed. Use the pooled counts out of 100 and a scale of 10 seeds for each grid line. Draw a dashed line across each bar at its label rate.
 
@@ -111,6 +111,7 @@ Worked example (example data): Group A counts 43 of 50 and Group B counts 45 of 
 - Keep seeds out of mouths, noses and ears, and sweep up any that fall. They roll underfoot.
 - Throw the sprouted seeds away. They are not food, because warm, damp towels are also good places for germs.
 - Wash hands with soap for 20 seconds at the end.[^cdc-hands]
+- If a bag or towel shows mold or smells bad, do not open it. Seal it in a second bag and put it in the trash.
 
 ## Learn more
 

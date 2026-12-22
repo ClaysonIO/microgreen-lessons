@@ -70,7 +70,7 @@ For the class: one tray or cup of microgreens to look at, and a sunny window or 
 
 **Add a link (10 minutes)**
 
-9. Play again with a cow between the Leaf and the Eater. The Leaf passes 5 to the Cow. The Cow turns 4 red and passes 1 to the Eater.
+9. Play again with a cow between the Leaf and the Eater. The Leaf passes 5 to the Cow. The Cow turns 4 red and passes 1 to the Eater. The Eater turns that 1 red. Nothing is left for the Mover.
 10. Talk about how much is left for the Eater. Ask what the Leaf would need so that the Eater still gets 5.
 
 **Trace a supper (10 minutes)**

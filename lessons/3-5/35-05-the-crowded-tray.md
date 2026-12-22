@@ -75,7 +75,7 @@ For each group of four:
 10. Cut the plants just above the coir and lay them on the paper. Shake off any coir.
 11. Count the plants with help from your group. Put them in piles of ten.
 12. Set the scale to zero with an empty dish on it. Weigh all the plants from one cup.
-13. Divide the mass by the number of plants you **counted**, not the number of seeds you sowed.
+13. Divide the mass by the number of plants you **counted**, not the number of seeds you sowed. Use a calculator and round to two decimal places.
 14. Draw two bar graphs: one for the whole cup, and one for the average plant.
 
 ## What is happening

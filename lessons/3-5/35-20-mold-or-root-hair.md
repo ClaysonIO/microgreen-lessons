@@ -98,7 +98,7 @@ Mold is not a plant. It feeds on dead or weak material, such as a seed that did 
 *Likely answers: A root hairs. B mold. C root hairs. D mold. E mold: one bad patch is enough. F neither. It is probably minerals left behind as water dried, but "not sure, ask an adult" is a good answer.*
 
 - Why did we leave root 2 dry? *To see whether the change came from the mist and not from opening the lid.*
-- What if the hairs did not lie flat? *They may be too few or too short to see. Try another root, and rely on clues 1 and 2.*
+- What if the hairs did not lie flat? *They may be too few or too short to see. Try another root. If you still cannot tell, treat it as "not sure" and bag it, as the chart says.*
 - Can we pick out one moldy patch and eat the rest? *No. Mold can spread farther than we can see.*
 
 ## Check for understanding

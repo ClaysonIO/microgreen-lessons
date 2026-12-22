@@ -47,7 +47,7 @@ Per group of four:
 - 2 small trays or cups with drainage holes, filled with 2.5 cm of damp coir
 - 1 g of red cabbage seed per 10 x 10 cm of tray
 - Phone or tablet with a camera and any app that shows RGB values
-- 1 sheet of plain white paper, tweezers, ruler, calculator
+- 1 sheet of plain white paper, tweezers, scissors, ruler, calculator
 
 ## Before class
 
@@ -137,7 +137,7 @@ Add rows for all ten seedlings.
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [Leaf Color Change in Autumn](https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/) (University of Wisconsin-Madison Extension)
 - [Light Wavebands and Their Effects on Plants (PDF)](https://www.canr.msu.edu/uploads/resources/pdfs/light-wavebands.pdf) (Michigan State University Extension)
 
@@ -145,7 +145,7 @@ Add rows for all ten seedlings.
 
 [^imagej]: ImageJ. “ImageJ Analyze Menu.” <https://imagej.net/ij/docs/menus/analyze.html>
 [^os-light]: OpenStax, Biology 2e. “8.2 The Light-Dependent Reactions of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis>
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
 [^wisc-color]: University of Wisconsin-Madison Extension. “Leaf Color Change in Autumn.” <https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/>
 [^msu-wavebands]: Michigan State University Extension. “Light Wavebands and Their Effects on Plants (PDF).” <https://www.canr.msu.edu/uploads/resources/pdfs/light-wavebands.pdf>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

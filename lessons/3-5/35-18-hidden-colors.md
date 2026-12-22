@@ -53,6 +53,7 @@ For the adult only:
 
 ## Before class
 
+- Grow or buy the microgreens 8 to 14 days ahead.
 - Try it once with your own leaves, paper and alcohol. Results depend on all three.
 - Choose the adult's table: good air flow, at least 2 m from students, and no flames, hot plates or sparks nearby.
 - Pick leaves that are dry on the surface. Wet leaves smear.
@@ -119,18 +120,18 @@ The alcohol did not turn green into yellow. The green is still there, in its own
 - The adult wears goggles and gloves, and stays with the jars.
 - Label every jar. Afterward, the adult gets rid of the alcohol by following school chemical rules.
 - Students touch the leaf strips only when they are fully dry.
-- Do not eat leaves used in this lesson. Check for pea and mustard-family allergies.
+- Do not eat leaves used in this lesson. Check for pea, sunflower and mustard-family allergies.
 
 ## Learn more
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [What Color Are the Leaves Really Turning?](https://www.sciencebuddies.org/science-fair-projects/project-ideas/PlantBio_p032/plant-biology/leaves-turn-color-pigments) (Science Buddies)
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [8.2 The Light-Dependent Reactions of Photosynthesis](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) (OpenStax, Biology 2e)
 
 ## Sources
 
 [^sb-chrom]: Science Buddies. “What Color Are the Leaves Really Turning?.” <https://www.sciencebuddies.org/science-fair-projects/project-ideas/PlantBio_p032/plant-biology/leaves-turn-color-pigments>
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
 [^os-photo]: OpenStax, Biology 2e. “8.1 Overview of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis>
