@@ -180,11 +180,11 @@
   "supports": "Mustard is a priority allergen in Canada; it belongs to the Brassicaceae family with cabbage and broccoli, and cross-reactivity within the family is reported."
  },
  "aaaai-pea": {
-  "org": "American Academy of Allergy, Asthma & Immunology",
+  "org": "Journal of Allergy and Clinical Immunology (PubMed abstract)",
   "author": null,
-  "title": "Potential Cross-Reactivity Between Pea and Peanuts",
-  "year": null,
-  "url": "https://www.aaaai.org/allergist-resources/ask-the-expert/answers/old-ask-the-experts/cross-reactivity-pea-and-peanuts",
+  "title": "Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1)",
+  "year": 2003,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12589366/",
   "level": "teacher",
   "supports": "Clinical cross-reactivity between pea and peanut is rare but real; ask a clinician."
  },
@@ -378,13 +378,13 @@
   "supports": "The DFR gene (dihydroflavonol 4-reductase, an enzyme in the anthocyanin pathway) is the candidate for the anthocyaninless locus; non-purple (anl/anl) plants carry a transposon-related insertion predicted to disrupt it."
  },
  "helmont": {
-  "org": "California State University, Northridge",
+  "org": "Science & Plants for Schools (SAPS)",
   "author": null,
-  "title": "Where Does the Mass in Plant Growth Come From?",
+  "title": "Video clip: Van Helmont's experiments on plant growth",
   "year": null,
-  "url": "https://www.csun.edu/scied/2-longitudinal/plant_mass/index.htm",
+  "url": "https://www.saps.org.uk/teaching-resources/resources/797/video-clip-van-helmonts-experiments-on-plant-growth/",
   "level": "teacher",
-  "supports": "Classroom investigation of where plant mass comes from, with van Helmont's willow experiment background."
+  "supports": "Short video on van Helmont's willow experiment."
  },
  "helmont-bio": {
   "org": "Linda Hall Library",
@@ -549,20 +549,20 @@
   "supports": "Brassica tolerance mechanisms: osmolytes, sodium exclusion, potassium retention."
  },
  "disperse-pbs": {
-  "org": "PBS KIDS, Plum Landing",
+  "org": "Royal Horticultural Society",
   "author": null,
-  "title": "Seed Travels (educator activity)",
+  "title": "Seed Dispersal",
   "year": null,
-  "url": "https://pbskids.org/plumlanding/educators/activities/seed_travels_ed.html",
-  "level": "student",
+  "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/seed-dispersal",
+  "level": "teacher",
   "supports": "Kids' activity on how wind, water and animals move seeds."
  },
  "disperse-nps": {
-  "org": "National Park Service",
+  "org": "Project Learning Tree",
   "author": null,
-  "title": "Seed Travelers (PreK-2)",
+  "title": "Family Activity: Have Seeds, Will Travel",
   "year": null,
-  "url": "https://www.nps.gov/teachers/classrooms/seed-travelers.htm",
+  "url": "https://www.plt.org/family-activity/have-seeds-will-travel/",
   "level": "teacher",
   "supports": "PreK-2 lesson on seed dispersal."
  },
@@ -576,12 +576,12 @@
   "supports": "Seed dispersal lesson plan."
  },
  "maze-cm": {
-  "org": "The Children's Museum of Indianapolis",
+  "org": "New Jersey Agricultural Society",
   "author": null,
-  "title": "Saturday Science: Plant Maze",
+  "title": "A Maze for Plants (lesson plan, PDF)",
   "year": null,
-  "url": "https://childrensmuseum.org/blog/saturday-science-plant-maze",
-  "level": "student",
+  "url": "https://www.njagsociety.org/uploads/1/7/0/5/17057112/a_maze_for_plants_lesson_plan.pdf",
+  "level": "teacher",
   "supports": "How to build a shoebox plant maze: hole at one end, cardboard baffles, tape over light leaks."
  },
  "maze-cbg": {
@@ -1017,11 +1017,11 @@
   "supports": "Blocking removes the effect of a known nuisance factor."
  },
  "imagej": {
-  "org": "National Institutes of Health",
+  "org": "ImageJ",
   "author": null,
-  "title": "ImageJ User Guide (PDF)",
-  "year": 2012,
-  "url": "https://imagej.nih.gov/docs/user-guide.pdf",
+  "title": "ImageJ Analyze Menu",
+  "year": null,
+  "url": "https://imagej.net/ij/docs/menus/analyze.html",
   "level": "advanced",
   "supports": "Free image-analysis software; includes line, area and angle measurement tools."
  },
