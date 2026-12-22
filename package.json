@@ -10,7 +10,8 @@
     "finalize": "node tools/finalize.mjs",
     "links": "node tools/check-links.mjs",
     "build": "node site/build.mjs",
-    "serve": "node site/serve.mjs"
+    "serve": "node site/serve.mjs",
+    "play": "node tools/check-play.mjs"
   },
   "engines": {
     "node": ">=20"
