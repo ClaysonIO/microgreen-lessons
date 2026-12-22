@@ -129,10 +129,10 @@ Plants stay where they are rooted, but they can bend toward the light they need.
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Plant Maze: Phototropism (PDF)](https://hos.ifas.ufl.edu/media/hosifasufledu/therapeutic-horticulture-activities-database/pdfs/Plant-Maze--Phototropism.pdf) (University of Florida/IFAS)
-- [How to Train Your Plant](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
+- [How to Train Your Plant II](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
 - [30.6 Plant Sensory Systems and Responses](https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses) (OpenStax, Biology 2e)
 
 ## Sources
 
 [^os-senses]: OpenStax, Biology 2e. “30.6 Plant Sensory Systems and Responses.” <https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses>
-[^maze-cbg]: Chicago Botanic Garden. “How to Train Your Plant.” <https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii>
+[^maze-cbg]: Chicago Botanic Garden. “How to Train Your Plant II.” <https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii>

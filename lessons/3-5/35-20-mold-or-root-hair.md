@@ -81,7 +81,7 @@ For the class:
 
 ## What is happening
 
-The white fuzz on microgreen roots is most often root hairs, not mold.[^horti-fuzz] Each root hair grows from one cell on the outside of the root. Together the hairs give the root far more surface for taking in water and minerals.[^os-roots]
+White fuzz on microgreen roots can be root hairs, which are normal and healthy, not mold.[^horti-fuzz] Each root hair grows from one cell on the outside of the root. Together the hairs give the root far more surface for taking in water and minerals.[^os-roots]
 
 Misting sticks the hairs to the root, just as wet hair sticks to your head. In damp air they often stand out again. Mold threads may also sag when wet, so the mist test is only the third clue. Location and pattern come first.
 

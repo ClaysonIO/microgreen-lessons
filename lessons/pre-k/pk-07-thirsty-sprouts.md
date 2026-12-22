@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [P-SCI 4, P-SCI 5, P-SCI 6]
 image: ../images/pk-07.svg
 image_alt: "Two clear cups of sprouts on the same sunny windowsill. The cup with a water drop has dark, damp coir and sprouts standing up tall. The cup with a crossed-out drop has pale, dry coir and sprouts bent over."
-learn_more: [agc-grow, umn-micro, psu-betterkid]
+learn_more: [agc-grow, umd-grow, psu-betterkid]
 ---
 
 # Thirsty Sprouts
@@ -108,7 +108,7 @@ Put a sticker in a box, or draw a tall line or a bent line.
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [How Does Your Garden Grow? (Grades K-2)](https://agclassroom.org/matrix/lessons/364/) (National Agriculture in the Classroom)
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 - [Botany for Beginners](https://extension.psu.edu/programs/betterkidcare/content-areas/environment-curriculum/activities/all-activities/botany-for-beginners) (Penn State Extension Better Kid Care)
 
 ## Sources

@@ -13,7 +13,7 @@ seeds: []
 standards: [P-SCI 1, P-SCI 4]
 image: ../images/pk-02.svg
 image_alt: "The same clear tub three times. First, a hand touches a small, dry brown brick. Next, a pitcher pours water on it. Last, the tub is nearly full of dark, soft, crumbly coir, far above a pink tape mark that shows the brick's first height."
-learn_more: [psu-guide, umn-micro, elof]
+learn_more: [psu-guide, umd-grow, elof]
 ---
 
 # The Magic Growing Brick
@@ -98,7 +98,7 @@ Children draw the brick before and after, or you draw what they tell you.
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [A Step-By-Step Guide for Growing Microgreens at Home](https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home) (Penn State Extension)
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 - [Preschool Science (Head Start Early Learning Outcomes Framework)](https://headstart.gov/school-readiness/article/science-preschool) (Office of Head Start)
 
 ## Sources

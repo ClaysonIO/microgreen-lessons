@@ -13,7 +13,7 @@ seeds: [radish, pea]
 standards: [P-SCI 1, P-SCI 2]
 image: ../images/pk-13.svg
 image_alt: "A bunch of sprouts in the center with four pictures around it: an eye for look, a nose for smell, a hand for touch and an ear for listen. Below, a mouth is crossed out, which means no tasting."
-learn_more: [umn-micro, nsta-k2, elof]
+learn_more: [umd-grow, nsta-k2, elof]
 ---
 
 # Garden Senses
@@ -99,7 +99,7 @@ People do eat microgreens. We do not taste them at school. Raw sprouts, their cl
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 - [Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols](https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols) (National Science Teaching Association)
 - [Preschool Science (Head Start Early Learning Outcomes Framework)](https://headstart.gov/school-readiness/article/science-preschool) (Office of Head Start)
 

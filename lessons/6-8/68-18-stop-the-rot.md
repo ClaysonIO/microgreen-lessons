@@ -105,7 +105,7 @@ There is a trade-off. The air that dries stems also dries the coir, and dry coir
 
 ![Three close-ups. A healthy stem stands firm. A damping-off stem is thin, brown and pinched at the soil line. Healthy white root hairs form neat fuzz just behind the root tip.](../images/68-18-b.svg)
 
-Look closely before you call something rot. White fuzz on roots is most often root hairs, not mold.[^horti-fuzz] A seedling can also fall because it was knocked or is short of light. Count only those that are thin or brown at the base as possible damping-off.
+Look closely before you call something rot. White fuzz on roots can be root hairs, which are normal and healthy, not mold.[^horti-fuzz] A seedling can also fall because it was knocked or is short of light. Count only those that are thin or brown at the base as possible damping-off.
 
 ## Record and discuss
 

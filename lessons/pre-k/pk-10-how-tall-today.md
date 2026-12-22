@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [P-MATH 9, P-MATH 4]
 image: ../images/pk-10.svg
 image_alt: "Three sprouts beside towers of toy bricks, marked example data. On day 4 the sprout is as tall as 1 brick. On day 6 it is as tall as 2 bricks. On day 8 it is as tall as 3 bricks."
-learn_more: [umn-micro, kg-viewer, agc-grow]
+learn_more: [umd-grow, kg-viewer, agc-grow]
 ---
 
 # How Tall Today?
@@ -101,7 +101,7 @@ Real sprouts do not grow by exactly one brick each time. If a strip comes out th
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 - [Seed Viewer](https://kidsgardening.org/resources/garden-activities-seed-viewer/) (KidsGardening)
 - [How Does Your Garden Grow? (Grades K-2)](https://agclassroom.org/matrix/lessons/364/) (National Agriculture in the Classroom)
 

@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [K-2-ETS1-2, K-2-ETS1-3]
 image: ../images/k2-16.svg
 image_alt: "Three cups of water above trays of sand with seeds. One big hole pours a thick stream that digs a pit and pushes the seeds aside. Five medium holes move some seeds. Many tiny holes make a fine rain and the seeds stay in place."
-learn_more: [psu-guide, umn-micro]
+learn_more: [psu-guide, umd-grow]
 ---
 
 # The Gentle Rain Machine
@@ -123,7 +123,7 @@ Tiny holes have a cost. They empty slowly and can clog. An engineer looks for a 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [A Step-By-Step Guide for Growing Microgreens at Home](https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home) (Penn State Extension)
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 
 ## Sources
 

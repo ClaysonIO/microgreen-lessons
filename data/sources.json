@@ -53,15 +53,6 @@
   "level": "teacher",
   "supports": "About 2-2.5 tablespoons of radish seed per standard 10x20 flat; harvest in about 1-3 weeks."
  },
- "umn-micro": {
-  "org": "University of Minnesota Extension",
-  "author": null,
-  "title": "Mini greens, mega benefits: Growing microgreens at home",
-  "year": null,
-  "url": "https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home",
-  "level": "teacher",
-  "supports": "General introduction to growing microgreens at home."
- },
  "uiuc-easy": {
   "org": "University of Illinois Extension",
   "author": null,
@@ -69,7 +60,7 @@
   "year": null,
   "url": "https://extension.illinois.edu/news-releases/small-mighty-microgreens-are-easy-grow-indoors",
   "level": "teacher",
-  "supports": "General introduction: microgreens are easy to grow indoors."
+  "supports": "General introduction: microgreens are easy to grow indoors. (Do not take harvest timing from this page: it says 10 to 12 weeks, which conflicts with the other sources.)"
  },
  "mdpi-fert": {
   "org": "Horticulturae",
@@ -78,7 +69,16 @@
   "year": 2023,
   "url": "https://mdpi.com/2311-7524/9/11/1217",
   "level": "advanced",
-  "supports": "Fertigation at 140 mg/L nitrogen was likely enough: higher rates gave similar shoot weights. A 2025 correction changed 'Six' to 'Five' because pea is not in the Brassicaceae family - a good example of science correcting itself."
+  "supports": "Fertigation at 140 mg/L nitrogen was likely enough: higher rates gave similar shoot weights. The page carries a notice that a correction was published in 2025; cite mdpi-fert-corr for what the correction changed."
+ },
+ "mdpi-fert-corr": {
+  "org": "Horticulturae",
+  "author": "Li, T., Arthur, J. D., & Bi, G.",
+  "title": "Correction: Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate",
+  "year": 2025,
+  "url": "https://www.mdpi.com/2311-7524/11/4/380",
+  "level": "advanced",
+  "supports": "The original title said Six microgreens; it was corrected to Five and pea was removed, because pea does not belong to the Brassicaceae family."
  },
  "agris-fert": {
   "org": "Horticulturae",
@@ -186,7 +186,7 @@
   "year": 2003,
   "url": "https://pubmed.ncbi.nlm.nih.gov/12589366/",
   "level": "teacher",
-  "supports": "Clinical cross-reactivity between pea and peanut is rare but real; ask a clinician."
+  "supports": "Clinical cross-reactivity between pea and peanut is rare but real."
  },
  "nsta-k2": {
   "org": "National Science Teaching Association",
@@ -204,7 +204,7 @@
   "year": null,
   "url": "https://www.nsta.org/resources/scope-safety-plant-seeds-safety",
   "level": "teacher",
-  "supports": "Classroom safety guidance for working with plants and seeds."
+  "supports": "Plant safety tips for teachers taking classes outdoors. Only a one-line summary is public: the full article needs an NSTA member login."
  },
  "psu-betterkid": {
   "org": "Penn State Extension Better Kid Care",
@@ -222,7 +222,7 @@
   "year": null,
   "url": "https://fdc.nal.usda.gov/",
   "level": "teacher",
-  "supports": "Searchable database of nutrient values per 100 g for foods. (Have students look values up; do not quote specific numbers from it.)"
+  "supports": "Searchable food composition database. (Have students look values up; do not quote specific numbers from it.)"
  },
  "snap-broccoli": {
   "org": "University of Nebraska-Lincoln Food",
@@ -231,7 +231,7 @@
   "year": null,
   "url": "https://food.unl.edu/article/broccoli/",
   "level": "teacher",
-  "supports": "Broccoli nutrition and serving information for families."
+  "supports": "Broccoli nutrition, storage and ways to use it, for families."
  },
  "snap-cup": {
   "org": "University of Rhode Island",
@@ -330,7 +330,7 @@
   "year": null,
   "url": "https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/",
   "level": "teacher",
-  "supports": "Chlorophyll is green and masks carotenoids (yellow/orange); anthocyanins are red/purple and actively made."
+  "supports": "Chlorophylls are the pigments of photosynthesis; carotenoids (yellow-orange) are left in the leaf and revealed when chlorophyll is lost; anthocyanins give pink-red colors and are produced by the plant through the flavonoid pathway."
  },
  "wisc-color": {
   "org": "University of Wisconsin-Madison Extension",
@@ -384,7 +384,7 @@
   "year": null,
   "url": "https://www.saps.org.uk/teaching-resources/resources/797/video-clip-van-helmonts-experiments-on-plant-growth/",
   "level": "teacher",
-  "supports": "Short video on van Helmont's willow experiment."
+  "supports": "Short video on van Helmont's willow experiment: he watered the tree and left it for 5 years, the soil was almost the same mass, and his conclusion that the tree grew by drinking water was wrong."
  },
  "helmont-bio": {
   "org": "Linda Hall Library",
@@ -393,7 +393,16 @@
   "year": null,
   "url": "https://www.lindahall.org/joan-baptista-van-helmont/",
   "level": "teacher",
-  "supports": "Van Helmont grew a willow for five years adding only water; tree gained about 164 pounds while the soil lost about two ounces. He wrongly credited water alone."
+  "supports": "Biography of van Helmont. He planted a willow sapling in a tub of earth, watered it regularly and grew a 160-pound tree while the amount of earth remained almost unchanged; he concluded the substance of the tree came from water and not the earth. (For the five years, 164 pounds and 2 ounces, cite helmont-quote.)"
+ },
+ "helmont-quote": {
+  "org": "College of St. Benedict/St. John's University",
+  "author": "Saupe, S. G.",
+  "title": "Willows and Photosynthesis: Analyzing van Helmont's Classic Experiment",
+  "year": null,
+  "url": "https://employees.csbsju.edu/SSAUPE/biol115/van_helmont.htm",
+  "level": "teacher",
+  "supports": "Van Helmont's own account in translation: 200 pounds of dried earth, a 5-pound willow shoot, watered with rain or distilled water only; after five years the tree weighed 169 pounds and about 3 ounces and the earth had lost about 2 ounces; he concluded 164 pounds of wood, bark and roots had arisen from water alone."
  },
  "kg-center": {
   "org": "KidsGardening",
@@ -407,7 +416,7 @@
  "kg-germ": {
   "org": "KidsGardening",
   "author": null,
-  "title": "Germination Exploration (Grades 2-5)",
+  "title": "Germination Exploration",
   "year": null,
   "url": "https://kidsgardening.org/resources/lesson-plans-germination-exploration/",
   "level": "teacher",
@@ -555,7 +564,7 @@
   "year": null,
   "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/seed-dispersal",
   "level": "teacher",
-  "supports": "Kids' activity on how wind, water and animals move seeds."
+  "supports": "Kids' activity on how wind and animals move seeds."
  },
  "disperse-nps": {
   "org": "Project Learning Tree",
@@ -564,7 +573,7 @@
   "year": null,
   "url": "https://www.plt.org/family-activity/have-seeds-will-travel/",
   "level": "teacher",
-  "supports": "Family activity on seed dispersal: a sock walk, and seeds that float on air, ride on animals or drift on water."
+  "supports": "Family activity on seed dispersal: a sock walk and a seed matching puzzle."
  },
  "disperse-nsta": {
   "org": "National Science Teaching Association",
@@ -573,7 +582,7 @@
   "year": null,
   "url": "https://www.nsta.org/lesson-plan/how-do-seeds-get-around",
   "level": "teacher",
-  "supports": "Seed dispersal lesson plan."
+  "supports": "Seed dispersal lesson plan: seeds are moved by wind, animals and water, and seeds that land away from the parent plant can get the sunlight, water and space they need."
  },
  "maze-cm": {
   "org": "University of Florida/IFAS",
@@ -582,16 +591,16 @@
   "year": null,
   "url": "https://hos.ifas.ufl.edu/media/hosifasufledu/therapeutic-horticulture-activities-database/pdfs/Plant-Maze--Phototropism.pdf",
   "level": "teacher",
-  "supports": "How to build a shoebox plant maze: hole at one end, cardboard baffles, tape over light leaks."
+  "supports": "How to build a shoebox plant maze: hole at one end, cardboard baffles taped in place, box kept closed so light enters only through the hole."
  },
  "maze-cbg": {
   "org": "Chicago Botanic Garden",
   "author": null,
-  "title": "How to Train Your Plant",
+  "title": "How to Train Your Plant II",
   "year": null,
   "url": "https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii",
   "level": "teacher",
-  "supports": "Plants are rooted in place but can bend toward light; hands-on tropism activities."
+  "supports": "Plants can bend toward light; hands-on tropism activities, including a shoebox bean maze."
  },
  "usgs-cap": {
   "org": "USGS Water Science School",
@@ -627,7 +636,7 @@
   "year": null,
   "url": "https://water.usgs.gov/edu/watercycle-kids-adv.html",
   "level": "student",
-  "supports": "Interactive water-cycle diagram for students."
+  "supports": "Interactive water-cycle diagram for students. (The page says the diagram is being updated and links to a newer version.)"
  },
  "sdsu-soil": {
   "org": "South Dakota State University Extension",
@@ -672,7 +681,7 @@
   "year": 2018,
   "url": "https://www.purdue.edu/hla/sites/cea/wp-content/uploads/sites/15/2018/10/PetrusLangenhoven9-5-18.pdf",
   "level": "advanced",
-  "supports": "Reading fertilizer labels, dilution and electrical conductivity for hydroponics."
+  "supports": "Choosing fertilizers, forms of nitrogen, stock solutions and electrical conductivity for hydroponics."
  },
  "msu-dli": {
   "org": "Michigan State University Extension",
@@ -780,7 +789,7 @@
   "year": null,
   "url": "https://www.sciencebuddies.org/teacher-resources/lesson-plans/stomata-printing-microscope-investigation",
   "level": "teacher",
-  "supports": "Clear nail polish makes an impression of the leaf surface that can be lifted with clear tape and viewed under a microscope."
+  "supports": "Clear nail polish makes an impression of the leaf surface that is viewed under a microscope; clear tape is on the materials list."
  },
  "saps-stomata": {
   "org": "Science & Plants for Schools (SAPS)",
@@ -834,7 +843,7 @@
   "year": 2024,
   "url": "https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf",
   "level": "teacher",
-  "supports": "Extraction with detergent, salt and water in a sealed bag, then cold alcohol; detergent dissolves membranes, DNA appears where layers meet."
+  "supports": "Extraction with detergent, salt and water in a sealed bag, then cold alcohol; detergent breaks open the cells, salt stabilizes the DNA, and whitish DNA forms in the upper layer of liquid."
  },
  "nhgri-dna": {
   "org": "National Human Genome Research Institute",
@@ -879,7 +888,7 @@
   "year": null,
   "url": "https://hortidaily.com/article/9628469/demystifying-the-fuzz-in-microgreen-tray",
   "level": "teacher",
-  "supports": "White fuzz on roots is most often root hairs, not mold."
+  "supports": "How to tell root hairs from mold on microgreens: root hairs are a normal and healthy part of the root system; mold can be a common issue in high humidity and poor air circulation."
  },
  "epa-compost": {
   "org": "U.S. Environmental Protection Agency",
@@ -906,7 +915,7 @@
   "year": null,
   "url": "https://www.epa.gov/sustainable-management-food/sustainable-management-food-basics",
   "level": "teacher",
-  "supports": "Preventing food from being wasted is the most environmentally beneficial option."
+  "supports": "Preventing wasted food, donating and upcycling are the most preferred pathways and offer the most benefits to the environment."
  },
  "owid-local": {
   "org": "Our World in Data",
@@ -915,7 +924,7 @@
   "year": 2020,
   "url": "https://ourworldindata.org/food-choice-vs-eating-local",
   "level": "teacher",
-  "supports": "Transport is about 6% of food emissions overall; what you eat matters more than distance; air freight is the exception."
+  "supports": "Food transport was about 6% of emissions in EU diets and 5% for US households; what you eat matters more than distance; air freight is the exception."
  },
  "owid-mode": {
   "org": "Our World in Data",
@@ -924,7 +933,7 @@
   "year": 2020,
   "url": "https://ourworldindata.org/food-transport-by-mode",
   "level": "teacher",
-  "supports": "Only 0.16% of food miles are by air; most are by boat."
+  "supports": "Only 0.16% of food miles are by air; most are by boat. Transport is about 6% of the carbon footprint of food on average."
  },
  "barbosa": {
   "org": "International Journal of Environmental Research and Public Health",
@@ -942,7 +951,7 @@
   "year": null,
   "url": "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/",
   "level": "teacher",
-  "supports": "Veggie is a space garden on the International Space Station; seeds grow in fabric plant pillows; LEDs glow magenta pink; has grown lettuces, mizuna mustard, red Russian kale, zinnias and more."
+  "supports": "Veggie is a space garden on the International Space Station; each plant grows in a pillow filled with clay-based growth media and fertilizer; LEDs glow magenta pink; has grown lettuces, mizuna mustard, red Russian kale, zinnias and more."
  },
  "nasa-101": {
   "org": "NASA",
@@ -969,7 +978,7 @@
   "year": null,
   "url": "https://science.nasa.gov/citizen-science/growing-beyond-earth-2/",
   "level": "student",
-  "supports": "Classroom citizen-science project (middle and high school) testing edible plants for NASA in habitats modeled on Veggie, led by Fairchild Tropical Botanic Garden."
+  "supports": "Classroom citizen-science project (middle and high school) testing edible plants for NASA in habitats modeled on Veggie; a collaboration between Fairchild Tropical Botanic Garden and NASA."
  },
  "jpl-quadrat": {
   "org": "NASA Jet Propulsion Laboratory",
@@ -1023,7 +1032,7 @@
   "year": null,
   "url": "https://imagej.net/ij/docs/menus/analyze.html",
   "level": "advanced",
-  "supports": "Free image-analysis software; includes line, area and angle measurement tools."
+  "supports": "ImageJ Analyze menu: measures areas, line lengths and angles."
  },
  "plantcv": {
   "org": "Donald Danforth Plant Science Center",
@@ -1041,7 +1050,7 @@
   "year": null,
   "url": "https://plantscience.psu.edu/research/labs/roots/methods/methods-info/determination-of-ground-cover/method-development-i",
   "level": "advanced",
-  "supports": "Canopy cover = percent of total area covered by plant material, measured from photos by color ratios such as red to green."
+  "supports": "Measuring ground cover from photos: green pixels are separated from the background by a low red to green ratio."
  },
  "microbit-make": {
   "org": "Microsoft MakeCode for micro:bit",
@@ -1104,7 +1113,7 @@
   "year": 2025,
   "url": "https://link.springer.com/article/10.1007/s13593-025-01055-w",
   "level": "advanced",
-  "supports": "Reports energy use efficiency of about 0.08-0.13 kg fresh weight per kWh for lettuce in vertical farms (roughly 8-13 kWh per kg)."
+  "supports": "Reports mean energy use efficiency for lettuce in vertical farms of 0.13 kg fresh weight per kWh in the scientific literature and 0.08 as declared by companies (by arithmetic, roughly 8-13 kWh per kg)."
  },
  "vf-lca": {
   "org": "Heliyon",

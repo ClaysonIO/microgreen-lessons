@@ -87,7 +87,7 @@ Hairs do not grow at the tip. The tip is where the root gets longer as it pushes
 
 The pipe cleaner holds more water because water clings to its many bristles. It is a good model of surface, but it is not a perfect one. Bristles only trap water between them. Living hairs take water inside.
 
-This fuzz is often mistaken for mold. White fuzz on microgreen roots is most often root hairs.[^horti-fuzz]
+This fuzz is often mistaken for mold. Root hairs are a normal, healthy part of microgreen roots.[^horti-fuzz]
 
 ## Record and discuss
 
