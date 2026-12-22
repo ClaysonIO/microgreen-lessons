@@ -34,7 +34,7 @@ input,select{font:400 1rem Figtree,sans-serif;color:var(--ink)}input::placeholde
 /* home */
 .hero{background:var(--blush);overflow:hidden;text-align:center;padding-top:clamp(1.5rem,5vh,3.5rem)}
 .hero h1{font-size:clamp(2.6rem,6.4vw,5rem);line-height:.98;letter-spacing:-.03em;margin-inline:auto}.hero h1 span{display:block}
-.hero .lede{margin:1.1rem auto 1.5rem}
+.hero .lede{margin:1.1rem auto 1.5rem;text-wrap:balance}
 .find{position:relative;display:flex;align-items:center}.find .ico{position:absolute;left:1.1rem;color:var(--soft);pointer-events:none}
 .find input{width:100%;height:3rem;padding:0 1rem 0 3rem;border:0;border-radius:3rem;background:var(--wash);appearance:none;-webkit-appearance:none}
 .hero .find{max-width:33rem;margin:0 auto}.hero .find input{height:3.75rem;background:#fff;padding-right:8rem;font-size:1.0625rem}.hero .find .btn{position:absolute;right:.375rem}
