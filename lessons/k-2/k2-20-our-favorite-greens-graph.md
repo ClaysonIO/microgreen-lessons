@@ -41,27 +41,28 @@ For the class:
 - A small bowl each of radish, pea and broccoli microgreens, cut from clean trays or bought
 - 1 square sticky note for each student, all the same size
 - 1 large sheet of paper with three columns and a straight line along the bottom
-- Paper cups or small plates
+- 1 paper cup for each student who will taste
 
-For each student: grid paper 3 columns wide and at least 12 rows tall, and crayons
+For each student: grid paper 3 columns wide and with as many rows as there are students, and crayons
 
 ## Before class
 
 - Grow the greens in clean, food-safe trays used only for food, or buy them. Radish and broccoli take 8 to 14 days. Peas take about the same.
 - Decide between smelling and tasting. Smelling works just as well for the graph. For tasting, send the family note a week ahead and follow school food rules.
 - Rinse the greens in drinking water, dry them and keep them cold.
+- For tasting, an adult with clean hands puts one piece of each green into a paper cup for every child who has permission, before the bowls go round. The passed bowls are for looking and smelling only.
 - Give each bowl a number, 1, 2 or 3, and keep the names secret until after the vote.
 
 ## Steps
 
 1. Students wash their hands. Pass around bowl 1. Look, then smell. Say, "Give me a word for the smell that is not *good* or *yucky*." Try fresh, grassy, peppery or like peas.
-2. Do the same with bowls 2 and 3. Children who may and want to can taste one piece of each. No one has to.
+2. Do the same with bowls 2 and 3. Children who may and want to can then taste the pieces in their own cup. No one has to.
 3. Vote in secret. Each student draws a leaf on a sticky note and writes the number of their favorite. One vote each.
 4. Tell the names of the greens. Write them under the three columns.
 5. Students bring up their notes one at a time and place them in the right column. Start at the bottom line, with no gaps and no overlaps.
 6. Read the picture graph. Say, "Tell me one thing you know without counting."
 7. Now count each column. Write the numbers down.
-8. Each student makes a bar graph on grid paper. Write the names along the bottom and 0 to 12 up the side. Color one square for each vote.
+8. Each student makes a bar graph on grid paper. Write the names along the bottom and numbers up the side, starting at 0. Color one square for each vote.
 9. Hold the two graphs side by side. Ask, "What is the same? What is different?"
 
 ## What is happening
@@ -100,8 +101,8 @@ Use your class data, or the example graph (radish 6, pea 9, broccoli 5).
 
 ## Safety
 
-- Check for mustard, cabbage-family, pea and other legume allergies before anything is opened. A child with an allergy should not smell, touch or taste that food. For a few people with peanut allergy, pea can be a problem too.[^aaaai-pea]
-- Taste only with family permission. Use a fresh piece from the bowl, never a shared one.
+- Check for mustard, cabbage-family, pea and other legume allergies before anything is opened. A child with an allergy should not smell, touch or taste that food. Pea and peanut are both legumes. Reactions to both are rare but real.[^aaaai-pea]
+- Taste only with family permission. Taste only from your own cup, never from the passed bowls.
 - Serve microgreens, not raw sprouts. Sprouts carry a higher risk of germs.[^psu-sprouts]
 - Never taste plants from an experiment tray.
 - Wash hands with soap for 20 seconds before and after.
@@ -116,5 +117,5 @@ Use your class data, or the example graph (radish 6, pea 9, broccoli 5).
 
 ## Sources
 
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
-[^psu-sprouts]: Penn State Extension. “What You Should Know About Sprouts.” <https://extension.psu.edu/what-you-should-know-about-sprouts>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^psu-sprouts]: Penn State Extension. “What You Should Know About Sprouts.” 2005. <https://extension.psu.edu/what-you-should-know-about-sprouts>

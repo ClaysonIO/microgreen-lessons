@@ -50,7 +50,7 @@ For the class:
 - **Day 0:** sow and water the trays. Cover them all for 2 days.
 - **Day 2:** uncover. Set the lamps to 8, 16 and 24 hours a day. The third lamp needs no timer.
 - Check for stray light. An 8-hour tray that sees room lights all day is not an 8-hour tray. Drape cardboard between shelves, and keep vents open so that heat escapes.
-- Water each tray by the same amount daily. Trays with longer light may dry faster, so note it if one needs more.
+- Water each tray by the same amount daily, and give every tray the same larger amount before a weekend. Trays with longer light may dry faster, so note it if one needs more.
 - Main lesson: **day 9**. If one tray fails, compare the other two and use the example data for the third.
 
 ## Steps
@@ -131,8 +131,8 @@ Plants do not need "sleep" the way people do, but length of day does matter to t
 
 ## Sources
 
-[^msu-dli]: Michigan State University Extension. “Daily Light Integral Defined.” <https://www.canr.msu.edu/resources/daily_light_integral_defined>
-[^purdue-dli]: Purdue Extension. “Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF).” <https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf>
+[^msu-dli]: Runkle, E. Michigan State University Extension. “Daily Light Integral Defined.” 2006. <https://www.canr.msu.edu/resources/daily_light_integral_defined>
+[^purdue-dli]: Torres, A. P., & Lopez, R. G. Purdue Extension. “Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF).” <https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
 [^vt-light]: Stallknecht, E. Virginia Cooperative Extension. “Calculating and Using Daily Light Integral (DLI): An Introductory Guide (SPES-720).” <https://pubs.ext.vt.edu/SPES/spes-720/spes-720.html>

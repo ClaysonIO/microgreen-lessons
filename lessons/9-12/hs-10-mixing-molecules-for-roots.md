@@ -113,7 +113,7 @@ Two traps to point out:
 ## Adapt it
 
 - **Make it simpler:** Test 0 and 100 ppm only, and give the four dilution volumes.
-- **Go further:** Compare with crop targets such as 150 ppm N for hydroponic lettuce and 175 to 200 ppm for kale and mustard greens grown much larger.[^cornell-recipes] Explain why a larger plant needs a stronger feed. Or fit a rise-and-plateau curve to the class data.
+- **Go further:** Compare with crop targets such as 150 ppm N for hydroponic lettuce and 175 to 200 ppm for leafy crops such as kale grown much larger.[^cornell-recipes] Explain why a larger plant needs a stronger feed. Or fit a rise-and-plateau curve to the class data.
 - **No kit? No time?** Do steps 1 to 4 with food coloring as the "nutrient" and compare color against a neighbor group's bottles.
 
 ## Safety
@@ -127,7 +127,7 @@ Two traps to point out:
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Recipes for Hydroponic Nutrient Solutions (PDF)](http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf) (Cornell University Greenhouse Horticulture)
+- [A Recipe for Hydroponic Success (PDF)](http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf) (Cornell University Greenhouse Horticulture (Inside Grower))
 - [How to Select the Right Fertilizer for Hydroponics (PDF)](https://www.purdue.edu/hla/sites/cea/wp-content/uploads/sites/15/2018/10/PetrusLangenhoven9-5-18.pdf) (Purdue University)
 - [Growing Microgreens](https://extension.psu.edu/growing-microgreens) (Penn State Extension)
 - [Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate](https://mdpi.com/2311-7524/9/11/1217) (Horticulturae)
@@ -137,7 +137,7 @@ Two traps to point out:
 [^os-nutrition]: OpenStax, Biology 2e. “31.1 Nutritional Requirements of Plants.” <https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^psu-growing]: Penn State Extension. “Growing Microgreens.” <https://extension.psu.edu/growing-microgreens>
-[^agris-fert]: AGRIS / FAO. “Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species.” <https://agris.fao.org/search/fr/records/675ac6390ce2cede71d10ffb>
+[^agris-fert]: Li, T., Lalk, G. T., & Bi, G. Horticulturae. “Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species.” 2021. <https://www.mdpi.com/2311-7524/7/2/14>
 [^mdpi-fert]: Li, T., Arthur, J. D., & Bi, G. Horticulturae. “Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate.” 2023. <https://mdpi.com/2311-7524/9/11/1217>
 [^nist-block]: NIST/SEMATECH e-Handbook of Statistical Methods. “5.3.3.2 Randomized Block Designs.” <https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm>
-[^cornell-recipes]: Cornell University Greenhouse Horticulture. “Recipes for Hydroponic Nutrient Solutions (PDF).” <http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf>
+[^cornell-recipes]: Mattson, N., & Peters, C. Cornell University Greenhouse Horticulture (Inside Grower). “A Recipe for Hydroponic Success (PDF).” 2014. <http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf>

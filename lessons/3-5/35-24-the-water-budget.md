@@ -83,7 +83,7 @@ The missing water did not vanish. It became water vapor in the air. Some evapora
 
 Earth has a great deal of water, but about 97 parts of every 100 are salty. Of the 3 fresh parts, about 2 are frozen. Less than 1 part in 100 is fresh and liquid, and most of that is underground. Shade a 100-square grid to show this: 97 salty, 2 frozen, 1 liquid.
 
-Farms draw on that small part. One study modeled lettuce in Arizona. It estimated about 250 L of water for each kilogram from fields, and about 20 L from soil-free greenhouses.[^barbosa] That equals 250 mL and 20 mL per gram. Your number may be much smaller, but it is not a fair race. Your plants were picked very young, and you did not count the water in the damp coir at the start.
+Farms draw on that small part. One study modeled lettuce in Arizona. It estimated about 250 L of water for each kilogram from fields, and about 20 L from soil-free greenhouses.[^barbosa] That equals 250 mL and 20 mL per gram. Your number may be much smaller, but it is not a fair race. Your plants were picked very young, and you did not count the water in the damp coir at the start or in the plants.
 
 ## Record and discuss
 

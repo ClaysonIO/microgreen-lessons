@@ -10,7 +10,7 @@ grow_days: 1
 summary: Students take a popular claim about microgreens apart, compare it with what a 2012 study measured, and rewrite the headline so that it is true.
 question: Does the evidence support the claim that microgreens have up to 40 times more nutrients than mature vegetables?
 seeds: [radish]
-standards: [HSS-IC.B.6, HS-ETS1-3]
+standards: [HSS-IC.B.6]
 image: ../images/hs-17.svg
 image_alt: "A news headline says microgreens have up to 40 times more nutrients. A magnifier enlarges the words up to. Beside it, bars show the measured ranges across 25 microgreens on a log scale: vitamin C 20.4 to 147.0, beta-carotene 0.6 to 12.1, and lutein with zeaxanthin 1.3 to 10.1 milligrams per 100 grams."
 learn_more: [xiao-2012, ars-punch, fdc, turner-2020]
@@ -51,7 +51,7 @@ For each group of three:
 - Collect two or three real examples of the claim from ads, packets or articles. Remove account names of private individuals.
 - Print the abstract. Reading it takes most students about 5 minutes.
 - Use microgreens from a class tray cut that day, or buy a pack. If you have neither, do the weighing with any salad leaf.
-- The figure "40 times" comes from the media. We have not cited a source for it, because finding where it comes from is part of the investigation.
+- The "4 to 40 times" wording spread through news coverage of the 2012 study. A top figure like that describes one nutrient in one crop, not microgreens in general. We have not cited a source for the slogan. Tracing it is a good extension, and step 6 shows students how far a real pair falls from it.
 
 ## Steps
 
@@ -67,7 +67,7 @@ For each group of three:
 
 4. Fill in the last column. (3 minutes)
 5. **Test "up to".** Here are ten invented ratios of microgreen to mature plant for one nutrient. They are example data, not results from the study: 0.6, 1.2, 1.8, 2.5, 3.5, 4.5, 6, 9, 15, 40. Find the maximum, mean and median. Write a headline from each. (8 minutes)
-6. **Check a real pair.** Red cabbage microgreens had the most vitamin C in the study, so use 147.0. Look up raw red cabbage in FoodData Central and divide. Repeat with the lowest value, 20.4, to see how the choice of microgreen changes the ratio. (10 minutes)
+6. **Check a real pair.** Red cabbage microgreens had the most vitamin C in the study, so use 147.0. Look up raw red cabbage in FoodData Central and divide. Expect a ratio in single figures, nowhere near 40. Repeat with the lowest value, 20.4, to see how the choice of microgreen changes the ratio. (10 minutes)
 7. **Weigh a real portion.** Put on a plate the amount of microgreens you would add to a sandwich. Weigh it. Then weigh a normal helping of the mature vegetable. Work out how many times denser the microgreens must be to match the helping. (7 minutes)
 8. Rewrite the headline in 25 words or fewer so that every part is supported. Rate the original claim again from 0 to 10. (10 minutes)
 

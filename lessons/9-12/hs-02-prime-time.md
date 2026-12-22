@@ -10,7 +10,7 @@ grow_days: 4
 summary: Students soak and re-dry seeds, plot cumulative germination curves, and use a randomization test to judge whether priming really saves time.
 question: Does soaking seeds and drying them again before planting make them germinate sooner?
 seeds: [radish]
-standards: [HS-LS1-3, HSS-IC.B.5, HSF-IF.B.6]
+standards: [HSS-IC.B.5, HSF-IF.B.6]
 image: ../images/hs-02.svg
 image_alt: "Left: three steps, soak the seeds in water, dry them back to their starting mass on a scale, then test them in a dish. Right: two S-shaped graphs of percent germinated against hours. Both level off at 95 percent. The primed seeds reach half of that at 32 hours and the untreated seeds at 38 hours."
 learn_more: [priming, priming-sun, psu-seedbio]
@@ -130,11 +130,11 @@ The observed difference is about 5.0 h. Eight cards can be dealt into two piles 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Chemical Seed Priming: Molecules and Mechanisms for Enhancing Plant Germination, Growth, and Stress Tolerance](https://pmc.ncbi.nlm.nih.gov/articles/PMC11941364) (Current Issues in Molecular Biology)
-- [Seed priming and sunflower germination under high temperature (PDF)](https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf) (Plant, Soil and Environment)
+- [Impact of Hydropriming on Germination and Seedling Establishment of Sunflower Seeds at Elevated Temperature (PDF)](https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf) (Plant, Soil and Environment)
 - [Seed and Seedling Biology](https://extension.psu.edu/seed-and-seedling-biology) (Penn State Extension)
 
 ## Sources
 
 [^priming]: Current Issues in Molecular Biology. “Chemical Seed Priming: Molecules and Mechanisms for Enhancing Plant Germination, Growth, and Stress Tolerance.” 2025. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11941364>
-[^priming-sun]: Plant, Soil and Environment. “Seed priming and sunflower germination under high temperature (PDF).” 2021. <https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf>
+[^priming-sun]: Catiempo, R. L., Photchanachai, S., Bayogan, E. R. V., & Wongs-Aree, C. Plant, Soil and Environment. “Impact of Hydropriming on Germination and Seedling Establishment of Sunflower Seeds at Elevated Temperature (PDF).” 2021. <https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf>
 [^cdc-sprouts]: CDC (archive). “Raw Sprouts: Advice to Consumers, Restaurants, and Retailers.” 2018. <https://archive.cdc.gov/www_cdc_gov/salmonella/montevideo-01-18/advice.html>

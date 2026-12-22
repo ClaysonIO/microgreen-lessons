@@ -10,7 +10,7 @@ grow_days: 6
 summary: Students make a salt dilution series, calculate how strongly each solution holds water, and find the dose that halves radish root growth.
 question: How salty can water get before a radish root grows only half as long?
 seeds: [radish]
-standards: [HS-LS1-3, HS-PS1-7, HSN-Q.A.1]
+standards: [HS-PS1-7, HSN-Q.A.1]
 image: ../images/hs-09.svg
 image_alt: "Graph of root length against salt. Length falls from 62 millimeters at 0 millimolar to 5 at 200 millimolar. A top scale shows osmotic potential falling from 0 to minus 0.93 megapascals. A dashed line at half the control length meets the curve near 97 millimolar, marked EC50. Beside the graph, seedlings at 0, 100 and 200 millimolar have long, medium and very short roots."
 learn_more: [os-water, salt-bmc, salt-brassica]
@@ -70,7 +70,7 @@ For each of four teams:
 6. Place 25 seeds in each dish, 1.5 cm apart. Close and tape the lid. Weigh the sealed dish and write the mass on it.
 7. Stack the dishes in random order in a dim place at 20 to 24 °C.
 
-**Days 2 to 5: keep the dose steady (5 minutes a day)**
+**Days 2 to 5: keep the dose steady (5 minutes on each school day)**
 
 8. Weigh the dishes. If one has lost more than about 0.3 g, add back that mass of **distilled water**, not salt solution. Water evaporates and salt stays behind, so topping up with solution would raise the dose.
 
@@ -102,7 +102,7 @@ Here C is in mol/L, R = 0.00831 L·MPa/(mol·K), and T is in kelvin. The factor 
 
 A dry seed has an extremely low water potential, so it can take up some water even at 200 mM. Growing is harder. A root cell lengthens only while water flows in and keeps up its pressure. To do that in salty water, the cell must collect solutes until its own potential is lower than the solution's.
 
-Salt does harm in a second way. Sodium and chloride ions can build up and disturb enzymes and the uptake of potassium. *Brassica* plants cope partly by making protective solutes, shutting sodium out and holding on to potassium.[^salt-brassica] In a study of broccoli and more tolerant species, germination and seedling growth were both highly sensitive to salt. Broccoli seedlings grew less as salinity rose, and arugula germination dropped at 100 and 150 mM.[^salt-bmc] Your radish seed may be tougher or weaker.
+Salt does harm in a second way. Sodium and chloride ions can build up and disturb enzymes and the uptake of potassium. *Brassica* plants cope partly by making protective solutes, shutting sodium out and holding on to potassium.[^salt-brassica] In a study of broccoli and more tolerant species, germination and seedling growth were both reduced by salt. Broccoli seedlings grew less as salinity rose, and arugula germination dropped at 100 and 150 mM.[^salt-bmc] Your radish seed may be tougher or weaker.
 
 ## Record and discuss
 
@@ -117,7 +117,7 @@ Example data, invented:
 Half of 62 mm is 31 mm, which lies between 50 and 100 mM: 50 + (49 − 31)/(49 − 30) x 50 = **97 mM**, or about −0.45 MPa.
 
 - Which responded first, germination or root length? *In the example, root length. Germination is not halved until about 188 mM. A tray could look well sprouted and still be badly stressed.*
-- How exact is "97 mM"? *Shift the 31 mm line by 3 mm either way and the EC50 runs from 89 to 105. "About 90 to 105 mM" is a fair report.*
+- How exact is "97 mM"? *Shift the 31 mm line by 3 mm either way and the EC50 runs from 89 to 106. "About 90 to 105 mM" is a fair report.*
 - Can this experiment tell the pull on water from ion poisoning? *No. Both rise together. You would need a second solute at the same osmotic potential.*
 - The roots at 25 mM were longer than the control. Mistake? *Perhaps chance, or a small real effect. Look at the spread among the four teams before explaining it.*
 
@@ -151,4 +151,4 @@ Half of 62 mm is 31 mm, which lies between 50 and 100 mM: 50 + (49 − 31)/(49 �
 
 [^os-water]: OpenStax, Biology 2e. “30.5 Transport of Water and Solutes in Plants.” <https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants>
 [^salt-brassica]: Journal of Plant Growth Regulation. “Salt Stress in Brassica: Effects, Tolerance Mechanisms, and Management.” 2021. <https://link.springer.com/10.1007/s00344-021-10338-x>
-[^salt-bmc]: Almagro-Lopez, C., et al. BMC Plant Biology. “Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages.” 2025. <https://link.springer.com/article/10.1186/s12870-025-06723-3>
+[^salt-bmc]: Almagro-Lopez, A., et al. BMC Plant Biology. “Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages.” 2025. <https://link.springer.com/article/10.1186/s12870-025-06723-3>

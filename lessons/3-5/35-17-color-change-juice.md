@@ -55,7 +55,7 @@ For each group of four:
 
 - **Make the juice.** Chop a quarter of a red cabbage (about 200 g). Pour 1 L of hot water over it. Wait 10 minutes, let it cool and strain it. Keep it cold and use it within two days.
 - **Red cabbage microgreens** work too, but they are light and you need a lot. For one group, chop about 30 g (a large handful) into 120 mL of hot water. The color is often paler.
-- **Mix the test liquids.** Stir 1 teaspoon of baking soda into 120 mL of water. In another cup, stir 1 teaspoon of milk of magnesia into 120 mL of water. It stays cloudy.
+- **Mix the test liquids.** Stir a quarter teaspoon of baking soda into 120 mL of water. More than that takes far too much vinegar to change back in step 8. In another cup, stir 1 teaspoon of milk of magnesia into 120 mL of water. It stays cloudy.
 - **Mix the mysteries.** A is lemon juice. B is water with a pinch of salt. C is the baking soda water. Label only the letters.
 
 ## Steps
@@ -67,7 +67,7 @@ For each group of four:
 5. Name each color with your own words and with a crayon patch. This is your **color key**. Move the cups into a line that matches the picture.
 6. Label three cups *A*, *B* and *C*. Add 1 tablespoon of purple juice to each, then 1 tablespoon of mystery liquid.
 7. Compare with the key. Decide whether each mystery is an acid, a base or close to neutral. Suggest what it could be.
-8. Put the baking soda cup from the key on the plate. Add vinegar from the dropper, 10 drops at a time. Count the drops. Watch the color **and** the surface.
+8. Put the baking soda cup from the key on the plate. Add vinegar from the dropper, 10 drops at a time. Count the drops. Expect to need about 40, so try it yourself first. Watch the color **and** the surface.
 9. Stop when the bubbling slows and the juice is purple or pink. Say what you saw that was new.
 
 ## What is happening
@@ -110,7 +110,7 @@ Acids are not always dangerous, and bases are not always safe. Lemon juice is an
 
 ## Safety
 
-- Only the adult pours hot water and handles the antacid, which is a medicine.
+- Only the adult pours hot water and handles the antacid bottle, which is a medicine. Students use only the diluted mixture.
 - Wear goggles. Vinegar and lemon juice sting eyes. Rinse with plenty of water.
 - Do not taste anything, even the food items. Pour all cups down the sink with water.
 - Never add household cleaners. Some mixtures give off dangerous gas.
@@ -123,9 +123,9 @@ Acids are not always dangerous, and bases are not always safe. Lemon juice is an
 
 - [Red Cabbage Indicator](https://acs.org/education/activities/red-cabbage-indicator.html) (American Chemical Society)
 - [Red Cabbage Chemistry](https://www.teachengineering.org/activities/view/wst_environmental_lesson02_activity3) (TeachEngineering)
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 
 ## Sources
 
 [^acs-cabbage]: American Chemical Society. “Red Cabbage Indicator.” <https://acs.org/education/activities/red-cabbage-indicator.html>
-[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen.” 2017. <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html>

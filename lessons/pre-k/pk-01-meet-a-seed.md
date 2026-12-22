@@ -38,7 +38,7 @@ A seed is tiny, but it has a baby plant inside. Today children become seed detec
 For a group of four to six:
 
 - 5 small clear plastic jars with lids, and strong tape
-- 1 teaspoon each of sunflower (in the shell), pea, radish, broccoli and basil seed
+- 1 teaspoon each of sunflower (in the shell), pea, radish, broccoli and basil seed. Striped sunflower seed suits the sorting games here. Black oil sunflower has no stripes, so sort it by "long and pointed" instead
 - 2 hand lenses
 - 2 hoops or loops of yarn
 - The picture above, printed

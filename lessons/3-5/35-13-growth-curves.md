@@ -10,7 +10,7 @@ grow_days: 10
 summary: Students measure the same five radish sprouts for ten days, find the mean height, and graph when growth is slow and when it is fast.
 question: Does a sprout grow the same amount every day?
 seeds: [radish]
-standards: [5.G.A.2, 4.MD.A.1, 5.NBT.B.7, 3-LS1-1]
+standards: [5.G.A.2, 4.MD.A.1, 5.NBT.B.7]
 image: ../images/35-13.svg
 image_alt: "A line graph of mean sprout height from day 0 to day 10, with a sprout standing under each point. The line is almost flat for two days, climbs steeply from day 2 to day 6, then levels off near 7 centimeters. Marked as example data."
 learn_more: [umd-grow, usu-grow, psu-seedbio]
@@ -135,5 +135,5 @@ If your line wobbles, check that everyone reads the ruler at the same place.
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
-[^msu-leds]: Michigan State University Extension. “Growing Seedlings Under LEDs, Part 2 (PDF).” <https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf>
+[^msu-leds]: Wollaeger, H., & Runkle, E. Michigan State University Extension. “Growing Seedlings Under LEDs, Part 2 (PDF).” 2014. <https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

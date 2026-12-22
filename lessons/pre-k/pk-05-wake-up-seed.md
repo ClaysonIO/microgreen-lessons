@@ -36,7 +36,7 @@ Under the soil, a seed wakes up where we cannot see it. A clear bag gives us a w
 
 For a group of four to six:
 
-- 6 dried whole peas, untreated, sold for sprouting or shoots (split peas will not grow)
+- 7 dried whole peas (6 to soak and 1 to keep dry), plus a few spares, untreated, sold for sprouting or shoots (split peas will not grow)
 - 1 clear quart-size zip bag
 - 1 paper towel, folded to fit inside
 - Stapler, wide clear tape, spray bottle

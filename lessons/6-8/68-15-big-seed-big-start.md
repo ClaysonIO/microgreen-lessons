@@ -139,5 +139,5 @@ Continue to 8, then add the class data. Here is the example data from the graph 
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

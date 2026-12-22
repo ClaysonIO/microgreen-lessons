@@ -140,7 +140,7 @@ The sensor sends an analog voltage. The micro:bit turns it into a whole number f
 
 The five-pulse limit is a safety feature. If the tank is empty or the tube slips out, the code stops and calls for help. Good engineers plan for failure.
 
-A sensor measures one spot. The far corner may be drier. Resistive probes also corrode as current passes through wet metal, so their readings drift. That is why calibration is part of the build, not an extra.[^core-moist]
+A sensor measures one spot. The far corner may be drier. Resistive probes also corrode as current passes through wet metal,[^microbit-make] and a corroded probe can read differently. That is why calibration is part of the build, not an extra.[^core-moist]
 
 ## Record and discuss
 
@@ -166,7 +166,7 @@ A sensor measures one spot. The far corner may be drier. Resistive probes also c
 
 ## Adapt it
 
-- **Make it simpler:** Build only the alert, with no pump. A sad face tells a person to water.[^microbit-make]
+- **Make it simpler:** Build only the alert, with no pump. A sad face tells a person to water.
 - **Go further:** Add a check that shows a warning if the raw reading is outside a sensible range.
 - **No kit? No time?** Act it out. One student is the sensor, one the code, one the pump. Follow the pseudocode exactly with cards from 20% to 90%.
 
@@ -182,12 +182,12 @@ A sensor measures one spot. The far corner may be drier. Resistive probes also c
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Plant Watering project](https://makecode.microbit.org/projects/plant-watering/code) (Microsoft MakeCode for micro:bit)
-- [Soil Moisture project](https://makecode.microbit.org/v0/projects/soil-moisture/code) (Microsoft MakeCode for micro:bit)
+- [Soil Moisture project](https://makecode.microbit.org/projects/soil-moisture/code) (Microsoft MakeCode for micro:bit)
 - [Micro:bit Soil Moisture Sensor](https://core-electronics.com.au/guides/microbit-soil-moisture-sensor/) (Core Electronics)
 
 ## Sources
 
 [^microbit-water]: Microsoft MakeCode for micro:bit. “Plant Watering project.” <https://makecode.microbit.org/projects/plant-watering/code>
+[^microbit-make]: Microsoft MakeCode for micro:bit. “Soil Moisture project.” <https://makecode.microbit.org/projects/soil-moisture/code>
 [^core-moist]: Core Electronics. “Micro:bit Soil Moisture Sensor.” <https://core-electronics.com.au/guides/microbit-soil-moisture-sensor/>
-[^microbit-make]: Microsoft MakeCode for micro:bit. “Soil Moisture project.” <https://makecode.microbit.org/v0/projects/soil-moisture/code>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

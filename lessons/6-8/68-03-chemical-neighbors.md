@@ -137,5 +137,5 @@ Be careful with the conclusion. An extract is not only "sunflower toxin". It als
 ## Sources
 
 [^allelo]: Bogatek, R., Gniazdowska, A., Zakrzewska, W., Oracz, K., & Gawronski, S. W. Biologia Plantarum. “Allelopathic Effects of Sunflower Extracts on Mustard Seed Germination and Seedling Growth.” 2006. <https://bp.ueb.cas.cz/pdfs/bpl/2006/01/28.pdf>
-[^allelo-weed]: Weed Science. “Sunflowers (Helianthus annuus) Are Allelopathic to Weeds.” <https://resolve.cambridge.org/core/journals/weed-science/article/sunflowers-helianthus-annuus-are-allelopathic-to-weeds/6DDA677815E80834C84A6AAE891B792F>
-[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
+[^allelo-weed]: Leather, G. R. Weed Science. “Sunflowers (Helianthus annuus) Are Allelopathic to Weeds.” 1983. <https://resolve.cambridge.org/core/journals/weed-science/article/sunflowers-helianthus-annuus-are-allelopathic-to-weeds/6DDA677815E80834C84A6AAE891B792F>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen.” 2017. <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html>

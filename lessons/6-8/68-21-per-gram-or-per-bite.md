@@ -62,7 +62,7 @@ Per group of four:
 
 **Scale the numbers (20 minutes)**
 
-5. Read the research result. In 2012, scientists tested 25 kinds of store-bought microgreens. Vitamin C ranged from 20.4 to 147.0 mg per 100 g fresh weight.[^xiao-2012]
+5. Read the research result. In 2012, scientists tested 25 kinds of microgreens sold commercially. Vitamin C ranged from 20.4 to 147.0 mg per 100 g fresh weight.[^xiao-2012]
 6. Turn both ends of the range into unit rates. 147.0 ÷ 100 = 1.47 mg per gram. 20.4 ÷ 100 = 0.204 mg per gram.
 7. Multiply by your serving. For 10 g, that is 14.7 mg at the top and about 2.0 mg at the bottom.
 8. Choose two vegetables. Look up vitamin C per 100 g in FoodData Central.[^fdc] Record the exact name, such as "raw" or "cooked".

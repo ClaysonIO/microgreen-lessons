@@ -41,6 +41,7 @@ For a group of four to six:
 - 2 matching clear plastic cups, 1 with no holes and 1 with five holes in the bottom
 - Damp coir, enough to fill both clear cups two-thirds full and to fill the tray
 - 2 half-cup (120 mL) measures of water
+- 2 bowls or saucers to stand the clear cups in
 - 1 growing tray with holes and 1 drip tray without holes
 - 2 picture signs: a drip, and a bowl
 

@@ -63,6 +63,8 @@ Indoor farms trade sunshine for a power cord. Students measure exactly what that
 
 **Days 2 to 9: run (5 minutes a day)**
 
+Before a weekend, water well on Friday afternoon and again first thing on Monday. Skip the weekend log entries and note the gap.
+
 5. Uncover on day 2 and set both meters to zero. Water every tray with the same measured volume. Log kWh once a day, and swap tray positions within a shelf.
 
 **Day 9: harvest and calculate (60 minutes)**
@@ -135,6 +137,6 @@ These bars do not count the same things. Yours covers lamp electricity only. The
 [^os-photo]: OpenStax, Biology 2e. “8.1 Overview of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis>
 [^doe-led]: U.S. Department of Energy. “Consumer Guide to Energy-Efficient Lighting (PDF).” 2021. <https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf>
 [^purdue-lighting]: Purdue University Controlled Environment Agriculture. “Energy-Efficient Lighting Strategies for Vertical or Indoor Farms.” <https://www.purdue.edu/hla/sites/cea/energy-efficient-lighting-strategies-for-vertical-or-indoor-farms/>
-[^vf-review]: Agronomy for Sustainable Development. “Vertical farming: productivity, environmental impact, and resource use. A review.” 2025. <https://link.springer.com/article/10.1007/s13593-025-01055-w>
-[^vf-lca]: PubMed Central. “Environmental implications of lettuce sourcing: Comparison of sourcing from vertical farms and conventional production.” 2025. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11759643/>
+[^vf-review]: Pennisi, G., Gianquinto, G., Marcelis, L. F. M., Martin, M., & Orsini, F. Agronomy for Sustainable Development. “Vertical farming: productivity, environmental impact, and resource use. A review.” 2025. <https://link.springer.com/article/10.1007/s13593-025-01055-w>
+[^vf-lca]: Cabrero Siñol, A., & Martin, M. Heliyon. “Environmental implications of lettuce sourcing: Comparison of sourcing from vertical farms and conventional production.” 2025. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11759643/>
 [^barbosa]: Barbosa, G. L., et al. International Journal of Environmental Research and Public Health. “Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods.” 2015. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4483736>

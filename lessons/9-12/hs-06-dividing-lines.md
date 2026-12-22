@@ -118,7 +118,7 @@ From zone 1, assuming a 24 h cycle: interphase 20.6 h, prophase 1.9 h, metaphase
 
 - **Make it simpler:** Sort cells only into "dividing" and "not dividing" in zones 1 and 3.
 - **Go further:** If every daughter cell kept cycling, young cells would be overrepresented and time in mitosis would be T x log₂(1 + MI). For MI = 0.14 and T = 24 h that gives 4.5 h, compared with 3.4 h by simple proportion. Discuss which assumption suits a meristem.
-- **Teacher demonstration, optional:** A fresh onion root tip squash needs an acid step to loosen the cells. It should be done only by the teacher, in goggles, gloves and a ventilated room, following a published protocol such as the onion root tip investigation in the AP lab manual.[^os-lab]
+- **Teacher demonstration, optional:** A fresh onion root tip squash needs an acid step to loosen the cells. It should be done only by the teacher, in goggles, gloves and a ventilated room, following a published protocol from a lab supplier or your district. The mitosis lab in the AP lab manual uses prepared slides, as this lesson does.[^os-lab]
 - **No kit? No time?** Count from printed photos and skip Part A.
 
 ## Safety

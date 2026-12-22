@@ -53,7 +53,7 @@ If you have color-changing LED bulbs, use one bulb in each box instead of filter
 ## Before class
 
 - **Day 0:** sow and water all four containers. Cover them for 2 days so that they sprout evenly.
-- **Day 2:** students set up the boxes (20 minutes, steps 1 to 5). **Day 9:** they measure (50 minutes). Someone checks water daily.
+- **Day 2:** students set up the boxes (20 minutes, steps 1 to 5). **Day 9:** they measure (50 minutes). Someone checks water daily. Before a weekend, give every box the same larger amount.
 - Test your filters. Look at a white lamp through each. Double the cellophane if other colors clearly get through.
 - Sow one spare container.
 
@@ -84,7 +84,7 @@ White light is a mixture of colors. A red filter transmits mostly red and absorb
 
 ![Red and blue filters each let one color through and absorb the others. In example readings, 100 percent of light arrives under clear wrap, 30 under red, 20 with blue and 25 with white paper.](../images/68-09-b.svg)
 
-**What growers have found.** Growers use colored LED lamps, so they can set color and amount separately. Blue light keeps seedlings short and compact, and plants under red alone grow taller and larger.[^msu-leds] Blue light slows stem stretching and often increases pigment.[^msu-wavebands]
+**What growers have found.** Growers use colored LED lamps, so they can set color and amount separately. Blue light keeps seedlings short and compact, and plants under red alone grow taller with larger leaves.[^msu-leds] Blue light slows stem stretching and often increases pigment.[^msu-wavebands]
 
 **Why your filters may disagree.** Seedlings in dim light also stretch. That response helps a buried or shaded plant reach light. A dim blue box could therefore hold *tall* plants, because dimming pushes height up while blue pushes it down. If your red and blue trays both look like dim white, brightness is a likely explanation. If blue is clearly shorter than an equally dim white tray, you have evidence for color.
 
@@ -136,7 +136,7 @@ Leaves absorb red and blue strongly and reflect more green, which is why they lo
 
 ## Sources
 
-[^msu-leds]: Michigan State University Extension. “Growing Seedlings Under LEDs, Part 2 (PDF).” <https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf>
+[^msu-leds]: Wollaeger, H., & Runkle, E. Michigan State University Extension. “Growing Seedlings Under LEDs, Part 2 (PDF).” 2014. <https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf>
 [^msu-wavebands]: Michigan State University Extension. “Light Wavebands and Their Effects on Plants (PDF).” <https://www.canr.msu.edu/uploads/resources/pdfs/light-wavebands.pdf>
 [^msu-sensors]: Michigan State University. “Making Sense of Light Sensors (PDF).” <https://www.canr.msu.edu/floriculture/uploads/files/MakingSenseofLightSensors.pdf>
 [^os-light]: OpenStax, Biology 2e. “8.2 The Light-Dependent Reactions of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis>

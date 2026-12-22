@@ -81,7 +81,7 @@ Be ready to wait. Many radishes need six to ten weeks to flower, and some indoor
 
 ## What is happening
 
-The microgreen was already partly built inside the seed. Its tiny root, stem and seed leaves were all there.[^os-seed] We harvest microgreens when those seed leaves are open or the first true leaves are showing.[^psu-guide] That is close to the start of the radish's life.
+The microgreen was already partly built inside the seed. Its tiny root, stem and seed leaves were all there.[^os-seed] We harvest microgreens when those seed leaves are open or the first true leaves are showing.[^psu-abcs] That is close to the start of the radish's life.
 
 Flowers have the job of reproduction. After pollination, parts of the flower become a fruit with seeds inside. A radish pod and a pea pod are both fruits. The seeds can start again, so we draw a circle.
 
@@ -135,6 +135,6 @@ Radishes and peas die after making seeds. Not every plant does. Apple trees flow
 ## Sources
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^psu-guide]: Penn State Extension. “A Step-By-Step Guide for Growing Microgreens at Home.” <https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home>
+[^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>
 [^fastplants-f2]: Wisconsin Fast Plants. “Non-Purple Stem F1/F2 Seed Guide (PDF).” <https://fastplants.org/wp-content/uploads/2017/02/F12NonPurpleStem.pdf>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

@@ -67,7 +67,7 @@ For the model, for each pair:
 3. Hold the lens close to your eye and move the dish up until the root is sharp. Light from the side makes the hairs show up.
 4. Lay the clear ruler beside one root. Measure three things to the nearest millimeter: the whole root, the bare part from the tip to the first hairs, and the length of the hairy band.
 5. Try to count the hairs on one side of 1 mm of root. Most people lose count. Write "about" and your best estimate, or "too many to count".
-6. Draw the root 10 times its real size in white on black paper. A 3 mm bare tip becomes 3 cm. Label the tip, the bare part and the hairs.
+6. Draw the last 2 cm of the root 10 times its real size in white on black paper. A 3 mm bare tip becomes 3 cm. Label the tip, the bare part and the hairs.
 
 **Part 2: model it (20 minutes)**
 
@@ -81,7 +81,7 @@ For the model, for each pair:
 
 ## What is happening
 
-Each root hair is part of a single cell on the skin of the root. Hairs add surface, and more surface lets the root take in more water and minerals.[^os-roots] In the paper model, 20 hairs add 100 square centimeters. The total goes from 30 to 130, which is more than four times as much surface from very little extra paper. A real root has far more hairs than this.
+Each root hair is part of a single cell on the skin of the root. Hairs add surface, and more surface lets the root take in more water and minerals.[^os-roots] In the paper model, 20 hairs add 100 square centimeters. The total goes from 30 to 130, which is more than four times as much surface along the same 10 cm of root. A real root has far more hairs than this.
 
 Hairs do not grow at the tip. The tip is where the root gets longer as it pushes through the soil, and any hairs there would be scraped off. New hairs form just behind it, and older ones die. So the hairy band seems to move down as the root grows.
 
@@ -100,7 +100,7 @@ This fuzz is often mistaken for mold. White fuzz on microgreen roots is most oft
 - Was the bare tip about the same length on all three roots? *Often within a few millimeters. The whole root varies much more.*
 - What would happen to a plant whose root hairs were torn off when it was moved? *It would take in less water, so it might wilt until new hairs grew.*
 - Why is one long, smooth root a poor design? *It touches less soil and water for the material it uses.*
-- What is one thing our paper model gets wrong? *Hairs are round tubes, there are many more of them, they are alive, and they are very thin.*
+- What is one thing our paper model gets wrong? *Hairs are round tubes, there are many more of them, they are alive, and they are very thin. Real hairs add surface with far less material than paper.*
 
 ## Check for understanding
 

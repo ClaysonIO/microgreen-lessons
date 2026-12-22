@@ -41,7 +41,7 @@ A darker green liquid holds more chlorophyll, but "darker" is not a number. Stud
 For each group of three or four:
 
 - 0.50 g of leaves from a light tray and 0.50 g from a shade tray (seed leaves only, no stems)
-- 50 mL of 95% ethanol, or 91% isopropyl alcohol, in a closed bottle
+- 75 mL of 95% ethanol, or 91% isopropyl alcohol, in a closed bottle
 - Mortar, pestle, pinch of clean sand, 2 capped 15 mL tubes, filter paper, funnel, foil
 - 5 mL syringe or pipette, 5 small clean tubes, 6 matching cuvettes, capped if possible
 - Spectrophotometer set near 664 nm, **or** the phone set-up: a steady red LED, a box with a slot for the cuvette, and a phone with a light-meter app
@@ -138,7 +138,7 @@ This treats all the red absorption as chlorophyll a. Chlorophyll b absorbs a lit
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [8.2 The Light-Dependent Reactions of Photosynthesis](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis) (OpenStax, Biology 2e)
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [8.1 Overview of Photosynthesis](https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis) (OpenStax, Biology 2e)
 
 ## Sources

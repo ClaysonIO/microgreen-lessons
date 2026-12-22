@@ -102,7 +102,7 @@ scenes['pk-04'] = (() => {
 })();
 scenes['pk-04-b'] = (() => {
   const P = [[24, 24], [490, 24], [24, 306], [490, 306]], W = 446, H = 270; let o = '';
-  const S = [['Day 1', { seeds: 14 }], ['Day 3', { n: 12, stage: 2, plantH: 34, pale: false }], ['Day 6', { n: 12, stage: 3, plantH: 60 }], ['Day 10', { n: 13, stage: 3, plantH: 104 }]];
+  const S = [['Day 1', { seeds: 14 }], ['Day 3', { n: 12, stage: 2, plantH: 34, pale: false }], ['Day 5', { n: 12, stage: 3, plantH: 60 }], ['Day 10', { n: 13, stage: 3, plantH: 104 }]];
   P.forEach(([x, y], i) => { o += D.rect(x, y, W, H, C.paper, { r: 20 }) + D.tray(x + 45, y + 200, 356, { h: 54, jitter: 0.16, ...S[i][1] }) + D.pill(x + 78, y + 38, S[i][0], { size: 27, fill: C.leafDark }); });
   return D.scene({ title: 'What the tray may look like on four days', desc: 'Seeds on day 1, little hooks on day 3, open leaves on day 6 and tall green plants on day 10.', topic: 'seeds' }, o);
 })();

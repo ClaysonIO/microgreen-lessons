@@ -10,7 +10,7 @@ grow_days: 2
 summary: Students peel and open a soaked bean, find the baby plant and its food, and draw and label what they see.
 question: What is hiding inside a seed?
 seeds: [bean, pea]
-standards: [K-LS1-1, 1-LS1-1]
+standards: [K-LS1-1]
 image: ../images/k2-01.svg
 image_alt: "On the left, a dry bean, a larger soaked bean and an opened bean. On the right, a large view of the two opened halves. Both halves are labeled food. One half holds the baby plant, with tiny leaves and a tiny root. The peeled seed coat lies below."
 learn_more: [kg-center, kg-parts, kg-viewer]
@@ -57,7 +57,7 @@ For the teacher: a bowl, water and 5 extra soaked beans
 1. Hand out the dry beans. Say, "Look, tap it, and try to dent it with your fingernail. Is it alive? Why do you think so?" Take a quick show of hands.
 2. Students draw the outside of the dry bean.
 3. Hand out one soaked bean each. Put it beside the dry one. Ask, "What changed?" Look for bigger, softer and smoother or wrinkled skin.
-4. Find the small scar on the curved side. This is where the bean was joined to its pod.
+4. Find the small scar on the inside edge, where the bean dips in. This is where the bean was joined to its pod.
 5. Pinch the skin on the side away from the scar. Slide the seed coat off and lay it on the towel.
 6. Find the line that runs around the bean. Push a thumbnail gently into it and open the two halves like a book.
 7. Look at both halves with the hand lens. Say, "One half has a passenger. Can you find it?" The baby plant is near the scar. It has two tiny folded leaves and a small pointed root.

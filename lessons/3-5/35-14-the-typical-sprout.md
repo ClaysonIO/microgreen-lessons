@@ -68,7 +68,7 @@ For each group of four:
 8. Find the **most common** height. It is the tallest stack.
 9. Find the **middle**. Cross off one X from the left end and one from the right end, again and again. With 20 sprouts, two will be left. If they match, that is the middle. If they do not, it is halfway between them.
 10. Look for an **outlier**. Find that sprout on the towel. Look for a reason: a late start, a nibbled leaf, a measuring mistake.
-11. **Grade 5:** Lay the 20 sprouts end to end, cut end to leaves, in one long line. Measure the line in centimeters and divide by 20. Then check by adding your 20 numbers.
+11. **Grade 5:** Lay the 20 sprouts in one long line, with each cut end touching the leaf join of the sprout before it. That is the point you measured to. Measure the line in centimeters and divide by 20. Then check by adding your 20 numbers.
 12. Finish with one sentence for the visitor: "A typical sprout in our tray is about ___ cm tall. Most are between ___ and ___."
 
 ## What is happening

@@ -107,7 +107,7 @@ Salt and alcohol work as a pair. DNA's backbone carries negative charges that re
 ## Adapt it
 
 - **Make it simpler:** Extract from microgreens only, and give students cards to match each reagent to its job.
-- **Go further:** Test for protein. Dissolve a clump in 2 mL of water, add 2 mL of Biuret reagent and compare with a water blank. Violet indicates protein. Biuret is corrosive, so the teacher dispenses it. Or design a test of one variable, such as salt mass.
+- **Go further:** Test for protein. Dissolve a clump in 2 mL of water, add 2 mL of Biuret reagent and compare with a water blank. Violet indicates protein. Biuret is corrosive, so the teacher dispenses it and collects the tubes afterward. Students wear goggles and gloves and do not shake or open the tubes. Or design a test of one variable, such as salt mass.
 - **No kit? No time?** Use strawberry and store-bought greens. The National Human Genome Research Institute has a version you can hand out.[^nhgri-dna]
 
 ## Safety
@@ -121,13 +121,13 @@ Salt and alcohol work as a pair. DNA's backbone carries negative charges that re
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Strawberry DNA Extraction Lesson Plan (PDF)](https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf) (North Dakota State University)
-- [NHGRI Booth at the USA Science & Engineering Festival](https://www.genome.gov/27557090/2014-news-feature-science-lovers-flock-to-nhgri-booth-at-the-usa-science--engineering-festival) (National Human Genome Research Institute)
+- [Lesson Plan: Genetic Wonders - Extracting DNA from Strawberries (PDF)](https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf) (North Dakota State University)
+- [Strawberry DNA Extraction](https://www.genome.gov/about-genomics/teaching-tools/strawberry-dna-extraction) (National Human Genome Research Institute)
 - [4.3 Eukaryotic Cells](https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells) (OpenStax, Biology 2e)
 
 ## Sources
 
 [^os-cells]: OpenStax, Biology 2e. “4.3 Eukaryotic Cells.” <https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells>
-[^ndsu-dna]: North Dakota State University. “Strawberry DNA Extraction Lesson Plan (PDF).” 2024. <https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf>
+[^ndsu-dna]: Condry, D. North Dakota State University. “Lesson Plan: Genetic Wonders - Extracting DNA from Strawberries (PDF).” 2024. <https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf>
 [^fastplants-gene]: Wendell, D. L., Vaziri, A., & Shergill, G. PLoS ONE. “The Gene Encoding Dihydroflavonol 4-Reductase Is a Candidate for the anthocyaninless Locus of Rapid Cycling Brassica rapa.” 2016. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4993499>
-[^nhgri-dna]: National Human Genome Research Institute. “NHGRI Booth at the USA Science & Engineering Festival.” 2014. <https://www.genome.gov/27557090/2014-news-feature-science-lovers-flock-to-nhgri-booth-at-the-usa-science--engineering-festival>
+[^nhgri-dna]: National Human Genome Research Institute. “Strawberry DNA Extraction.” <https://www.genome.gov/about-genomics/teaching-tools/strawberry-dna-extraction>

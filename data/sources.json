@@ -6,7 +6,7 @@
   "year": null,
   "url": "https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home",
   "level": "teacher",
-  "supports": "How to grow microgreens at home; harvest about 7-21 days after germination, cut just above the medium once cotyledons are open / first true leaves appear."
+  "supports": "How to grow microgreens at home, step by step; ready a few days to a couple of weeks after germination; cut with clean scissors or a knife."
  },
  "psu-abcs": {
   "org": "Penn State Extension",
@@ -15,7 +15,7 @@
   "year": null,
   "url": "https://extension.psu.edu/the-abcs-of-microgreens",
   "level": "teacher",
-  "supports": "Seeding density logic: large seeds (pea, sunflower) about 2 seeds per square inch; small seeds up to about 12 per square inch."
+  "supports": "Seeding density logic: large seeds (pea, sunflower) about 2 seeds per square inch; small seeds up to about 12 per square inch. Harvest 7 to 21 days after germination, when the cotyledons have fully developed and the first true leaves have emerged."
  },
  "psu-growing": {
   "org": "Penn State Extension",
@@ -81,13 +81,13 @@
   "supports": "Fertigation at 140 mg/L nitrogen was likely enough: higher rates gave similar shoot weights. A 2025 correction changed 'Six' to 'Five' because pea is not in the Brassicaceae family - a good example of science correcting itself."
  },
  "agris-fert": {
-  "org": "AGRIS / FAO",
-  "author": null,
+  "org": "Horticulturae",
+  "author": "Li, T., Lalk, G. T., & Bi, G.",
   "title": "Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species",
-  "year": null,
-  "url": "https://agris.fao.org/search/fr/records/675ac6390ce2cede71d10ffb",
+  "year": 2021,
+  "url": "https://www.mdpi.com/2311-7524/7/2/14",
   "level": "advanced",
-  "supports": "A single post-emergence feed (20-20-20 at 100 mg/L N) raised fresh shoot weight and nutrient concentrations across ten species in one or both experiments."
+  "supports": "A single post-emergence feed (20-20-20 at 100 mg/L N) raised fresh shoot weight in one or both experiments across ten species, and raised most mineral concentrations but lowered calcium, magnesium and manganese."
  },
  "xiao-2012": {
   "org": "Journal of Agricultural and Food Chemistry",
@@ -138,7 +138,7 @@
   "org": "Penn State Extension",
   "author": null,
   "title": "What You Should Know About Sprouts",
-  "year": null,
+  "year": 2005,
   "url": "https://extension.psu.edu/what-you-should-know-about-sprouts",
   "level": "teacher",
   "supports": "All raw sprouts may pose a risk because they are produced under similar warm, humid conditions that favor bacteria; alfalfa and clover most often involved."
@@ -173,15 +173,15 @@
  "mustard-allergy": {
   "org": "Health Canada",
   "author": null,
-  "title": "Mustard: A Priority Food Allergen in Canada",
-  "year": null,
-  "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html",
+  "title": "Mustard: A Priority Food Allergen",
+  "year": 2017,
+  "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html",
   "level": "teacher",
-  "supports": "Mustard is a priority allergen in Canada; it belongs to the Brassicaceae family with cabbage and broccoli, and cross-reactivity within the family is reported."
+  "supports": "Mustard is a priority allergen in Canada. It belongs to the Brassicaceae family with broccoli, cauliflower, cabbage, Brussels sprouts, turnip and canola. People with mustard allergy are advised to avoid the seeds and sprouted seeds of other members of the family."
  },
  "aaaai-pea": {
   "org": "Journal of Allergy and Clinical Immunology (PubMed abstract)",
-  "author": null,
+  "author": "Wensing, M., et al.",
   "title": "Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1)",
   "year": 2003,
   "url": "https://pubmed.ncbi.nlm.nih.gov/12589366/",
@@ -190,9 +190,9 @@
  },
  "nsta-k2": {
   "org": "National Science Teaching Association",
-  "author": null,
+  "author": "Roy, K.",
   "title": "Preschool-Grade 2 Science/Engineering Hands-On Activity Safety Protocols",
-  "year": null,
+  "year": 2024,
   "url": "https://www.nsta.org/blog/preschool-grade-2-scienceengineering-hands-activity-safety-protocols",
   "level": "teacher",
   "supports": "Choose materials with no choking or poison hazard for young children; teach children not to put any plant part in their mouths without adult supervision."
@@ -328,7 +328,7 @@
   "author": null,
   "title": "Leaf Pigments",
   "year": null,
-  "url": "https://harvardforest.fas.harvard.edu/leaf-pigments/",
+  "url": "https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/",
   "level": "teacher",
   "supports": "Chlorophyll is green and masks carotenoids (yellow/orange); anthocyanins are red/purple and actively made."
  },
@@ -357,7 +357,7 @@
   "year": null,
   "url": "https://annex.exploratorium.edu/gardening/feed/garden-variety/broccoli.html",
   "level": "student",
-  "supports": "Student-friendly page on broccoli, its relatives and artificial selection."
+  "supports": "Seed-saving page on broccoli: it crosses with its Brassica oleracea relatives such as cabbage and cauliflower."
  },
  "fastplants-f2": {
   "org": "Wisconsin Fast Plants",
@@ -452,7 +452,7 @@
  "uc-temp": {
   "org": "University of California Agriculture and Natural Resources",
   "author": null,
-  "title": "Soil Temperature Conditions for Vegetable Seed Germination",
+  "title": "Seed Germination Temperature and Timing",
   "year": null,
   "url": "https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing",
   "level": "teacher",
@@ -469,9 +469,9 @@
  },
  "psu-gdd": {
   "org": "Penn State Extension",
-  "author": null,
+  "author": "Clark, S., & Larson, Z.",
   "title": "Understanding Growing Degree Days",
-  "year": null,
+  "year": 2023,
   "url": "https://extension.psu.edu/understanding-growing-degree-days",
   "level": "teacher",
   "supports": "Growing degree days: daily average temperature minus a crop-specific base temperature, added up over time."
@@ -505,8 +505,8 @@
  },
  "priming-sun": {
   "org": "Plant, Soil and Environment",
-  "author": null,
-  "title": "Seed priming and sunflower germination under high temperature (PDF)",
+  "author": "Catiempo, R. L., Photchanachai, S., Bayogan, E. R. V., & Wongs-Aree, C.",
+  "title": "Impact of Hydropriming on Germination and Seedling Establishment of Sunflower Seeds at Elevated Temperature (PDF)",
   "year": 2021,
   "url": "https://www.agriculturejournals.cz/publicFiles/163_2021-PSE.pdf",
   "level": "advanced",
@@ -523,21 +523,21 @@
  },
  "allelo-weed": {
   "org": "Weed Science",
-  "author": null,
+  "author": "Leather, G. R.",
   "title": "Sunflowers (Helianthus annuus) Are Allelopathic to Weeds",
-  "year": null,
+  "year": 1983,
   "url": "https://resolve.cambridge.org/core/journals/weed-science/article/sunflowers-helianthus-annuus-are-allelopathic-to-weeds/6DDA677815E80834C84A6AAE891B792F",
   "level": "advanced",
   "supports": "Results depend on plant part and species: some sunflower extracts suppressed seedlings while stem extracts stimulated wild mustard germination."
  },
  "salt-bmc": {
   "org": "BMC Plant Biology",
-  "author": "Almagro-Lopez, C., et al.",
+  "author": "Almagro-Lopez, A., et al.",
   "title": "Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages",
   "year": 2025,
   "url": "https://link.springer.com/article/10.1186/s12870-025-06723-3",
   "level": "advanced",
-  "supports": "Germination and seedling stages are both highly susceptible to salt; broccoli seedling length and growth rate fell as salinity rose; arugula germination dropped at 100 and 150 mM."
+  "supports": "Germination and seedling stages are both affected by salt; broccoli seedling length and growth rate fell as salinity rose; arugula germination dropped at 100 and 150 mM."
  },
  "salt-brassica": {
   "org": "Journal of Plant Growth Regulation",
@@ -564,7 +564,7 @@
   "year": null,
   "url": "https://www.plt.org/family-activity/have-seeds-will-travel/",
   "level": "teacher",
-  "supports": "PreK-2 lesson on seed dispersal."
+  "supports": "Family activity on seed dispersal: a sock walk, and seeds that float on air, ride on animals or drift on water."
  },
  "disperse-nsta": {
   "org": "National Science Teaching Association",
@@ -657,13 +657,13 @@
   "supports": "Small-scale hydroponics guide with pH and electrical conductivity targets for lettuce."
  },
  "cornell-recipes": {
-  "org": "Cornell University Greenhouse Horticulture",
-  "author": null,
-  "title": "Recipes for Hydroponic Nutrient Solutions (PDF)",
-  "year": null,
+  "org": "Cornell University Greenhouse Horticulture (Inside Grower)",
+  "author": "Mattson, N., & Peters, C.",
+  "title": "A Recipe for Hydroponic Success (PDF)",
+  "year": 2014,
   "url": "http://hort.cornell.edu/greenhouse/crops/factsheets/hydroponic-recipes.pdf",
   "level": "advanced",
-  "supports": "Target nitrogen by crop: about 125 ppm N for propagation, 150 ppm N for lettuce, 175-200 ppm N for kale, chard and mustard greens."
+  "supports": "Target nitrogen by crop: about 125 ppm N for propagation, 150 ppm N for lettuce, 175-200 ppm N for crops such as kale."
  },
  "purdue-hydro": {
   "org": "Purdue University",
@@ -676,16 +676,16 @@
  },
  "msu-dli": {
   "org": "Michigan State University Extension",
-  "author": null,
+  "author": "Runkle, E.",
   "title": "Daily Light Integral Defined",
-  "year": null,
+  "year": 2006,
   "url": "https://www.canr.msu.edu/resources/daily_light_integral_defined",
   "level": "teacher",
   "supports": "DLI is the total photosynthetic light received in a day (mol per square meter per day)."
  },
  "purdue-dli": {
   "org": "Purdue Extension",
-  "author": null,
+  "author": "Torres, A. P., & Lopez, R. G.",
   "title": "Measuring Daily Light Integral in a Greenhouse (HO-238-W, PDF)",
   "year": null,
   "url": "https://www.extension.purdue.edu/extmedia/ho/ho-238-w.pdf",
@@ -712,9 +712,9 @@
  },
  "msu-leds": {
   "org": "Michigan State University Extension",
-  "author": null,
+  "author": "Wollaeger, H., & Runkle, E.",
   "title": "Growing Seedlings Under LEDs, Part 2 (PDF)",
-  "year": null,
+  "year": 2014,
   "url": "https://www.canr.msu.edu/uploads/resources/pdfs/leds-pt2.pdf",
   "level": "advanced",
   "supports": "Blue light keeps seedlings short and compact; plants under red alone grow taller and larger; more blue can be used if seedlings are too tall."
@@ -829,8 +829,8 @@
  },
  "ndsu-dna": {
   "org": "North Dakota State University",
-  "author": null,
-  "title": "Strawberry DNA Extraction Lesson Plan (PDF)",
+  "author": "Condry, D.",
+  "title": "Lesson Plan: Genetic Wonders - Extracting DNA from Strawberries (PDF)",
   "year": 2024,
   "url": "https://ndsu.edu/agriculture/sites/default/files/2024-07/Lesson%20Plan%20Strawberry%20Extraction_0.pdf",
   "level": "teacher",
@@ -839,11 +839,11 @@
  "nhgri-dna": {
   "org": "National Human Genome Research Institute",
   "author": null,
-  "title": "NHGRI Booth at the USA Science & Engineering Festival",
-  "year": 2014,
-  "url": "https://www.genome.gov/27557090/2014-news-feature-science-lovers-flock-to-nhgri-booth-at-the-usa-science--engineering-festival",
+  "title": "Strawberry DNA Extraction",
+  "year": null,
+  "url": "https://www.genome.gov/about-genomics/teaching-tools/strawberry-dna-extraction",
   "level": "teacher",
-  "supports": "NHGRI strawberry DNA extraction resources (PDF and video links)."
+  "supports": "NHGRI strawberry DNA extraction activity, with a video and a printable handout."
  },
  "umn-damping": {
   "org": "University of Minnesota Extension",
@@ -951,7 +951,7 @@
   "year": null,
   "url": "https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/",
   "level": "teacher",
-  "supports": "Overview of plant research on the space station, including microgreens as compact, nutrient-rich space crops."
+  "supports": "Overview of plant research on the space station: choosing crops, the Veggie system, light, gravity and water."
  },
  "nasa-film": {
   "org": "NASA",
@@ -1041,16 +1041,16 @@
   "year": null,
   "url": "https://plantscience.psu.edu/research/labs/roots/methods/methods-info/determination-of-ground-cover/method-development-i",
   "level": "advanced",
-  "supports": "Canopy cover = percent of total area covered by plant material, measured from photos by hue."
+  "supports": "Canopy cover = percent of total area covered by plant material, measured from photos by color ratios such as red to green."
  },
  "microbit-make": {
   "org": "Microsoft MakeCode for micro:bit",
   "author": null,
   "title": "Soil Moisture project",
   "year": null,
-  "url": "https://makecode.microbit.org/v0/projects/soil-moisture/code",
+  "url": "https://makecode.microbit.org/projects/soil-moisture/code",
   "level": "student",
-  "supports": "Code a micro:bit to read soil moisture."
+  "supports": "Code a micro:bit to read soil moisture; powering the probe only while measuring saves electricity and avoids corrosion of the probes."
  },
  "microbit-water": {
   "org": "Microsoft MakeCode for micro:bit",
@@ -1095,20 +1095,20 @@
   "year": null,
   "url": "https://headstart.gov/school-readiness/article/science-preschool",
   "level": "teacher",
-  "supports": "Preschool science goals: observing, talking, comparing, predicting, investigating, communicating."
+  "supports": "Preschool scientific inquiry goals: observing and describing, scientific talk, comparing and categorizing."
  },
  "vf-review": {
   "org": "Agronomy for Sustainable Development",
-  "author": null,
+  "author": "Pennisi, G., Gianquinto, G., Marcelis, L. F. M., Martin, M., & Orsini, F.",
   "title": "Vertical farming: productivity, environmental impact, and resource use. A review",
   "year": 2025,
   "url": "https://link.springer.com/article/10.1007/s13593-025-01055-w",
   "level": "advanced",
-  "supports": "Reports energy use efficiency of about 0.08-0.13 kg fresh weight per kWh for vertical farms (roughly 8-13 kWh per kg)."
+  "supports": "Reports energy use efficiency of about 0.08-0.13 kg fresh weight per kWh for lettuce in vertical farms (roughly 8-13 kWh per kg)."
  },
  "vf-lca": {
-  "org": "PubMed Central",
-  "author": null,
+  "org": "Heliyon",
+  "author": "Cabrero Siñol, A., & Martin, M.",
   "title": "Environmental implications of lettuce sourcing: Comparison of sourcing from vertical farms and conventional production",
   "year": 2025,
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759643/",

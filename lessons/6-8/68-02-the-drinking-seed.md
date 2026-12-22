@@ -10,7 +10,7 @@ grow_days: 1
 summary: Students weigh peas soaked for different times, graph percent gain in mass, and test whether dead seeds drink too.
 question: How fast does a pea take in water, and does it have to be alive to do it?
 seeds: [pea]
-standards: [MS-PS1-4, MS-LS1-3, 7.RP.A.3]
+standards: [MS-PS1-4, 7.RP.A.3]
 image: ../images/68-02.svg
 image_alt: "Graph of example data: percent gain in mass against hours in water. Live peas and heat-killed peas both rise steeply for about four hours, then level off near 100 percent. Beside it, 20 peas go from 5.0 grams to 10.1 grams, a gain of 102 percent."
 learn_more: [psu-seedbio, priming, usu-grow]
@@ -133,4 +133,4 @@ Example data for 20 live peas with a dry mass of 5.0 g:
 
 [^psu-seedbio]: Penn State Extension. “Seed and Seedling Biology.” <https://extension.psu.edu/seed-and-seedling-biology>
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>

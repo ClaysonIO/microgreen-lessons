@@ -10,7 +10,7 @@ grow_days: 5
 summary: Students rub colors from greens, beet, red cabbage and turmeric onto paper, then test which ones fade in the sun.
 question: Which plant colors stay bright in the sun?
 seeds: [radish, kale]
-standards: [2-PS1-1, 1-LS1-1]
+standards: [2-PS1-1]
 image: ../images/k2-17.svg
 image_alt: "White paper with four color smears in two rows: greens, beet, red cabbage and turmeric. The top row was under foil and is still bright. The bottom row was in the sun and has faded."
 learn_more: [hf-pigments, acs-cabbage, te-cabbage]
@@ -122,11 +122,11 @@ A living leaf keeps making new green. A rubbed leaf cannot, so its color is neve
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Leaf Pigments](https://harvardforest.fas.harvard.edu/leaf-pigments/) (Harvard Forest)
+- [Leaf Pigments](https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/) (Harvard Forest)
 - [Red Cabbage Indicator](https://acs.org/education/activities/red-cabbage-indicator.html) (American Chemical Society)
 - [Red Cabbage Chemistry](https://www.teachengineering.org/activities/view/wst_environmental_lesson02_activity3) (TeachEngineering)
 
 ## Sources
 
-[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/leaf-pigments/>
+[^hf-pigments]: Harvard Forest. “Leaf Pigments.” <https://harvardforest.fas.harvard.edu/education-opportunities/classic-outreach-resources/autumn-foliage-color/leaf-science/leaf-pigments/>
 [^acs-cabbage]: American Chemical Society. “Red Cabbage Indicator.” <https://acs.org/education/activities/red-cabbage-indicator.html>

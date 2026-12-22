@@ -75,7 +75,7 @@ Per group of four:
    | B | Only 0.16% of food miles are by air. Most are by boat.[^owid-mode] |
    | C | Lettuce model, field in Yuma, Arizona: 250 L of water and 1,100 kJ of energy per kg.[^barbosa] |
    | D | Same study, hydroponic greenhouse: 20 L of water and 90,000 kJ of energy per kg.[^barbosa] |
-   | E | Vertical farms use roughly 8 to 13 kWh per kg of fresh crop.[^vf-review] |
+   | E | Vertical farms use roughly 8 to 13 kWh per kg of lettuce.[^vf-review] |
    | F | Preventing wasted food is the most environmentally beneficial option.[^epa-food] |
 
 **Measure our tray (10 minutes)**
@@ -150,5 +150,5 @@ This is not a case against local food. People value it for freshness, for suppor
 [^owid-local]: Ritchie, H. Our World in Data. “You want to reduce the carbon footprint of your food? Focus on what you eat, not whether your food is local.” 2020. <https://ourworldindata.org/food-choice-vs-eating-local>
 [^owid-mode]: Ritchie, H. Our World in Data. “Very little of global food is transported by air.” 2020. <https://ourworldindata.org/food-transport-by-mode>
 [^barbosa]: Barbosa, G. L., et al. International Journal of Environmental Research and Public Health. “Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods.” 2015. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4483736>
-[^vf-review]: Agronomy for Sustainable Development. “Vertical farming: productivity, environmental impact, and resource use. A review.” 2025. <https://link.springer.com/article/10.1007/s13593-025-01055-w>
+[^vf-review]: Pennisi, G., Gianquinto, G., Marcelis, L. F. M., Martin, M., & Orsini, F. Agronomy for Sustainable Development. “Vertical farming: productivity, environmental impact, and resource use. A review.” 2025. <https://link.springer.com/article/10.1007/s13593-025-01055-w>
 [^epa-food]: U.S. Environmental Protection Agency. “Sustainable Management of Food Basics.” <https://www.epa.gov/sustainable-management-food/sustainable-management-food-basics>

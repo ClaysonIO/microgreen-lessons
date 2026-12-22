@@ -6,11 +6,11 @@ grades: "10–12"
 topic: seeds
 phase: ready
 minutes: 60
-grow_days: 5
+grow_days: 8
 summary: Teams time germination at five temperatures, turn time into speed, and use a line to estimate the temperature where radish germination stops.
 question: How does temperature change the speed of germination, and at what temperature would the speed reach zero?
 seeds: [radish]
-standards: [HS-LS1-3, HSF-IF.B.6, HSS-ID.B.6, HS-PS1-5]
+standards: [HSF-IF.B.6, HSS-ID.B.6, HS-PS1-5]
 image: ../images/hs-01.svg
 image_alt: "Graph of germination speed, one divided by T50, against temperature. Five points at 10, 14, 18, 22 and 27 degrees Celsius rise in a straight line. A dashed extension of the line meets the temperature axis at about 4.4 degrees. Above each point a dish shows how many seeds have rooted after 36 hours: none, none, 3, 5 and 7 out of 8."
 learn_more: [osu-temp, psu-gdd, psu-seedbio, uc-temp]
@@ -52,7 +52,7 @@ For a class of five teams:
 - Set up the stations one day ahead and check that they hold steady. A workable set is: a cooler with ice packs changed morning and afternoon (about 10 °C), a cool store room (about 14 °C), a cool classroom corner (about 18 °C), a warm room (about 22 °C) and a thermostat heat mat or incubator (about 27 °C). Any five temperatures between 8 and 30 °C will do. Spread them out.
 - Put the thermometer inside a foil-wrapped spare dish at each station. Students plot the average they measured, not the number you planned.
 - Radish is reported to germinate from about 40 °F (4 °C), fastest near 85 °F (29 °C), and not above about 95 °F (35 °C).[^osu-temp] Keep the warm station below 30 °C.
-- Sow at the start of a Monday so that counts fall on school days.
+- Sow at the start of a Monday so that counts fall on school days. The coldest dish may not finish by Friday. Plan to count it again the next Monday and Tuesday.
 - Counting overnight is the weak point. If you can, aim a phone in time-lapse mode with a dim lamp at the two warmest stations.
 
 ## Steps
@@ -68,7 +68,7 @@ For a class of five teams:
 
 5. Count a seed as germinated when its root is at least 2 mm long. Remove each counted seed with forceps so it is never counted twice.
 6. Record elapsed hours, the running total and the station temperature. Add water by drops if the towel looks dull. Rewrap.
-7. Stop when a dish has gone 24 hours with no new roots, or at the end of day 5. A dish that is still going on day 5 has no final count. Report its T50 as "greater than" and leave it out of the line fit.
+7. Stop when a dish has gone 24 hours with no new roots, or at the end of day 5. Keep the coldest dish going and count it on days 7 and 8. A dish that is still going after that has no final count. Report its T50 as "greater than" and leave it out of the line fit.
 
 **Analysis (60 minutes, after the last count)**
 
@@ -134,13 +134,13 @@ The least-squares line is rate = 0.00174T − 0.0077, which gives Tb of about 4.
 - [Soil Temperature Conditions for Vegetable Seed Germination](https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination) (Oregon State University Extension)
 - [Understanding Growing Degree Days](https://extension.psu.edu/understanding-growing-degree-days) (Penn State Extension)
 - [Seed and Seedling Biology](https://extension.psu.edu/seed-and-seedling-biology) (Penn State Extension)
-- [Soil Temperature Conditions for Vegetable Seed Germination](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) (University of California Agriculture and Natural Resources)
+- [Seed Germination Temperature and Timing](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) (University of California Agriculture and Natural Resources)
 
 ## Sources
 
 [^osu-temp]: Oregon State University Extension. “Soil Temperature Conditions for Vegetable Seed Germination.” <https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination>
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
 [^os-enzymes]: OpenStax, Biology 2e. “6.5 Enzymes.” <https://openstax.org/books/biology-2e/pages/6-5-enzymes>
-[^psu-gdd]: Penn State Extension. “Understanding Growing Degree Days.” <https://extension.psu.edu/understanding-growing-degree-days>
-[^uc-temp]: University of California Agriculture and Natural Resources. “Soil Temperature Conditions for Vegetable Seed Germination.” <https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing>
+[^psu-gdd]: Clark, S., & Larson, Z. Penn State Extension. “Understanding Growing Degree Days.” 2023. <https://extension.psu.edu/understanding-growing-degree-days>
+[^uc-temp]: University of California Agriculture and Natural Resources. “Seed Germination Temperature and Timing.” <https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

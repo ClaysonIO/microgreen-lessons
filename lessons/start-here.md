@@ -2,11 +2,11 @@
 
 Grow one tray of radish yourself before you teach with it. It takes about ten days, mostly waiting, and it answers most of the questions students will ask.
 
-![A tray in five stages. Day 0 seeds are sown, day 2 roots show, day 4 stems hook upward and the cover comes off, day 7 seed leaves are open and green, day 10 greens are cut above the medium.](images/guide-timeline.svg)
+![A tray in five stages. Day 0 seeds are sown, day 2 roots show, day 3 stems hook upward and the cover comes off, day 7 seed leaves are open and green, day 10 greens are cut above the medium.](images/guide-timeline.svg)
 
 ## What a kit needs
 
-Any growing kit works if it has these six things. A clean takeaway container with holes poked in the lid can stand in for a tray.
+Any growing kit works if it has these six things. A clean takeaway container with holes poked in the base, standing in its own lid, can stand in for a tray.
 
 - **Two shallow trays.** One with drainage holes sits inside one without. The usual size is about 10 x 20 inches (25 x 50 cm). Half that is plenty for a class.
 - **Growing medium.** Coir (ground coconut husk) or a hemp mat. Coir often comes as a dry brick.
@@ -21,7 +21,7 @@ Any growing kit works if it has these six things. A clean takeaway container wit
 2. **Fill the holed tray** about 2 to 3 cm deep. Level it and pat it gently.
 3. **Sow thickly.** Seeds should sit close together in a single layer, not in piles. Large seeds need more room: Penn State Extension suggests about 2 pea or sunflower seeds per square inch, and up to about 12 small seeds.[^psu-abcs]
 4. **Mist and cover.** Keep it at room temperature. Darkness for the first few days makes stems longer and easier to cut.[^umd-grow]
-5. **Uncover when stems are about 2 to 3 cm tall** and move the tray to light. Yellow seedlings turn green in a day or two.
+5. **Uncover when most stems are pushing up**, about 2 to 3 cm tall, and move the tray to light. That is day 2 or 3 for radish (see the table). Yellow seedlings turn green in a day or two.
 6. **Water from below.** Pour a little water in the bottom tray and let the medium soak it up. Tip out what is left after 20 minutes. Wet leaves invite mold.
 7. **Harvest** when the seed leaves are open and flat. Cut just above the medium with clean scissors. Rinse, dry and chill anything you plan to eat.
 
@@ -80,8 +80,8 @@ Soaking, covering and harvest times draw on Utah State University Extension's gr
 [^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
-[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen in Canada.” <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-labelling/appendices-1-2-mustard-priority-food-allergen-canada-systematic-review.html>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^mustard-allergy]: Health Canada. “Mustard: A Priority Food Allergen.” 2017. <https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/mustard-priority-food-allergen.html>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
 [^fda-allergen]: U.S. Food and Drug Administration. “The FASTER Act: Sesame Is the Ninth Major Food Allergen.” <https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen>
 [^cdc-choking]: CDC. “Choking Hazards.” <https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html>
 [^cdc-under5]: CDC. “Safer Food Choices for Children Under 5 Years Old.” <https://www.cdc.gov/food-safety/foods/children-under-5.html>

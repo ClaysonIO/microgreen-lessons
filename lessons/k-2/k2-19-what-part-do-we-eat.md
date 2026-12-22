@@ -10,7 +10,7 @@ grow_days: 1
 summary: Students sort vegetables by plant part, find out where microgreens fit, and may taste a few if families agree.
 question: When we eat a vegetable, which part of the plant is it?
 seeds: [radish, pea]
-standards: [1-LS1-1, K-LS1-1]
+standards: [K-LS1-1]
 image: ../images/k2-19.svg
 image_alt: "A plant with roots, stem, leaves, a flower and a seed pod. Lines join its parts to foods. Flower: broccoli. Leaf: lettuce. Root: carrot. Seed: peas. Stem: asparagus. Stem and leaves: microgreens."
 learn_more: [snap-broccoli, snap-cup, explor-broccoli]
@@ -68,7 +68,7 @@ For tasting, if you choose to do it: microgreens grown for eating in a clean tra
 
 Plants grow each part for a job. We borrow them for food. A carrot is a root that stores food for the plant. Lettuce is made of leaves that catch light. Peas are seeds, with food packed inside for a new plant.
 
-Microgreens are very young plants cut above the soil once their first leaves are open.[^psu-guide] We eat the stem and the leaves and leave the roots behind.
+Microgreens are very young plants cut above the soil once their first leaves are open.[^psu-abcs] We eat the stem and the leaves and leave the roots behind.
 
 Cabbage, kale, broccoli and cauliflower are all one kind of plant, grown by people over many years to have different shapes.[^mabry-2021] We eat the leaves of kale and the flower buds of broccoli.
 
@@ -118,7 +118,7 @@ Some foods are tricky. Celery is a leaf stalk. A potato grows underground, but i
 
 ## Sources
 
-[^psu-guide]: Penn State Extension. “A Step-By-Step Guide for Growing Microgreens at Home.” <https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home>
+[^psu-abcs]: Penn State Extension. “The ABCs of Microgreens.” <https://extension.psu.edu/the-abcs-of-microgreens>
 [^mabry-2021]: Mabry, M. E., et al. Molecular Biology and Evolution. “The Evolutionary History of Wild, Domesticated, and Feral Brassica oleracea (Brassicaceae).” 2021. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8476135/>
 [^fda-allergen]: U.S. Food and Drug Administration. “The FASTER Act: Sesame Is the Ninth Major Food Allergen.” <https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen>
 [^cdc-sprouts]: CDC (archive). “Raw Sprouts: Advice to Consumers, Restaurants, and Retailers.” 2018. <https://archive.cdc.gov/www_cdc_gov/salmonella/montevideo-01-18/advice.html>

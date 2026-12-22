@@ -48,10 +48,10 @@ For each group of four:
 
 ## Before class
 
-- **Two days before:** soak 400 untreated peas (for six groups) in water for 8 to 12 hours. Drain, rinse and spread them on a damp towel under a loose cover for a day. Most should show a root tip.
+- **Three days before:** soak 400 untreated peas (for six groups) in water for 8 to 12 hours. Drain, rinse and spread them on a damp towel under a loose cover for two days. Most should show a root tip. If few do, wait another day.
 - **That morning:** boil half of the sprouted peas for 10 minutes. Cool them in cold water and drain. If you boil them days ahead, bacteria grow on them, and bacteria respire too.
-- **Mix the indicator:** add water-based 0.04% bromothymol blue to 250 mL of tap water until it is clearly colored, often 10 to 20 mL. If it looks green, add a few drops of weak baking soda solution, just until it turns blue. Too much baking soda will hide the change.
-- **Test it:** a small splash of sparkling water should turn a sample green or yellow.
+- **Mix the indicator:** add water-based 0.04% bromothymol blue to 250 mL of distilled or deionized water until it is clearly colored, often 10 to 20 mL. If it looks green, add very weak baking soda solution one drop at a time, just until it turns blue. Tap water and extra baking soda both resist the pH change and can hide the result.
+- **Test it:** breathe out gently through a straw into a small sample for 30 seconds. It should turn green. Then run one jar yourself the day before, so you know how long your peas take.
 
 ## Steps
 
@@ -62,7 +62,7 @@ For each group of four:
 3. Blot the wet peas. Put 30 of each kind in its own jar. Leave the *no peas* jar empty.
 4. Put on goggles. Pour 10 mL of indicator into each vial and stand one in each jar. No pea should touch the liquid, because substances leaking from peas could change the pH.
 5. Cover each jar with plastic wrap and a rubber band. Record the start time and color. Do not use screw lids: wrap can stretch or slip if gas builds up.
-6. Read the colors against white paper at 10, 20 and 30 minutes. Keep the jars together, out of direct sun.
+6. Read the colors against white paper at 10, 20 and 30 minutes. Keep the jars together, out of direct sun. A change in 30 minutes is not certain. If the sprouting jar is still blue, read it again later in the day. The day 2 reading is the main result.
 7. While you wait, draw a particle model of what you think is happening in the sprouting jar.
 
 **Day 2: final reading (15 minutes, within 24 hours)**
@@ -134,5 +134,5 @@ Two ideas often get mixed up. Plants do not wait until night to respire: living 
 [^resp-lab]: Biology LibreTexts. “Respiration and Fermentation (lab).” <https://bio.libretexts.org/Courses/Harrisburg_Area_Community_College/BIOL_101%3A_Lab_Manual-_Version_2/07%3A_Respiration_and_Fermentation>
 [^os-resp]: OpenStax, Biology 2e. “Chapter 7 Summary: Cellular Respiration.” <https://openstax.org/books/biology-2e/pages/7-chapter-summary>
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^aaaai-pea]: Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
+[^aaaai-pea]: Wensing, M., et al. Journal of Allergy and Clinical Immunology (PubMed abstract). “Patients with anaphylaxis to pea can have peanut allergy caused by cross-reactive IgE to vicilin (Ara h 1).” 2003. <https://pubmed.ncbi.nlm.nih.gov/12589366/>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

@@ -43,7 +43,7 @@ For each team of three or four:
 - A test mat: a 20 x 15 cm piece of felt or paper towel marked into 12 squares, each 5 cm wide (4 across, 3 down), lying in a tray with sides
 - 2 index cards, 1 sheet of thin card, a paper cup, a small lidded tub, tape, a rubber band and a square of foil
 - Scissors, a sharp pencil, a lump of modeling clay to push the pencil into, and a ruler
-- A stopwatch and a class-size growing tray of damp coir, about 20 x 15 cm
+- A stopwatch, string, and one growing tray of damp coir with a cover, about 20 x 15 cm
 
 ## Before class
 
@@ -120,6 +120,7 @@ Worked example (example data): a row of counts reads 4, 6, 5, 3. The differences
 - Sweep up dropped seeds at once. They are slippery.
 - Use untreated seed and check for mustard allergy. No seeds in mouths, noses or ears.
 - Wash hands after sowing.
+- Do not eat this tray. The seeds were handled many times.
 
 ## Learn more
 
