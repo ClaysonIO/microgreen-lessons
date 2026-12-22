@@ -5,6 +5,7 @@ import matter from 'gray-matter';
 import MarkdownIt from 'markdown-it';
 import footnote from 'markdown-it-footnote';
 import * as D from '../art/draw.mjs';
+import { checkStory } from './play/story.js';
 
 const REPO = 'https://github.com/ClaysonIO/microgreen-lessons';
 const J = (f) => JSON.parse(readFileSync(f, 'utf8'));
@@ -50,6 +51,17 @@ for (const L of cur.lessons) {
   lessons.push({ ...L, ...data, band: L.band, intro, rest, used, url: `lessons/${L.id}-${L.slug}/`, sel: data.seeds || [] });
 }
 const inBand = (b) => lessons.filter((l) => l.band === b);
+
+/* ---------- games and stories ---------- */
+const play = J('data/play.json'), lessonOf = Object.fromEntries(lessons.map((l) => [l.id, l]));
+const games = play.games.filter((g) => lessonOf[g.lesson]), stories = play.stories;
+for (const g of games) { g.l = lessonOf[g.lesson]; g.url = `play/${g.id}/`; g.mins = Math.max(1, Math.round(g.seconds / 60)); if (g.seconds > 180) throw new Error(`${g.id}: a mini game must take under 3 minutes`); if (g.l.game) throw new Error(`${g.lesson} has two games`); g.l.game = g; if (!existsSync(`site/play/g-${g.id}.js`)) throw new Error(`Missing game: site/play/g-${g.id}.js`); }
+for (const s of stories) {
+  s.url = `play/${s.id}/`; s.ls = s.lessons.map((id) => lessonOf[id]).filter(Boolean); s.ls.forEach((l) => (l.stories ||= []).push(s));
+  s.data = (await import(`./play/s-${s.id}.js`)).default(D);
+  const bad = checkStory(s.data); if (bad.length) throw new Error(`Story ${s.id}:\n  ${bad.join('\n  ')}`);
+  s.cover = `<svg viewBox="0 0 640 400" aria-hidden="true" focusable="false">${s.data.art[s.data.cover || s.data.nodes[s.data.start].art](structuredClone(s.data.state || {}))}</svg>`;
+}
 bands.forEach((b) => inBand(b.id).forEach((l, i, a) => { l.n = i + 1; l.of = a.length; }));
 
 /* ---------- art for the interface ---------- */
@@ -83,6 +95,7 @@ const miniArt = [
   D.sprout(33, 168, { stage: 4, h: 128, leaf: 35 }),
 ];
 const reviewArt = Array.from({ length: 11 }, (_, i) => (i < 6 ? D.sprout(24 + i * 37, 148, { stage: 3, h: 96 - i * 9 + ((i * 5) % 3) * 8, leaf: 38 - i * 2 }) : D.seed(24 + i * 37, 138, 'radish', 1, i * 40))).join('');
+const playArt = D.box(20, 30, 250, 170, D.rect(120, 44, 12, 96, D.C.card) + D.rect(34, 120, 70, 10, D.C.card) + D.path('M250 44 L150 70 L150 150 L250 190Z', '#FFE27A', { op: 0.3 }) + D.path('M70 184 C70 150 150 160 160 110 C166 84 200 78 236 70', 'none', { stroke: '#7DB653', sw: 7 }) + D.seed(70, 180, 'pea', 0.6)) + D.rect(262, 52, 12, 40, '#FFE27A') + D.sun(350, 70, 24) + D.sprout(330, 200, { h: 70, leaf: 34 }) + D.sprout(380, 200, { h: 52, leaf: 28, lean: 6 });
 const KITPIC = readdirSync('lessons/images').find((f) => f.includes('guide'));
 
 /** The hero tray. Wide screens get one plant per lesson, each a link; phones get one plant per grade. */
@@ -112,6 +125,8 @@ const I = {
   home: icon('<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>'),
   lessons: icon('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'),
   kit: icon('<path d="M3 15h18l-1.6 5H4.6z"/><path d="M12 15V8"/><path d="M12 9C8 9 6.500 7 6.500 4 10 4 12 5.500 12 9z"/><path d="M12 9c4 0 5.500-2 5.500-5C14 4 12 5.500 12 9z"/>'),
+  story: icon('<path d="M12 6.500C10 5 7 4.500 4 5v13c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.500-6 0-8 1.500z"/><path d="M12 6.500V19.500"/>'),
+  play: icon('<circle cx="12" cy="12" r="8.500"/><path d="M10.200 8.600v6.800l5.300-3.400z"/>'),
   review: icon('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.500 12.200l2.500 2.500 4.700-5.200"/>'),
   search: icon('<circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/>'),
   back: icon('<path d="M14.500 5.500L8 12l6.500 6.500"/>'), next: icon('<path d="M9.500 5.500L16 12l-6.500 6.500"/>'),
@@ -119,9 +134,9 @@ const I = {
   note: icon('<path d="M5 5h14v10.500h-7L8 19v-3.500H5z"/>'),
 };
 const FONTS = ['figtree', 'gabarito'];
-function page(url, title, body, { cls = '', desc = '', active = '', back = null } = {}) {
+function page(url, title, body, { cls = '', desc = '', active = '', play: isPlay = false } = {}) {
   const depth = url.split('/').filter(Boolean).length, root = url === '404.html' ? '/microgreen-lessons/' : '../'.repeat(depth) || './';
-  const nav = [['', 'Home', I.home], ['lessons/', 'Lessons', I.lessons], ['start/', 'Kit guide', I.kit], ['review/', 'Review', I.review]];
+  const nav = [['', 'Home', I.home], ['lessons/', 'Lessons', I.lessons], ['play/', 'Play', I.play], ['start/', 'Kit guide', I.kit], ['review/', 'Review', I.review]];
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}${url ? ' · Microgreen Lessons' : ''}</title>
@@ -129,21 +144,21 @@ function page(url, title, body, { cls = '', desc = '', active = '', back = null 
 <meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
 ${FONTS.map((f) => `<link rel="preload" href="${root}assets/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n')}
-<link rel="stylesheet" href="${root}assets/site.css"></head>
+<link rel="stylesheet" href="${root}assets/site.css">${isPlay ? `<link rel="stylesheet" href="${root}assets/play.css">` : ''}</head>
 <body class="${cls}" data-root="${root}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="${root}" aria-label="Microgreen Lessons, home">${svg(D.sprout(24, 46, { h: 24, leaf: 18 }), 48, 48)}<span>Microgreen Lessons</span></a>
 <nav aria-label="Main">${nav.map(([u, n, ic]) => `<a href="${root}${u}"${active === u ? ' aria-current="page"' : ''}${u ? '' : ' class="home"'}>${ic}<span>${n}</span>${u === 'review/' ? '<i class="count" data-count hidden></i>' : ''}</a>`).join('')}</nav></div></header>
 <main id="main">${typeof body === 'function' ? body(root) : body}</main>
 <footer class="foot"><div class="wrap"><p>One hundred STEM lessons for growing kits.</p><p><a href="${root}sources/">Sources</a><a href="${REPO}">Files on GitHub</a></p></div></footer>
-<script src="${root}assets/site.js" defer></script></body></html>`;
+<script src="${root}assets/site.js" defer></script>${isPlay ? `<script type="module" src="${root}assets/play/boot.js"></script>` : ''}</body></html>`;
   const f = url.endsWith('.html') ? `dist/${url}` : `dist/${url}index.html`;
   mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, html); pages.push(url);
 }
 
 const daysText = (l) => (l.grow_days <= 1 ? 'Same day' : `${l.grow_days} days`);
 const searchText = (l) => esc([l.title, l.summary, l.question, l.standards.join(' '), l.standards.map((s) => STD[s]).join(' '), topicOf[l.topic].name, l.sel.join(' '), (l.rest.match(/\*\*[^*]+\*\*(?=:)/g) || []).join(' ').replace(/\*/g, '')].join(' ').toLowerCase());
-const card = (l, root) => `<li class="card" data-id="${l.id}" data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join('|')}" data-text="${searchText(l)}"><a href="${root}${l.url}"><span class="pic"><img src="${root}images/${l.id}.svg" alt="" width="960" height="600" loading="lazy" decoding="async"><i data-mark></i></span><b>${esc(l.title)}</b><span class="sum">${esc(l.summary)}</span><span class="meta"><span>${l.minutes} min</span><span>${daysText(l)}</span></span></a></li>`;
+const card = (l, root) => `<li class="card" data-id="${l.id}" data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join('|')}" data-text="${searchText(l)}"><a href="${root}${l.url}"><span class="pic"><img src="${root}images/${l.id}.svg" alt="" width="960" height="600" loading="lazy" decoding="async"><i data-mark></i></span><b>${esc(l.title)}</b><span class="sum">${esc(l.summary)}</span><span class="meta"><span>${l.minutes} min</span><span>${daysText(l)}</span>${l.game ? '<span class="tag">Game</span>' : ''}</span></a></li>`;
 const tint = (t) => `--tint:${TINT[t]}`;
 
 /* ---------- home ---------- */
@@ -154,6 +169,7 @@ page('', 'Microgreen Lessons: 100 STEM lessons from one small tray', (root) => `
 <p class="pick">Or pick a grade</p></div>
 ${heroTray(root)}</section>
 <section class="wrap block"><h2>Explore by topic</h2><ul class="topics">${topics.map((t) => `<li><a href="${root}lessons/?topic=${t.id}" style="${tint(t.id)}">${topicIcon(t.id)}<b>${t.name}</b><small>${plural(lessons.filter((l) => l.topic === t.id).length, 'lesson')}</small></a></li>`).join('')}</ul></section>
+<section class="wrap block"><a class="panel playpanel" href="${root}play/"><div><h2>Play to learn</h2><p>${plural(games.length, 'mini game')} that each teach one idea in under three minutes, and ${plural(stories.length, 'story adventure')} where students choose what happens.</p><span class="btn">Open the games</span></div>${svg(playArt, 420, 200, 'playart')}</a></section>
 <section class="wrap block duo"><a class="panel kit" href="${root}start/"><h2>Grow your first tray</h2><p>What to buy, how to plant it, and when each seed is ready to cut.</p><span class="btn">Open the kit guide</span><img src="${root}images/${KITPIC}" alt="" width="960" height="600" loading="lazy"></a>
 <a class="panel rev" href="${root}review/" data-continue><h2>Review the lessons</h2><p>Mark each one as ready or needing work. Every mark sprouts a seed.</p><span class="btn">Start reviewing</span>${svg(reviewArt, 420, 150, 'revart')}</a></section>`, { cls: 'is-home' });
 
@@ -174,7 +190,9 @@ const tocNav = (toc) => `<nav class="toc" aria-label="On this page"><ul>${toc.ma
 lessons.forEach((l, i) => {
   const prev = lessons[i - 1], next = lessons[i + 1], b = bandOf[l.band], t = topicOf[l.topic];
   page(l.url, l.title, (root) => {
-    const { html, toc } = renderBody(`${l.intro}\n\n${l.rest}`, `${root}images/`);
+    const r = renderBody(`${l.intro}\n\n${l.rest}`, `${root}images/`), toc = r.toc;
+    const extras = [l.game && `<a class="playcard" href="${root}${l.game.url}">${I.play}<span><small>Mini game, about ${l.game.mins} min</small><b>${esc(l.game.title)}</b><span>${esc(l.game.use)}</span></span><span class="btn">Play</span></a>`, ...(l.stories || []).map((s) => `<a class="playcard" href="${root}${s.url}">${I.story}<span><small>Story adventure, about ${s.minutes} min</small><b>${esc(s.title)}</b><span>${esc(s.blurb)}</span></span><span class="btn alt">Read</span></a>`)].filter(Boolean);
+    const html = extras.length ? r.html.replace('<section class="sec', `<aside class="plays" aria-label="Games and stories for this lesson">${extras.join('')}</aside><section class="sec`) : r.html;
     if (/\[\^[a-z]/.test(html)) throw new Error(`${l.id}: unresolved source marker`);
     toc.push(['standards', 'Standards']);
     const after = next ? root + next.url : `${root}review/`;
@@ -189,6 +207,26 @@ lessons.forEach((l, i) => {
 <form class="rbar" data-review="${l.id}" aria-label="Review this lesson"><button type="button" data-set="ok" aria-pressed="false">${I.ok}Ready</button><button type="button" data-set="fix" aria-pressed="false">${I.fix}Needs work</button><button type="button" class="nb" data-open aria-expanded="false" aria-label="Note" aria-controls="note">${I.note}</button><label><span class="vh">Note</span><input id="note" type="text" placeholder="Add a note" autocomplete="off" data-note></label><a class="go" href="${after}">Next${I.next}</a></form>`;
   }, { cls: 'has-rbar', desc: l.summary });
 });
+
+/* ---------- play ---------- */
+const gcard = (g, root) => `<li class="card"><a href="${root}${g.url}"><span class="pic"><img src="${root}images/${g.l.id}.svg" alt="" width="960" height="600" loading="lazy" decoding="async"><i class="pgo">${I.play}</i></span><b>${esc(g.title)}</b><span class="sum">${esc(g.principle)}</span><span class="meta"><span>${bandOf[g.l.band].name}</span><span>About ${g.mins} min</span></span></a></li>`;
+page('play/', 'Play', (root) => `<div class="wrap pagehead"><h1>Play</h1><p class="lede">Short games and stories that go with the lessons. Each one teaches a single idea and works on a phone, a laptop or the classroom screen.</p></div>
+<section class="wrap block"><h2>Mini games</h2><p class="lede sub">Under three minutes each. Play one before or after its lesson.</p><ol class="cards">${games.map((g) => gcard(g, root)).join('')}</ol></section>
+<section class="wrap block"><h2>Story adventures</h2><p class="lede sub">Read alone or aloud. The reader makes the choices, and the science decides what happens next.</p><ol class="tales">${stories.map((s) => `<li><a href="${root}${s.url}" style="--tint:${s.tint}">${s.cover}<span><b>${esc(s.title)}</b><span class="sum">${esc(s.blurb)}</span><span class="meta"><span>${esc(s.grades)}</span><span>About ${s.minutes} min</span></span></span></a></li>`).join('')}</ol></section>
+<div class="wrap"><p class="fine">The games are models. They are quicker and tidier than real plants, and each one says what it leaves out. Nothing you do in them is saved or sent anywhere.</p></div>`, { active: 'play/', desc: 'Ten mini games and three story adventures that go with the microgreen lessons.' });
+for (const g of games) {
+  const l = g.l;
+  page(g.url, g.title, (root) => `<header class="lhead ghead" style="${tint(l.topic)}"><div class="wrap"><p class="crumb"><a href="${root}play/">${I.back}All games</a><span>${bandOf[l.band].name}, about ${g.mins} min</span></p><h1>${esc(g.title)}</h1></div></header>
+<div class="wrap"><div class="game" style="${tint(l.topic)}" data-game="${g.id}" data-principle="${esc(g.principle)}" data-lesson="${root}${l.url}"><div class="g-intro"><p class="g-goal">${esc(g.goal)}</p><button class="btn" type="button" disabled>Start</button><noscript><p>This game needs JavaScript.</p></noscript></div></div>
+<section class="gnotes"><div><h2>For teachers</h2><dl><div><dt>The idea</dt><dd>${esc(g.principle)}</dd></div><div><dt>When to play</dt><dd>${esc(g.use)}</dd></div><div><dt>What the game leaves out</dt><dd>${esc(g.model)}</dd></div></dl></div>
+<a class="lcard" href="${root}${l.url}" style="${tint(l.topic)}"><img src="${root}images/${l.id}.svg" alt="" width="960" height="600" loading="lazy"><span><small>The lesson</small><b>${esc(l.title)}</b><span>${esc(l.summary)}</span></span></a></section></div>`, { active: 'play/', play: true, desc: `${g.goal} A mini game for the lesson ${l.title}.` });
+}
+for (const s of stories) {
+  const map = JSON.stringify(Object.fromEntries(s.ls.map((l) => [l.id, { t: l.title, u: `../../${l.url}` }])));
+  page(s.url, s.title, (root) => `<header class="lhead ghead" style="--tint:${s.tint}"><div class="wrap"><p class="crumb"><a href="${root}play/">${I.back}All games</a><span>${esc(s.grades)}, about ${s.minutes} min</span></p><h1>${esc(s.title)}</h1></div></header>
+<div class="wrap"><div class="story${s.data.big ? ' big' : ''}" style="--tint:${s.tint}" data-story="${s.id}" data-lessons="${esc(map)}"><div class="s-intro">${s.cover}<div><p class="g-goal">${esc(s.blurb)}</p>${s.data.note ? `<p>${esc(s.data.note)}</p>` : ''}<button class="btn" type="button" disabled>Begin</button><noscript><p>This story needs JavaScript.</p></noscript></div></div></div>
+<section class="gnotes"><div><h2>For teachers</h2><p>${esc(s.data.teach)}</p><h3>Lessons behind the story</h3><ul>${s.ls.map((l) => `<li><a href="${root}${l.url}">${esc(l.title)}</a> (${bandOf[l.band].name})</li>`).join('')}</ul></div></section></div>`, { active: 'play/', play: true, desc: s.blurb });
+}
 
 /* ---------- kit guide ---------- */
 page('start/', 'Kit guide', (root) => { const src = readFileSync('lessons/start-here.md', 'utf8').replace(/^# .+\n/, ''); const { html, toc } = renderBody(src, `${root}images/`); return `<div class="wrap pagehead"><h1>Grow your first tray</h1></div><div class="wrap cols guide">${tocNav(toc)}<article class="prose" style="--tint:#E6F2DF">${html.replace('<p>', '<p class="intro">').replace(/height="600" src="([^"]*guide)/, 'height="432" src="$1')}</article></div>`; }, { active: 'start/' });
@@ -209,7 +247,8 @@ page('404.html', 'Page not found', (root) => `<div class="wrap pagehead"><h1>Tha
 /* ---------- assets ---------- */
 cpSync('lessons/images', 'dist/images', { recursive: true });
 for (const f of readdirSync('site/assets')) cpSync(`site/assets/${f}`, `dist/assets/${f}`);
+cpSync('site/play', 'dist/assets/play', { recursive: true }); cpSync('art/draw.mjs', 'dist/assets/play/draw.js');
 for (const f of FONTS) cpSync(`node_modules/@fontsource-variable/${f}/files/${f}-latin-wght-normal.woff2`, `dist/assets/${f}.woff2`);
 cpSync('node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-italic.woff2', 'dist/assets/figtree-italic.woff2');
 writeFileSync('dist/assets/icon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#FFDCE6"/>${D.sprout(32, 60, { h: 32, leaf: 26 })}</svg>`);
-console.log(`${lessons.length} lessons, ${pages.length} pages`);
+console.log(`${lessons.length} lessons, ${games.length} games, ${stories.length} stories, ${pages.length} pages`);

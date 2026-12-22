@@ -97,3 +97,20 @@ Images are drawn in code: `art/scenes/*.mjs` export `{ 'k2-05': scene(...) }` us
 - Charts with invented numbers carry `exampleTag`.
 - A second image is named `<id>-b.svg`. Add one where a chart, close-up or step sequence truly helps.
 - Run `npm run images` and then `node tools/check-images.mjs <id prefix> <folder for contact sheets>`, fix every issue, and look at the sheets.
+
+## Games and stories
+
+The Play section of the site holds mini games, each tied to one lesson, and story adventures that draw on several. They are listed in `data/play.json` and live in `site/play/`. The site build links each one from its lessons.
+
+**A mini game** teaches the one idea in its `principle` line and takes under three minutes. The build rejects a game whose `seconds` is over 180.
+
+- Add an entry to `games` in `data/play.json`: `id`, `lesson`, `title`, `goal` (what the player does), `principle` (what it shows), `use` (when to play it in the lesson), `model` (what the game leaves out) and `seconds`.
+- Write `site/play/g-<id>.js`. It exports `default function start(ctx)` and, if needed, a `css` string. `site/play/boot.js` documents `ctx`. `g-fairtest.js` is the model.
+- Draw with `ctx.D`, the same kit as the lesson images. Use `ctx.later`, `ctx.every` and `ctx.frame` for timers so they stop when the game ends.
+- Every control is a real button, slider or radio, at least 44 px, and works by keyboard and touch at 380 px wide.
+- The game agrees with its lesson and the house facts. Feedback states the rule in plain words. No praise spam, no fail screens for young children.
+- Say what is simplified in `model`. A game is a model, and the page tells teachers so.
+
+**A story** is a module `site/play/s-<id>.js` that exports `(D) => ({ start, state, art, nodes, teach })`. `site/play/story.js` documents the format. Wrong turns explain themselves and lead on, with a `why` line that links the lesson. The build fails if a choice leads nowhere or a page cannot be reached. Invented prices or results are labelled as invented.
+
+After `npm run build` and `npm run serve`, run `npm run play` to start every game and story at phone and desktop widths. Then play each one you changed to the end.

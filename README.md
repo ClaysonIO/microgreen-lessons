@@ -5,6 +5,7 @@ One hundred STEM lessons built around growing microgreens from a simple kit, fro
 - **Read them on the website:** https://claysonio.github.io/microgreen-lessons/
 - **Read them here:** [lessons by grade and topic](lessons/README.md)
 - **New to microgreens?** [Start here: grow your first tray](lessons/start-here.md)
+- **Play:** [ten mini games and three story adventures](https://claysonio.github.io/microgreen-lessons/play/) that go with the lessons
 
 | Grades | Lessons | Style |
 | --- | ---: | --- |
@@ -23,6 +24,10 @@ Each lesson has goals, materials, steps, an explanation, a recording table, ques
 - Standards are listed by code with shortened wording. Check your state's version.
 - Follow your school's rules on allergies and food. Radish, broccoli and cabbage are related to mustard.
 
+## Games and stories
+
+Ten lessons, two in each grade band, have a mini game that teaches one idea in under three minutes. Three story adventures let the reader make the choices: *Pip Wakes Up* (Pre-K to 2), *The Case of the Fuzzy Tray* (3 to 6) and *Ten Days to Market* (6 to 12). Open **Play** on the website, or follow the link at the top of a lesson that has one. They run in the browser and store nothing.
+
 ## Reviewing
 
 Open **Review** on the website. Mark each lesson as ready or needing work, add notes, then download them as Markdown or a spreadsheet. Marks are stored in your browser only.
@@ -38,17 +43,18 @@ npm run finalize   # write each lesson's links and sources, and the lesson index
 npm run check      # validate the lessons
 npm run build      # build the site into dist/
 npm run serve      # http://localhost:4173/microgreen-lessons/
+npm run play       # start every game and story in a browser (needs build and serve)
 npm run links      # request every source link
 ```
 
-[CONTRIBUTING.md](CONTRIBUTING.md) covers the lesson format, the facts the lessons share, and the picture rules.
+[CONTRIBUTING.md](CONTRIBUTING.md) covers the lesson format, the facts the lessons share, the picture rules, and how to add a game or story.
 
 | Folder | What is in it |
 | --- | --- |
 | `lessons/` | The lessons and their images |
-| `data/` | Lesson plan, sources and standards |
+| `data/` | Lesson plan, sources, standards, and the list of games and stories |
 | `art/` | Code that draws the images |
-| `site/`, `tools/` | Site builder and checks |
+| `site/`, `tools/` | Site builder and checks. Games and stories are in `site/play/` |
 
 ## Deployment
 
