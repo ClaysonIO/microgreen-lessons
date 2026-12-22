@@ -118,7 +118,7 @@ In this example, radish is far ahead on day 2. By day 7 the three are nearly lev
 
 - [Seed Viewer](https://kidsgardening.org/resources/garden-activities-seed-viewer/) (KidsGardening)
 - [Soil Temperature Conditions for Vegetable Seed Germination](https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination) (Oregon State University Extension)
-- [Germination Exploration (Grades 2-5)](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
+- [Germination Exploration](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
 
 ## Sources
 

@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [3-5-ETS1-2, 5-PS1-3]
 image: ../images/35-02.svg
 image_alt: "Three cups holding coir, potting mix and a hemp mat drip into measuring jugs. Bars show how 150 mL of water splits. Coir holds 72 and drains 78, potting mix holds 55 and drains 95, and the mat holds 18 and drains 132. Example data."
-learn_more: [sdsu-soil, psu-growing, umn-micro]
+learn_more: [sdsu-soil, psu-growing, umd-grow]
 ---
 
 # The Growing Media Face-Off
@@ -133,7 +133,7 @@ This decision matrix uses example data. Water held counts double.
 
 - [How Soil Holds Water](https://extension.sdstate.edu/how-soil-holds-water) (South Dakota State University Extension)
 - [Growing Microgreens](https://extension.psu.edu/growing-microgreens) (Penn State Extension)
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 
 ## Sources
 

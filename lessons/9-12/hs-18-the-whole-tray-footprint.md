@@ -100,7 +100,7 @@ The electricity supply dominates. Notice the tray: used for 10 crops it barely c
 
 **Compare with care.** A life-cycle study of lettuce assumed 10 kWh per kg for vertical farms, against a literature average near 20.[^vf-lca] The example tray is at 12.1. For water, a model of lettuce in Arizona found about 20 L/kg with hydroponics and 250 L/kg in the field.[^barbosa] The example tray used 8 L/kg, but washing the tray and the greens was left outside the boundary.
 
-**What people expect, and what the data say.** Many students guess that transport is the big item. Across the food system, transport is only about 6% of emissions.[^owid-local] Waste matters more than it looks. Preventing wasted food is the most environmentally beneficial option.[^epa-food] If a fifth of the shoots wilt in the refrigerator, only 200 g is eaten and the example rises from 587 to 733 g per 100 g eaten.
+**What people expect, and what the data say.** Many students guess that transport is the big item. Across the food system, transport is only about 6% of emissions.[^owid-mode] Waste matters more than it looks. Preventing wasted food is among the most environmentally beneficial options.[^epa-food] If a fifth of the shoots wilt in the refrigerator, only 200 g is eaten and the example rises from 587 to 733 g per 100 g eaten.
 
 **The end of the line.** Spent medium is mostly water, coir and roots. It can go into a compost pile with two to three times as much brown material by volume.[^epa-compost] Buried in a landfill, food and plant waste can break down without oxygen and release methane. Food waste is about 24% of what is landfilled in US municipal sites and an estimated 58% of the methane that escapes from them.[^epa-methane]
 
@@ -153,7 +153,7 @@ The electricity supply dominates. Notice the tray: used for 10 crops it barely c
 [^usu-grow]: Utah State University Extension. “Grow Your Own Microgreens.” <https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens>
 [^vf-lca]: Cabrero Siñol, A., & Martin, M. Heliyon. “Environmental implications of lettuce sourcing: Comparison of sourcing from vertical farms and conventional production.” 2025. <https://pmc.ncbi.nlm.nih.gov/articles/PMC11759643/>
 [^barbosa]: Barbosa, G. L., et al. International Journal of Environmental Research and Public Health. “Comparison of Land, Water, and Energy Requirements of Lettuce Grown Using Hydroponic vs. Conventional Agricultural Methods.” 2015. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4483736>
-[^owid-local]: Ritchie, H. Our World in Data. “You want to reduce the carbon footprint of your food? Focus on what you eat, not whether your food is local.” 2020. <https://ourworldindata.org/food-choice-vs-eating-local>
+[^owid-mode]: Ritchie, H. Our World in Data. “Very little of global food is transported by air.” 2020. <https://ourworldindata.org/food-transport-by-mode>
 [^epa-food]: U.S. Environmental Protection Agency. “Sustainable Management of Food Basics.” <https://www.epa.gov/sustainable-management-food/sustainable-management-food-basics>
 [^epa-compost]: U.S. Environmental Protection Agency. “Composting at Home.” <https://www.epa.gov/recycle/composting-home>
 [^epa-methane]: U.S. Environmental Protection Agency. “Quantifying Methane Emissions from Landfilled Food Waste.” 2023. <https://www.epa.gov/land-research/quantifying-methane-emissions-landfilled-food-waste>

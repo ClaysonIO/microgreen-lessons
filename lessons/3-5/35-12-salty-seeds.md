@@ -140,7 +140,7 @@ Your dishes are a simple model of a roadside. In real soil, rain can wash salt d
 
 - [Comparative Adaptations of High-Tolerant Species and Broccoli Cultivars to Salinity Stress During Germination and Early Development Stages](https://link.springer.com/article/10.1186/s12870-025-06723-3) (BMC Plant Biology)
 - [Capillary Action and Water](https://www.usgs.gov/water-science-school/science/capillary-action-and-water) (USGS Water Science School)
-- [Germination Exploration (Grades 2-5)](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
+- [Germination Exploration](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
 
 ## Sources
 

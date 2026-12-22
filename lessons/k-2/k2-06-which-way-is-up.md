@@ -124,7 +124,7 @@ Students may say the root was "looking for water." Point out that the towel was 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Seed Viewer](https://kidsgardening.org/resources/garden-activities-seed-viewer/) (KidsGardening)
-- [How to Train Your Plant](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
+- [How to Train Your Plant II](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
 - [Plant Parts: Seeds (packet, PDF)](https://kidsgardening.org/wp-content/uploads/2020/10/Plant-Parts-Seeds-Complete-Packet.pdf) (KidsGardening)
 
 ## Sources

@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [2-PS1-4]
 image: ../images/k2-18.svg
 image_alt: "Top: ice and water with arrows both ways, melt and freeze, labeled It can change back. Bottom: crisp greens with an arrow, freeze or cook, to soft, dark greens. The arrow back is crossed out and labeled It cannot change back."
-learn_more: [turner-2020, umn-micro]
+learn_more: [turner-2020, umd-grow]
 ---
 
 # Can It Change Back?
@@ -124,7 +124,7 @@ Not all limp greens are ruined. Cut greens also wilt when they slowly dry out.[^
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Microgreen nutrition, food safety, and shelf life: A review](https://agris.fao.org/search/en/records/65dfb0ed0f3e94b9e5db72f7) (Journal of Food Science (AGRIS record))
-- [Mini greens, mega benefits: Growing microgreens at home](https://extension.umn.edu/yard-and-garden-news/mini-greens-mega-benefits-growing-microgreens-home) (University of Minnesota Extension)
+- [Growing Microgreens and Baby Greens Indoors](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) (University of Maryland Extension)
 
 ## Sources
 

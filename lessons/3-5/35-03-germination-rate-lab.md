@@ -117,12 +117,12 @@ Worked example (example data): Group A counts 43 of 50 and Group B counts 45 of 
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Germination Exploration (Grades 2-5)](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
+- [Germination Exploration](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
 - [Seed and Seedling Biology](https://extension.psu.edu/seed-and-seedling-biology) (Penn State Extension)
 - [A Step-By-Step Guide for Growing Microgreens at Home](https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home) (Penn State Extension)
 
 ## Sources
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^kg-germ]: KidsGardening. “Germination Exploration (Grades 2-5).” <https://kidsgardening.org/resources/lesson-plans-germination-exploration/>
+[^kg-germ]: KidsGardening. “Germination Exploration.” <https://kidsgardening.org/resources/lesson-plans-germination-exploration/>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>

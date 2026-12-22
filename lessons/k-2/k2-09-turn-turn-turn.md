@@ -114,11 +114,11 @@ Children often say the plant "sees" the window or "wants" the sun. Try saying, "
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [How to Train Your Plant](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
+- [How to Train Your Plant II](https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii) (Chicago Botanic Garden)
 - [Plant Maze: Phototropism (PDF)](https://hos.ifas.ufl.edu/media/hosifasufledu/therapeutic-horticulture-activities-database/pdfs/Plant-Maze--Phototropism.pdf) (University of Florida/IFAS)
 - [How Does Your Garden Grow? (Grades K-2)](https://agclassroom.org/matrix/lessons/364/) (National Agriculture in the Classroom)
 
 ## Sources
 
-[^maze-cbg]: Chicago Botanic Garden. “How to Train Your Plant.” <https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii>
+[^maze-cbg]: Chicago Botanic Garden. “How to Train Your Plant II.” <https://www.chicagobotanic.org/blog/how-to/how-train-your-plant-ii>
 [^os-senses]: OpenStax, Biology 2e. “30.6 Plant Sensory Systems and Responses.” <https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses>

@@ -83,7 +83,7 @@ For the class: 1 open cup of damp coir with 10 seeds for comparison, a scale if 
 
 ## What is happening
 
-Veggie is a real space garden on the station. Its seeds grow in fabric plant pillows, and its LED lights glow magenta pink. Crews have grown lettuces, mizuna mustard and red Russian kale in it.[^nasa-plants] The pillow does the job of a pot, but it holds the wet mix in on every side.
+Veggie is a real space garden on the station. Its seeds grow in plant pillows, and its LED lights glow magenta pink. Crews have grown lettuces, mizuna mustard and red Russian kale in it.[^nasa-plants] The pillow does the job of a pot, but it holds the wet mix in on every side.
 
 The pink glow comes from mixing red and blue light. Chlorophyll absorbs red and blue light well, but not green.[^os-light] That is also why leaves look green.
 

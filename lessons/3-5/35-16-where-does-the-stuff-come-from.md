@@ -13,7 +13,7 @@ seeds: [radish]
 standards: [5-LS1-1, 5-LS2-1, 5.NBT.B.7]
 image: ../images/35-16.svg
 image_alt: "Scales compare dry mass. Day 1: coir 100 grams plus seeds 20 grams makes 120 grams. Day 12, dry again: coir with roots 108 grams plus dry shoots 10 grams makes 118 grams. Below, 150 grams of fresh shoots equals 10 grams dry plus 140 grams of water. Marked as example data."
-learn_more: [helmont, helmont-bio, ngss-5ls]
+learn_more: [helmont, helmont-quote, helmont-bio, ngss-5ls]
 ---
 
 # Where Does the Stuff Come From?
@@ -78,7 +78,7 @@ For each group: a copy of the ledger table and one set of the claim cards in ste
    - Our young plants made a lot of new dry stuff.
    - Plants take in carbon dioxide.
 
-**The tree in the tub.** About 400 years ago, Jan Baptista van Helmont planted a willow in a tub of soil. For five years he added only water. The tree gained about 164 pounds, and the soil lost about 2 ounces.[^helmont-bio]
+**The tree in the tub.** About 400 years ago, Jan Baptista van Helmont planted a willow in a tub of soil. For five years he added only water. The tree gained about 164 pounds, and the soil lost about 2 ounces.[^helmont-quote]
 
 ![A small willow in a tub, and the same willow five years later. The tree gained 164 pounds. The soil lost about 2 ounces. Arrows show carbon dioxide coming from the air and water going to the roots.](../images/35-16-b.svg)
 
@@ -128,12 +128,13 @@ Van Helmont thought water did it all. He did not know that plants take in carbon
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
 - [Video clip: Van Helmont's experiments on plant growth](https://www.saps.org.uk/teaching-resources/resources/797/video-clip-van-helmonts-experiments-on-plant-growth/) (Science & Plants for Schools (SAPS))
+- [Willows and Photosynthesis: Analyzing van Helmont's Classic Experiment](https://employees.csbsju.edu/SSAUPE/biol115/van_helmont.htm) (College of St. Benedict/St. John's University)
 - [Scientist of the Day: Joan Baptista van Helmont](https://www.lindahall.org/joan-baptista-van-helmont/) (Linda Hall Library)
 - [Grade 5: Matter and Energy in Organisms and Ecosystems](https://www.nextgenscience.org/topic-arrangement/5matter-and-energy-organisms-and-ecosystems) (NGSS Lead States)
 
 ## Sources
 
-[^helmont-bio]: Linda Hall Library. “Scientist of the Day: Joan Baptista van Helmont.” <https://www.lindahall.org/joan-baptista-van-helmont/>
+[^helmont-quote]: Saupe, S. G. College of St. Benedict/St. John's University. “Willows and Photosynthesis: Analyzing van Helmont's Classic Experiment.” <https://employees.csbsju.edu/SSAUPE/biol115/van_helmont.htm>
 [^umd-grow]: University of Maryland Extension. “Growing Microgreens and Baby Greens Indoors.” <https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors>
 [^os-photo]: OpenStax, Biology 2e. “8.1 Overview of Photosynthesis.” <https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis>
 [^ngss-5ls]: NGSS Lead States. “Grade 5: Matter and Energy in Organisms and Ecosystems.” <https://www.nextgenscience.org/topic-arrangement/5matter-and-energy-organisms-and-ecosystems>

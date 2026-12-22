@@ -116,13 +116,13 @@ Your number will be your own. Fresh radish seed kept damp often gives a high cou
 
 <!-- Generated from data/sources.json by tools/finalize.mjs. Edit the keys, not this section. -->
 
-- [Germination Exploration (Grades 2-5)](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
+- [Germination Exploration](https://kidsgardening.org/resources/lesson-plans-germination-exploration/) (KidsGardening)
 - [Journey to the Center of a Seed (Grades K-4)](https://kidsgardening.org/resources/lesson-plans-journey-to-the-center-of-a-seed/) (KidsGardening)
 - [A Step-By-Step Guide for Growing Microgreens at Home](https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home) (Penn State Extension)
 
 ## Sources
 
 [^os-seed]: OpenStax, Biology 2e. “32.2 Pollination and Fertilization.” <https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization>
-[^kg-germ]: KidsGardening. “Germination Exploration (Grades 2-5).” <https://kidsgardening.org/resources/lesson-plans-germination-exploration/>
+[^kg-germ]: KidsGardening. “Germination Exploration.” <https://kidsgardening.org/resources/lesson-plans-germination-exploration/>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>
 [^cdc-under5]: CDC. “Safer Food Choices for Children Under 5 Years Old.” <https://www.cdc.gov/food-safety/foods/children-under-5.html>

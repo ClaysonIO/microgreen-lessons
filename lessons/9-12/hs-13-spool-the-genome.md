@@ -71,7 +71,7 @@ Buffer for two groups: 90 mL water, 10 mL clear dish soap and 1.5 g table salt. 
 
 ## What is happening
 
-Every step targets a structure. Mashing breaks the cellulose cell walls that plant cells have and animal cells lack.[^os-cells] Detergent dissolves the membranes around the cell and the nucleus, and the DNA appears where the filtrate meets the cold alcohol.[^ndsu-dna]
+Every step targets a structure. Mashing breaks the cellulose cell walls that plant cells have and animal cells lack.[^os-cells] Detergent breaks open the cells by dissolving the membranes around the cell and the nucleus, and whitish DNA forms in the cold alcohol layer on top of the filtrate.[^ndsu-dna]
 
 Salt and alcohol work as a pair. DNA's backbone carries negative charges that repel each other and attract water. Sodium ions from the salt gather around those charges. In water the attraction is weak, but alcohol makes it much stronger, so the strands stop repelling, clump and leave solution.
 

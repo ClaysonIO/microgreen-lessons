@@ -127,7 +127,7 @@ Look at the spread as well as the means. In this example the two fed groups over
 - Why did we wait until the seed leaves opened to feed? *Before then, seedlings still have large reserves, and extra salts can harm young roots.*
 - Did the fed trays differ by more than trays within the same treatment? *If not, chance could explain the gap. More trays would help.*
 - What would you ask before trusting one of the four sources? *Which crop? What growing medium? What did they measure? Who tested it, and how many times?*
-- The 2023 study was later corrected because its title counted pea as a brassica.[^mdpi-fert] Does that make it less trustworthy? *Fixing errors in public is how science stays reliable. Check what the correction changed.*
+- The 2023 study was later corrected because its title counted pea as a brassica.[^mdpi-fert-corr] Does that make it less trustworthy? *Fixing errors in public is how science stays reliable. Check what the correction changed.*
 
 ## Check for understanding
 
@@ -163,4 +163,5 @@ Look at the spread as well as the means. In this example the two fed groups over
 [^psu-growing]: Penn State Extension. “Growing Microgreens.” <https://extension.psu.edu/growing-microgreens>
 [^agris-fert]: Li, T., Lalk, G. T., & Bi, G. Horticulturae. “Fertilization and Pre-Sowing Seed Soaking Affect Yield and Mineral Nutrients of Ten Microgreen Species.” 2021. <https://www.mdpi.com/2311-7524/7/2/14>
 [^mdpi-fert]: Li, T., Arthur, J. D., & Bi, G. Horticulturae. “Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate.” 2023. <https://mdpi.com/2311-7524/9/11/1217>
+[^mdpi-fert-corr]: Li, T., Arthur, J. D., & Bi, G. Horticulturae. “Correction: Shoot Yield and Mineral Nutrient Concentrations of Five Microgreens in the Brassicaceae Family Affected by Fertigation Rate.” 2025. <https://www.mdpi.com/2311-7524/11/4/380>
 [^cdc-hands]: CDC. “About Handwashing.” <https://www.cdc.gov/clean-hands/about/index.html>
