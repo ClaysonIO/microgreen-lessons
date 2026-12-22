@@ -31,6 +31,7 @@ function renderBody(src, imgBase) {
   let html = md.render(src).replace(/<!--[\s\S]*?-->\s*/g, '').replace(/(<img[^>]*src=")(?:\.\.\/)?images\//g, `$1${imgBase}`).replace(/<img /g, '<img loading="lazy" width="960" height="600" ').replace(/<p>(<img[^>]*>)<\/p>/g, '<figure>$1</figure>');
   const parts = html.split(/(?=<h2>)/), toc = [];
   html = parts.map((p) => { const m = p.match(/^<h2>(.*?)<\/h2>/); if (!m) return p; const id = slugify(m[1]); toc.push([id, m[1]]); return `<section class="sec sec-${id}" id="${id}">${p}</section>`; }).join('');
+  html = html.replace(/<ol start="(\d+)">/g, (_, n) => `<ol start="${n}" style="counter-reset:n ${n - 1}">`);
   // footnotes are emitted after the last section; keep them inside it
   html = html.replace(/<\/section>(<ol class="notes">[\s\S]*<\/ol>)\s*$/, '$1</section>').replace(/<\/section>(\s*)$/, '</section>');
   return { html, toc };
@@ -72,7 +73,19 @@ const topicArt = {
 };
 const topicIcon = (t) => svg(topicArt[t], 72, 72, 'ticon');
 
-/** The hero tray: one plant per lesson, older as the grades go up. Each is a link. */
+/** Each topic has one ground color, shared by its drawings, cards and lesson headers. */
+const TINT = { seeds: '#F6EBD9', water: '#DFF0F8', engineering: '#ECEFEA', light: '#FFF3CF', structure: '#E6F2DF', data: '#E7EDF6', chemistry: '#F1E6F7', food: '#FBE6E1', earth: '#E4EEE0' };
+const miniArt = [
+  D.seed(36, 156, 'radish', 1.2),
+  D.root(37, 142, 30, { w: 6 }) + D.seed(36, 136, 'radish', 1.2),
+  D.sprout(28, 168, { stage: 2, h: 72 }),
+  D.sprout(36, 168, { stage: 3, h: 100, leaf: 36 }),
+  D.sprout(33, 168, { stage: 4, h: 128, leaf: 35 }),
+];
+const reviewArt = Array.from({ length: 11 }, (_, i) => (i < 6 ? D.sprout(24 + i * 37, 148, { stage: 3, h: 96 - i * 9 + ((i * 5) % 3) * 8, leaf: 38 - i * 2 }) : D.seed(24 + i * 37, 138, 'radish', 1, i * 40))).join('');
+const KITPIC = readdirSync('lessons/images').find((f) => f.includes('guide'));
+
+/** The hero tray. Wide screens get one plant per lesson, each a link; phones get one plant per grade. */
 function heroTray(root) {
   return `<div class="herotray">${bands.map((b, bi) => {
     const ls = inBand(b.id), W = ls.length * 13 + 4, H = 200;
@@ -87,111 +100,116 @@ function heroTray(root) {
       else p = D.sprout(x, y, { stage: 4, h: 116 + t * 38 + j * 16, leaf: 23, lean: j * 10 });
       return `<a href="${root}${l.url}" tabindex="-1" data-t="${esc(l.title)}" style="--i:${i + bi * 14}"><rect x="${x - 6.5}" y="0" width="13" height="${H}" fill="transparent"/><g class="gr">${p}</g></a>`;
     }).join('');
-    return `<div class="cellgrp" style="--w:${ls.length}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${plants}</svg><a class="rim" href="${root}grades/${b.id}/"><b>${b.name}</b><span>${plural(ls.length, 'lesson')}</span></a></div>`;
+    return `<div class="cellgrp" style="--w:${ls.length};--i:${bi * 12}"><svg class="full" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${plants}</svg><a class="rim" href="${root}lessons/?band=${b.id}">${svg(`<g class="gr">${miniArt[bi]}</g>`, 72, 170, 'mini')}<b>${b.name}</b><span>${plural(ls.length, 'lesson')}</span></a></div>`;
   }).join('')}<div class="tip" hidden></div></div>`;
 }
 
 /* ---------- page shell ---------- */
 rmSync('dist', { recursive: true, force: true }); mkdirSync('dist/assets', { recursive: true });
 const pages = [];
-function page(url, title, body, { cls = '', desc = '', active = '', image = '' } = {}) {
+const icon = (d) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
+const I = {
+  home: icon('<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/>'),
+  lessons: icon('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'),
+  kit: icon('<path d="M3 15h18l-1.6 5H4.6z"/><path d="M12 15V8"/><path d="M12 9C8 9 6.500 7 6.500 4 10 4 12 5.500 12 9z"/><path d="M12 9c4 0 5.500-2 5.500-5C14 4 12 5.500 12 9z"/>'),
+  review: icon('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.500 12.200l2.500 2.500 4.700-5.200"/>'),
+  search: icon('<circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/>'),
+  back: icon('<path d="M14.500 5.500L8 12l6.500 6.500"/>'), next: icon('<path d="M9.500 5.500L16 12l-6.500 6.500"/>'),
+  ok: icon('<path d="M5 12.500l4.500 4.500L19 7.500"/>'), fix: icon('<path d="M12 6v7.500"/><path d="M12 18v.01"/>'),
+  note: icon('<path d="M5 5h14v10.500h-7L8 19v-3.500H5z"/>'),
+};
+const FONTS = ['figtree', 'gabarito'];
+function page(url, title, body, { cls = '', desc = '', active = '', back = null } = {}) {
   const depth = url.split('/').filter(Boolean).length, root = url === '404.html' ? '/microgreen-lessons/' : '../'.repeat(depth) || './';
-  const nav = [['grades/', 'Grades'], ['topics/', 'Topics'], ['lessons/', 'All lessons'], ['start/', 'Kit guide'], ['review/', 'Review']];
+  const nav = [['', 'Home', I.home], ['lessons/', 'Lessons', I.lessons], ['start/', 'Kit guide', I.kit], ['review/', 'Review', I.review]];
   const html = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}${url ? ' · Microgreen Lessons' : ''}</title>
 <meta name="description" content="${esc(desc || 'One hundred free STEM lessons built around growing microgreens, from Pre-K to grade 12.')}">
-<meta name="color-scheme" content="light"><meta name="theme-color" content="#16302B">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="${root}assets/next.woff2" as="font" type="font/woff2" crossorigin>
+${FONTS.map((f) => `<link rel="preload" href="${root}assets/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${root}assets/site.css"></head>
 <body class="${cls}" data-root="${root}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="brand" href="${root}">${svg(D.sprout(24, 46, { h: 24, leaf: 18 }), 48, 48)}<span>Microgreen Lessons</span></a>
-<nav aria-label="Main">${nav.map(([u, n]) => `<a href="${root}${u}"${active === u ? ' aria-current="page"' : ''}>${n}${u === 'review/' ? '<i class="count" data-count hidden></i>' : ''}</a>`).join('')}</nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="${root}" aria-label="Microgreen Lessons, home">${svg(D.sprout(24, 46, { h: 24, leaf: 18 }), 48, 48)}<span>Microgreen Lessons</span></a>
+<nav aria-label="Main">${nav.map(([u, n, ic]) => `<a href="${root}${u}"${active === u ? ' aria-current="page"' : ''}${u ? '' : ' class="home"'}>${ic}<span>${n}</span>${u === 'review/' ? '<i class="count" data-count hidden></i>' : ''}</a>`).join('')}</nav></div></header>
 <main id="main">${typeof body === 'function' ? body(root) : body}</main>
-<footer class="foot"><div class="wrap"><p>One hundred STEM lessons for growing kits, with sources.</p><p><a href="${root}sources/">Sources</a> <a href="${REPO}">Lesson files on GitHub</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p>One hundred STEM lessons for growing kits.</p><p><a href="${root}sources/">Sources</a><a href="${REPO}">Files on GitHub</a></p></div></footer>
 <script src="${root}assets/site.js" defer></script></body></html>`;
   const f = url.endsWith('.html') ? `dist/${url}` : `dist/${url}index.html`;
   mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, html); pages.push(url);
 }
 
 const daysText = (l) => (l.grow_days <= 1 ? 'Same day' : `${l.grow_days} days`);
-const rowHtml = (l, root, { showBand = false, num = true } = {}) => `<li class="lrow" data-id="${l.id}"${''}><a href="${root}${l.url}">${num ? `<span class="num">${l.n}</span>` : ''}<img src="${root}images/${l.id}.svg" alt="" width="160" height="100" loading="lazy"><span class="txt"><b>${esc(l.title)}</b><span class="sum">${esc(l.summary)}</span></span><span class="meta">${showBand ? `<span class="bandtag">${bandOf[l.band].name}</span>` : ''}<span>${topicOf[l.topic].name}</span><span>${l.minutes} min</span><span>${daysText(l)}</span></span><span class="mark" data-mark></span></a></li>`;
+const searchText = (l) => esc([l.title, l.summary, l.question, l.standards.join(' '), l.standards.map((s) => STD[s]).join(' '), topicOf[l.topic].name, l.sel.join(' '), (l.rest.match(/\*\*[^*]+\*\*(?=:)/g) || []).join(' ').replace(/\*/g, '')].join(' ').toLowerCase());
+const card = (l, root) => `<li class="card" data-id="${l.id}" data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join('|')}" data-text="${searchText(l)}"><a href="${root}${l.url}"><span class="pic"><img src="${root}images/${l.id}.svg" alt="" width="960" height="600" loading="lazy" decoding="async"><i data-mark></i></span><b>${esc(l.title)}</b><span class="sum">${esc(l.summary)}</span><span class="meta"><span>${l.minutes} min</span><span>${daysText(l)}</span></span></a></li>`;
+const tint = (t) => `--tint:${TINT[t]}`;
 
 /* ---------- home ---------- */
 page('', 'Microgreen Lessons: 100 STEM lessons from one small tray', (root) => `
-<section class="hero"><div class="wrap"><h1>One tray of microgreens.<br>${lessons.length} STEM lessons.</h1>
-<p class="lede">Sow on Monday, see roots by Wednesday, harvest the week after. Every lesson has steps you can teach from, a diagram, safety notes and sources.</p>
-<p class="acts"><a class="btn" href="${root}grades/">Choose a grade</a> <a class="btn alt" href="${root}start/">Set up the kit</a></p></div>
-<div class="wrap traywrap">${heroTray(root)}</div></section>
-<section class="wrap block"><h2>Where to begin</h2><p class="note">Each grade has its own path, in the order you would teach it: before planting, planting, growing, harvest and beyond.</p>
-<ol class="bandlist">${bands.map((b, i) => `<li><a href="${root}grades/${b.id}/">${stageArt[i]}<span><b>${b.name}</b><small>${b.ages}</small></span><span class="blurb">${b.blurb}</span></a></li>`).join('')}</ol></section>
-<section class="wrap block"><h2>Or pick a topic</h2><ul class="topicgrid">${topics.map((t) => `<li><a href="${root}topics/${t.id}/">${topicIcon(t.id)}<span><b>${t.name}</b><small>${plural(lessons.filter((l) => l.topic === t.id).length, 'lesson')}</small></span></a></li>`).join('')}</ul></section>
-<section class="reviewband"><div class="wrap"><div><h2>Reviewing these lessons?</h2><p>Go through them one at a time, mark each as ready or needing work, and leave notes. Your marks stay in this browser until you download them.</p></div><a class="btn" href="${root}review/" data-continue>Start reviewing</a></div></section>`);
+<section class="hero"><div class="wrap"><h1><span>One tray of microgreens.</span> <span>${lessons.length} STEM lessons.</span></h1>
+<p class="lede">Hands-on science, math and engineering for Pre-K to grade 12, with growing steps, diagrams, safety notes and sources.</p>
+<form class="find" action="${root}lessons/" role="search"><label class="vh" for="home-q">Search lessons</label>${I.search}<input id="home-q" type="search" name="q" placeholder="Try roots, pH or bar graph" autocomplete="off"><button class="btn">Search</button></form>
+<p class="pick">Or pick a grade</p></div>
+${heroTray(root)}</section>
+<section class="wrap block"><h2>Explore by topic</h2><ul class="topics">${topics.map((t) => `<li><a href="${root}lessons/?topic=${t.id}" style="${tint(t.id)}">${topicIcon(t.id)}<b>${t.name}</b><small>${plural(lessons.filter((l) => l.topic === t.id).length, 'lesson')}</small></a></li>`).join('')}</ul></section>
+<section class="wrap block duo"><a class="panel kit" href="${root}start/"><h2>Grow your first tray</h2><p>What to buy, how to plant it, and when each seed is ready to cut.</p><span class="btn">Open the kit guide</span><img src="${root}images/${KITPIC}" alt="" width="960" height="600" loading="lazy"></a>
+<a class="panel rev" href="${root}review/" data-continue><h2>Review the lessons</h2><p>Mark each one as ready or needing work. Every mark sprouts a seed.</p><span class="btn">Start reviewing</span>${svg(reviewArt, 420, 150, 'revart')}</a></section>`, { cls: 'is-home' });
 
-/* ---------- grades ---------- */
-const bandTabs = (root, on) => `<nav class="bandtabs" aria-label="Grades">${bands.map((b, i) => `<a href="${root}grades/${b.id}/"${b.id === on ? ' aria-current="page"' : ''}>${stageArt[i]}<span>${b.name}</span></a>`).join('')}</nav>`;
-page('grades/', 'Choose a grade', (root) => `<div class="wrap pagehead"><h1>Choose a grade</h1><p class="lede">The lessons grow up with the students, from sorting seeds to modeling growth curves.</p></div>
-<div class="wrap block"><ol class="bandlist">${bands.map((b, i) => `<li><a href="${root}grades/${b.id}/">${stageArt[i]}<span><b>${b.name}</b><small>${b.ages} · ${plural(inBand(b.id).length, 'lesson')}</small></span><span class="blurb">${b.blurb}</span></a></li>`).join('')}</ol></div>`, { active: 'grades/' });
-for (const b of bands) page(`grades/${b.id}/`, `${b.name} lessons`, (root) => { const ls = inBand(b.id); return `${`<div class="wrap">${bandTabs(root, b.id)}</div>`}
-<div class="wrap pagehead"><h1>${b.name}</h1><p class="lede">${b.ages}. ${b.blurb}</p><p class="note">Teach these in order across one or two trays, or pick what fits your week. <a href="${root}start/">Kit guide and planting times</a></p></div>
-<div class="wrap path">${phases.filter((p) => ls.some((l) => l.phase === p.id)).map((p) => `<section class="phase"><header><h2>${p.name}</h2><p>${p.blurb}</p></header><ol class="lrows">${ls.filter((l) => l.phase === p.id).map((l) => rowHtml(l, root)).join('')}</ol></section>`).join('')}</div>`; }, { active: 'grades/', desc: `${b.name} STEM lessons on microgreens. ${b.blurb}` });
-
-/* ---------- topics ---------- */
-page('topics/', 'Topics', (root) => `<div class="wrap pagehead"><h1>Topics</h1><p class="lede">Follow one idea up through the grades.</p></div><div class="wrap block"><ul class="topicgrid big">${topics.map((t) => { const ls = lessons.filter((l) => l.topic === t.id); return `<li><a href="${root}topics/${t.id}/">${topicIcon(t.id)}<span><b>${t.name}</b><small>${plural(ls.length, 'lesson')}, ${bandOf[ls[0]?.band]?.name} to ${bandOf[ls.at(-1)?.band]?.name}</small></span></a></li>`; }).join('')}</ul></div>`, { active: 'topics/' });
-for (const t of topics) page(`topics/${t.id}/`, t.name, (root) => { const ls = lessons.filter((l) => l.topic === t.id); return `<div class="wrap pagehead withicon">${topicIcon(t.id)}<div><h1>${t.name}</h1><p class="lede">${plural(ls.length, 'lesson')}, youngest to oldest.</p></div></div><div class="wrap path">${bands.filter((b) => ls.some((l) => l.band === b.id)).map((b) => `<section class="phase"><header><h2>${b.name}</h2><p>${b.ages}</p></header><ol class="lrows">${ls.filter((l) => l.band === b.id).map((l) => rowHtml(l, root, { num: false })).join('')}</ol></section>`).join('')}</div>`; }, { active: 'topics/' });
-
-/* ---------- all lessons ---------- */
+/* ---------- lesson library ---------- */
 const seedNames = [...new Set(lessons.flatMap((l) => l.sel))].sort();
-page('lessons/', 'All lessons', (root) => `<div class="wrap pagehead"><h1>All lessons</h1></div>
-<div class="wrap"><form class="filters" role="search" onsubmit="return false"><label class="q">Search<input type="search" name="q" placeholder="roots, pH, bar graph, MS-LS1-5" autocomplete="off"></label>
-<label>Grade<select name="band"><option value="">Any</option>${bands.map((b) => `<option value="${b.id}">${b.name}</option>`).join('')}</select></label>
-<label>Topic<select name="topic"><option value="">Any</option>${topics.map((t) => `<option value="${t.id}">${t.name}</option>`).join('')}</select></label>
-<label>Seed<select name="seed"><option value="">Any</option>${seedNames.map((s) => `<option>${s}</option>`).join('')}</select></label>
-<label>Time needed<select name="days"><option value="">Any</option><option value="1">Same day</option><option value="7">Up to a week</option><option value="14">Up to two weeks</option></select></label></form>
-<p class="found" aria-live="polite" data-found>${plural(lessons.length, 'lesson')}</p>
-<ol class="lrows" data-filterable>${lessons.map((l) => rowHtml(l, root, { showBand: true, num: false }).replace('<li ', `<li data-band="${l.band}" data-topic="${l.topic}" data-days="${l.grow_days}" data-seeds="${l.sel.join("|")}" data-text="${esc([l.title, l.summary, l.question, l.standards.join(' '), l.standards.map((s) => STD[s]).join(' '), topicOf[l.topic].name, l.sel.join(' '), (l.rest.match(/\*\*[^*]+\*\*(?=:)/g) || []).join(' ').replace(/\*/g, '')].join(' ').toLowerCase())}" `)).join('')}</ol><p class="none" hidden data-none>No lessons match. <button type="button" data-clear>Clear the filters</button></p></div>`, { active: 'lessons/' });
+page('lessons/', 'Lessons', (root) => `<div class="wrap libhead"><h1>Lessons</h1><p class="found" aria-live="polite" data-found>${plural(lessons.length, 'lesson')}</p></div>
+<form class="filters" role="search" onsubmit="return false"><div class="wrap"><label class="find"><span class="vh">Search lessons</span>${I.search}<input type="search" name="q" placeholder="Search lessons" autocomplete="off"></label>
+<fieldset class="seg"><legend class="vh">Grade</legend>${[{ id: '', name: 'All' }, ...bands].map((b) => `<label><input type="radio" name="band" value="${b.id}"${b.id ? '' : ' checked'}><span>${b.name}</span></label>`).join('')}</fieldset>
+<div class="picks"><select name="topic" aria-label="Topic"><option value="">Any topic</option>${topics.map((t) => `<option value="${t.id}">${t.name}</option>`).join('')}</select>
+<select name="seed" aria-label="Seed"><option value="">Any seed</option>${seedNames.map((s) => `<option value="${esc(s)}">${s[0].toUpperCase()}${s.slice(1)}</option>`).join('')}</select>
+<select name="days" aria-label="Time needed"><option value="">Any time</option><option value="1">Same day</option><option value="7">Up to a week</option><option value="14">Up to two weeks</option></select>
+<button type="button" class="clear" data-clear hidden>Clear</button></div></div></form>
+<div class="wrap library" data-library>${bands.map((b, i) => `<section class="grade" id="${b.id}"><header>${stageArt[i]}<div><h2>${b.name}</h2><p>${b.ages}. ${b.blurb}</p></div></header>${phases.map((p) => [p, inBand(b.id).filter((l) => l.phase === p.id)]).filter(([, ls]) => ls.length).map(([p, ls]) => `<section class="phase"><h3>${p.name} <span>${p.blurb}</span></h3><ol class="cards">${ls.map((l) => card(l, root)).join('')}</ol></section>`).join('')}</section>`).join('')}
+<p class="none" hidden data-none>No lessons match those filters. <button type="button" class="link" data-clear>Clear them</button></p></div>`, { active: 'lessons/', cls: 'is-library' });
 
 /* ---------- lesson pages ---------- */
+const tocNav = (toc) => `<nav class="toc" aria-label="On this page"><ul>${toc.map(([id, n]) => `<li><a href="#${id}">${n}</a></li>`).join('')}</ul></nav>`;
 lessons.forEach((l, i) => {
   const prev = lessons[i - 1], next = lessons[i + 1], b = bandOf[l.band], t = topicOf[l.topic];
   page(l.url, l.title, (root) => {
     const { html, toc } = renderBody(`${l.intro}\n\n${l.rest}`, `${root}images/`);
     if (/\[\^[a-z]/.test(html)) throw new Error(`${l.id}: unresolved source marker`);
-    return `<div class="wrap lesson">
-<div class="crumb"><a href="${root}grades/${l.band}/">${b.name}</a><span class="bar" style="--p:${(l.n / l.of) * 100}%" role="img" aria-label="Lesson ${l.n} of ${l.of}"></span><span>Lesson ${l.n} of ${l.of}</span></div>
-<header class="lhead"><h1>${esc(l.title)}</h1><p class="question">${esc(l.question)}</p>
-<dl class="facts"><div><dt>Grades</dt><dd>${esc(l.grades)}</dd></div><div><dt>Class time</dt><dd>${l.minutes} min</dd></div><div><dt>Start to finish</dt><dd>${daysText(l)}</dd></div><div><dt>Topic</dt><dd><a href="${root}topics/${l.topic}/">${t.name}</a></dd></div>${l.sel.length ? `<div><dt>Seeds</dt><dd>${l.sel.join(', ')}</dd></div>` : ''}</dl></header>
-<figure class="cover"><img src="${root}images/${l.id}.svg" alt="${esc(l.image_alt)}" width="960" height="600"></figure>
-<div class="cols"><article class="prose">${html.replace('<p>', '<p class="intro">')}</article>
-<aside><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>${toc.map(([id, n]) => `<li><a href="#${id}">${n}</a></li>`).join('')}</ul></nav>
-<section class="stds"><h2>Standards</h2><ul>${l.standards.map((s) => `<li><b>${s}</b> ${STD[s]}</li>`).join('')}</ul><p class="fine">Wording is shortened. Check your state's version.</p></section>
-<p class="tools"><button type="button" data-print>Print lesson</button><a href="${REPO}/blob/HEAD/${l.file}">Markdown file</a></p></aside></div>
-<nav class="pn" aria-label="Lessons">${prev ? `<a class="prev" href="${root}${prev.url}"><small>Previous${prev.band !== l.band ? `, ${bandOf[prev.band].name}` : ''}</small>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="next" href="${root}${next.url}"><small>Next${next.band !== l.band ? `, ${bandOf[next.band].name}` : ''}</small>${esc(next.title)}</a>` : '<span></span>'}</nav></div>
-<form class="rbar" data-review="${l.id}" data-title="${esc(l.title)}" data-next="${next ? root + next.url : root + 'review/'}" aria-label="Review this lesson"><div class="wrap"><span class="rl">Review</span><button type="button" data-set="ok" aria-pressed="false">Ready</button><button type="button" data-set="fix" aria-pressed="false">Needs work</button><label><span class="vh">Notes</span><input type="text" placeholder="Add a note" data-note></label><a class="go" href="${next ? root + next.url : root + 'review/'}">Next lesson</a></div></form>`;
+    toc.push(['standards', 'Standards']);
+    const after = next ? root + next.url : `${root}review/`;
+    return `<header class="lhead" style="${tint(l.topic)}"><div class="wrap"><div class="ltext"><p class="crumb"><a href="${root}lessons/?band=${l.band}">${I.back}${b.name} lessons</a><span>${l.n} of ${l.of}</span></p>
+<h1>${esc(l.title)}</h1><p class="question">${esc(l.question)}</p>
+<dl class="facts"><div><dt>Class time</dt><dd>${l.minutes} min</dd></div><div><dt>Start to finish</dt><dd>${daysText(l)}</dd></div><div><dt>Grades</dt><dd>${esc(l.grades)}</dd></div>${l.sel.length ? `<div><dt>Seeds</dt><dd>${l.sel.join(', ')}</dd></div>` : ''}<div><dt>Topic</dt><dd><a href="${root}lessons/?topic=${l.topic}">${t.name}</a></dd></div></dl></div>
+<img class="cover" src="${root}images/${l.id}.svg" alt="${esc(l.image_alt)}" width="960" height="600"></div></header>
+<div class="wrap cols">${tocNav(toc)}<article class="prose" style="${tint(l.topic)}">${html.replace('<p>', '<p class="intro">')}
+<section class="sec" id="standards"><h2>Standards</h2><ul class="stds">${l.standards.map((s) => `<li><b>${s}</b> ${STD[s]}</li>`).join('')}</ul><p class="fine">Wording is shortened. Check your state's version.</p></section>
+<p class="tools"><button type="button" class="btn alt" data-print>Print lesson</button><a class="btn alt" href="${REPO}/blob/HEAD/${l.file}">Markdown file</a></p>
+<nav class="pn" aria-label="Lessons">${prev ? `<a class="prev" href="${root}${prev.url}"><small>Previous${prev.band !== l.band ? `, ${bandOf[prev.band].name}` : ''}</small>${esc(prev.title)}</a>` : ''}${next ? `<a class="next" href="${root}${next.url}"><small>Next${next.band !== l.band ? `, ${bandOf[next.band].name}` : ''}</small>${esc(next.title)}</a>` : ''}</nav></article></div>
+<form class="rbar" data-review="${l.id}" aria-label="Review this lesson"><button type="button" data-set="ok" aria-pressed="false">${I.ok}Ready</button><button type="button" data-set="fix" aria-pressed="false">${I.fix}Needs work</button><button type="button" class="nb" data-open aria-expanded="false" aria-label="Note" aria-controls="note">${I.note}</button><label><span class="vh">Note</span><input id="note" type="text" placeholder="Add a note" autocomplete="off" data-note></label><a class="go" href="${after}">Next${I.next}</a></form>`;
   }, { cls: 'has-rbar', desc: l.summary });
 });
 
 /* ---------- kit guide ---------- */
-page('start/', 'Kit guide', (root) => { const src = readFileSync('lessons/start-here.md', 'utf8').replace(/^# .+\n/, ''); const { html, toc } = renderBody(src, `${root}images/`); return `<div class="wrap lesson guide"><header class="lhead"><h1>Start here: grow your first tray</h1></header><div class="cols"><article class="prose">${html.replace(/height="600" src="([^"]*guide)/, 'height="432" src="$1')}</article><aside><nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>${toc.map(([id, n]) => `<li><a href="#${id}">${n}</a></li>`).join('')}</ul></nav></aside></div></div>`; }, { active: 'start/' });
+page('start/', 'Kit guide', (root) => { const src = readFileSync('lessons/start-here.md', 'utf8').replace(/^# .+\n/, ''); const { html, toc } = renderBody(src, `${root}images/`); return `<div class="wrap pagehead"><h1>Grow your first tray</h1></div><div class="wrap cols guide">${tocNav(toc)}<article class="prose" style="--tint:#E6F2DF">${html.replace('<p>', '<p class="intro">').replace(/height="600" src="([^"]*guide)/, 'height="432" src="$1')}</article></div>`; }, { active: 'start/' });
 
 /* ---------- review ---------- */
 const mini = JSON.stringify(lessons.map((l) => ({ id: l.id, t: l.title, b: bandOf[l.band].name, k: l.topic, u: l.url, f: l.file }))).replace(/</g, '\\u003c');
-page('review/', 'Review', (root) => `<div class="wrap pagehead"><h1>Review</h1><p class="lede" data-summary>Mark a lesson and its seed sprouts here.</p>
-<p class="acts"><a class="btn" href="${root}${lessons[0]?.url || ''}" data-continue>Start with lesson 1</a> <button class="btn alt" type="button" data-export="md">Download notes</button> <button class="btn alt" type="button" data-export="csv">Download spreadsheet</button></p></div>
-<div class="wrap rtray">${bands.map((b) => `<section><h2>${b.name}</h2><ul>${inBand(b.id).map((l) => `<li><a href="${root}${l.url}" data-cell="${l.id}" title="${esc(l.title)}"><span class="vh">${esc(l.title)}</span>${svg(`<g class="s0">${D.seed(20, 38, 'radish', 0.8)}</g><g class="s1">${D.sprout(20, 48, { h: 22, leaf: 17 })}</g><g class="s2">${D.sprout(17, 48, { h: 30, pale: true, wilt: true, leaf: 16 })}</g>`, 40, 52)}</a></li>`).join('')}</ul></section>`).join('')}
-<p class="key"><span>${svg(D.seed(20, 20, 'radish', 0.8), 40, 40)} Not reviewed</span><span>${svg(D.sprout(20, 40, { h: 20, leaf: 16 }), 40, 42)} Ready</span><span>${svg(D.sprout(15, 40, { h: 30, pale: true, wilt: true, leaf: 15 }), 40, 42)} Needs work</span></p></div>
-<div class="wrap block"><h2>Notes</h2><div data-notes><p class="note">Nothing yet. Use the bar at the bottom of any lesson.</p></div><p><button type="button" class="link" data-reset hidden>Clear all my marks</button></p><p class="fine">Marks are saved in this browser only. Download them to share or to keep them safe.</p></div><script type="application/json" id="lessons">${mini}</script>`, { active: 'review/' });
+page('review/', 'Review', (root) => `<div class="wrap pagehead"><h1>Review</h1><p class="lede" data-summary>Open a lesson, mark it, and its seed sprouts here.</p>
+<div class="meter" aria-hidden="true"><i data-m="ok"></i><i data-m="fix"></i></div>
+<p class="acts"><a class="btn" href="${root}${lessons[0]?.url || ''}" data-continue>Start with lesson 1</a><button class="btn alt" type="button" data-export="md" hidden>Download notes</button><button class="btn alt" type="button" data-export="csv" hidden>Download spreadsheet</button></p></div>
+<div class="wrap rtray">${bands.map((b) => `<section><h2>${b.name}</h2><ul>${inBand(b.id).map((l) => `<li><a href="${root}${l.url}" data-cell="${l.id}" title="${esc(l.title)}"><span class="vh">${esc(l.title)}</span>${svg(`<g class="s0">${D.seed(20, 38, 'radish', 0.8)}</g><g class="s1">${D.sprout(20, 48, { h: 22, leaf: 17 })}</g><g class="s2">${D.sprout(17, 48, { h: 30, wilt: true, leaf: 16 })}</g>`, 40, 52)}</a></li>`).join('')}</ul></section>`).join('')}
+<p class="key"><span>${svg(D.seed(20, 20, 'radish', 0.8), 40, 40)} Not reviewed</span><span>${svg(D.sprout(20, 40, { h: 20, leaf: 16 }), 40, 42)} Ready</span><span>${svg(D.sprout(15, 40, { h: 30, wilt: true, leaf: 15 }), 40, 42)} Needs work</span></p></div>
+<div class="wrap block" data-notesec hidden><h2>Marks and notes</h2><div data-notes></div><p><button type="button" class="link" data-reset>Clear all my marks</button></p></div><div class="wrap"><p class="fine">Marks are saved in this browser only. Download them to share or keep.</p></div><script type="application/json" id="lessons">${mini}</script>`, { active: 'review/' });
 
 /* ---------- sources ---------- */
-page('sources/', 'Sources', (root) => { const use = {}; lessons.forEach((l) => l.used.forEach((k) => (use[k] ||= []).push(l))); const ks = Object.keys(S).filter((k) => use[k]).sort((a, b) => S[a].org.localeCompare(S[b].org) || S[a].title.localeCompare(S[b].title)); return `<div class="wrap pagehead"><h1>Sources</h1><p class="lede">${ks.length} sources, and the lessons that use each one.</p></div><div class="wrap block prose srcs"><ul>${ks.map((k) => `<li><p><a href="${esc(S[k].url)}">${esc(S[k].title)}</a><br><span>${S[k].author ? esc(S[k].author) + ' ' : ''}${esc(S[k].org)}${S[k].year ? `, ${S[k].year}` : ''}</span></p><details><summary>${plural(use[k].length, 'lesson')}</summary><ul>${use[k].map((l) => `<li><a href="${root}${l.url}">${esc(l.title)}</a> (${bandOf[l.band].name})</li>`).join('')}</ul></details></li>`).join('')}</ul></div>`; });
-page('404.html', 'Page not found', (root) => `<div class="wrap pagehead"><h1>That page isn't here</h1><p class="lede">Try <a href="${root}lessons/">all lessons</a> or go <a href="${root}">home</a>.</p></div>`);
+page('sources/', 'Sources', (root) => { const use = {}; lessons.forEach((l) => l.used.forEach((k) => (use[k] ||= []).push(l))); const ks = Object.keys(S).filter((k) => use[k]).sort((a, b) => S[a].org.localeCompare(S[b].org) || S[a].title.localeCompare(S[b].title)); return `<div class="wrap pagehead"><h1>Sources</h1><p class="lede">${ks.length} sources, and the lessons that use each one.</p></div><div class="wrap srcs"><ul>${ks.map((k) => `<li><p><a href="${esc(S[k].url)}">${esc(S[k].title)}</a><br><span>${S[k].author ? esc(S[k].author) + ' ' : ''}${esc(S[k].org)}${S[k].year ? `, ${S[k].year}` : ''}</span></p><details><summary>${plural(use[k].length, 'lesson')}</summary><ul>${use[k].map((l) => `<li><a href="${root}${l.url}">${esc(l.title)}</a> (${bandOf[l.band].name})</li>`).join('')}</ul></details></li>`).join('')}</ul></div>`; });
+page('404.html', 'Page not found', (root) => `<div class="wrap pagehead"><h1>That page isn't here</h1><p class="lede">Try <a href="${root}lessons/">the lessons</a> or go <a href="${root}">home</a>.</p></div>`);
 
 /* ---------- assets ---------- */
 cpSync('lessons/images', 'dist/images', { recursive: true });
 for (const f of readdirSync('site/assets')) cpSync(`site/assets/${f}`, `dist/assets/${f}`);
-const F = (p, w) => `node_modules/@fontsource-variable/atkinson-hyperlegible-${p}/files/atkinson-hyperlegible-${p}-latin-wght-${w}.woff2`;
-cpSync(F('next', 'normal'), 'dist/assets/next.woff2'); cpSync(F('next', 'italic'), 'dist/assets/next-italic.woff2');
-writeFileSync('dist/assets/icon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E6F2DF"/>${D.sprout(32, 60, { h: 32, leaf: 26 })}</svg>`);
+for (const f of FONTS) cpSync(`node_modules/@fontsource-variable/${f}/files/${f}-latin-wght-normal.woff2`, `dist/assets/${f}.woff2`);
+cpSync('node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-italic.woff2', 'dist/assets/figtree-italic.woff2');
+writeFileSync('dist/assets/icon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#FFDCE6"/>${D.sprout(32, 60, { h: 32, leaf: 26 })}</svg>`);
 console.log(`${lessons.length} lessons, ${pages.length} pages`);
