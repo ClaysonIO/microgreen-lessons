@@ -1,0 +1,55 @@
+# Microgreen Lessons
+
+One hundred STEM lessons built around growing microgreens from a simple kit, from Pre-K to high school.
+
+- **Read them on the website:** https://claysonio.github.io/microgreen-lessons/
+- **Read them here:** [lessons by grade and topic](lessons/README.md)
+- **New to microgreens?** [Start here: grow your first tray](lessons/start-here.md)
+
+| Grades | Lessons | Style |
+| --- | ---: | --- |
+| Pre-K | 14 | Look, touch, talk, count |
+| K-2 | 22 | Side-by-side tests, drawings, first graphs |
+| 3-5 | 24 | Fair tests, measurement, design challenges |
+| 6-8 | 22 | Cells, systems, sensors, student-planned variables |
+| 9-12 | 18 | Quantitative labs, statistics, code, trade-offs |
+
+Each lesson has goals, materials, steps, an explanation, a recording table, questions with sample answers, adaptations, safety notes, further reading and numbered sources.
+
+## Before you teach
+
+- These lessons have not been trialled in a classroom. Try an activity yourself first.
+- Data shown in the pictures is made up as an example unless a caption says otherwise.
+- Standards are listed by code with shortened wording. Check your state's version.
+- Follow your school's rules on allergies and food. Radish, broccoli and cabbage are related to mustard.
+
+## Reviewing
+
+Open **Review** on the website. Mark each lesson as ready or needing work, add notes, then download them as Markdown or a spreadsheet. Marks are stored in your browser only.
+
+## Working on the site
+
+You need Node 22.
+
+```sh
+npm ci
+npm run images     # draw lessons/images/*.svg from art/scenes
+npm run finalize   # write each lesson's links and sources, and the lesson index
+npm run check      # validate the lessons
+npm run build      # build the site into dist/
+npm run serve      # http://localhost:4173/microgreen-lessons/
+npm run links      # request every source link
+```
+
+[CONTRIBUTING.md](CONTRIBUTING.md) covers the lesson format, the facts the lessons share, and the picture rules.
+
+| Folder | What is in it |
+| --- | --- |
+| `lessons/` | The lessons and their images |
+| `data/` | Lesson plan, sources and standards |
+| `art/` | Code that draws the images |
+| `site/`, `tools/` | Site builder and checks |
+
+## Deployment
+
+`.github/workflows/pages.yml` builds every push and publishes the default branch to GitHub Pages. It needs one setting: **Settings > Pages > Source: GitHub Actions**. `.github/workflows/links.yml` checks the source links each month.

@@ -1,0 +1,21 @@
+name: Check source links
+
+on:
+  push:
+    paths: [data/sources.json, tools/check-links.mjs, .github/workflows/links.yml]
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node tools/check-links.mjs
