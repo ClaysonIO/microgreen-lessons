@@ -50,8 +50,8 @@ For each group of four or five:
 
 ## Before class
 
-- Plant on a Friday. Little shows on days 1 and 2 (the weekend), the fast days fall on school days, and day 10 is a Monday.
-- For days nobody measures, leave a gap in the table and join the points on each side of it.
+- Plant Friday. Arrange weekend care.
+- Print one student sheet per student from the lesson page. Provide graph paper and calculators for the final day.
 - If a tagged sprout dies, write that down and continue with four. Do not swap in a taller one.
 
 ## Steps
@@ -63,7 +63,7 @@ For each group of four or five:
 
 **Days 1 to 3: watch (5 minutes a day)**
 
-3. Look on school days. Until a shoot stands above the coir, its height is 0 cm.
+3. Record zero only when you see no shoots. Skip missed days.
 4. When most shoots are up, close your eyes and point to pick five, so you do not choose only the best ones. Push a numbered flag beside each.
 5. Take the cover off for good on day 3. Put the cup in bright light, and mist daily.
 
@@ -78,8 +78,8 @@ For each group of four or five:
 **Day 10: graph (40 minutes)**
 
 9. Draw axes. Days go along the bottom. Mean height goes up the side. Keep the spaces equal.
-10. Plot each day as a point. Day 4 with a mean of 3.6 cm is the point (4, 3.6). Join the points with a ruler.
-11. Fill in the "grew since last time" column. Circle the largest daily gain. Find that piece of the line on the graph.
+10. Plot only recorded means. Leave space for skipped days. Day 4 with a mean of 3.6 cm is the point (4, 3.6). Join the points with a ruler.
+11. Divide the change in mean height by the calendar days between readings. Circle the fastest rate.
 12. Compare the curve with the guess from day 0.
 
 ## What is happening
@@ -94,19 +94,24 @@ The plant is not finished. It would soon grow new leaves, and stem height would 
 
 Example data are in the first two rows. Your numbers will be different.
 
-| Day | Sprout 1 | 2 | 3 | 4 | 5 | Total (cm) | Mean (cm) | Grew since last time |
+| Day | Sprout 1 | 2 | 3 | 4 | 5 | Total (cm) | Mean (cm) | Growth (cm/day) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | *4 (example)* | *3.5* | *4.0* | *2.9* | *4.2* | *3.4* | *18.0* | *3.6* | |
 | *5 (example)* | *5.0* | *5.7* | *4.4* | *6.0* | *4.9* | *26.0* | *5.2* | *1.6* |
 | | | | | | | | | |
 
+- Compare example gains of 1 cm from Thursday to Friday and 2.1 cm from Friday to Monday. *The first is faster. The second averages 2.1 ÷ 3 = 0.7 cm/day.*
 - When was growth fastest? How does the graph show it? *Where the line is steepest, often between days 2 and 6.*
 - What does a flat part mean? *Height hardly changed. It does not mean the plant was dead or doing nothing.*
 - Why follow five sprouts and not one? *One sprout may be unusual. Five give a fairer picture.*
 
 If your line wobbles, check that everyone reads the ruler at the same place.
 
+Skip incomplete means. Use the example graph if fewer than three means remain.
+
 ## Check for understanding
+
+- Award one point each for identifying the fastest stretch, comparing two rates with units and explaining elapsed time.
 
 - Heights are 4, 5, 5, 6 and 10 cm. Find the mean. *30 ÷ 5 = 6 cm. A strong answer notices that the one tall sprout pulled the mean up.*
 - Show a graph that is flat, then steep, then flat. Ask for a sentence about each part. *Good answers use "slow" and "fast" and point to days.*
