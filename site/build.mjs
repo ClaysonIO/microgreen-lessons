@@ -195,12 +195,16 @@ lessons.forEach((l, i) => {
     const html = extras.length ? r.html.replace('<section class="sec', `<aside class="plays" aria-label="Games and stories for this lesson">${extras.join('')}</aside><section class="sec`) : r.html;
     if (/\[\^[a-z]/.test(html)) throw new Error(`${l.id}: unresolved source marker`);
     toc.push(['standards', 'Standards']);
+    const sheet = `assets/${l.id}-worksheet.html`;
+    const worksheet = existsSync(`site/${sheet}`)
+      ? `<p class="tools"><a class="btn alt" href="${root}${sheet}">Printable student worksheet</a></p>`
+      : '';
     const after = next ? root + next.url : `${root}review/`;
     return `<header class="lhead" style="${tint(l.topic)}"><div class="wrap"><div class="ltext"><p class="crumb"><a href="${root}lessons/?band=${l.band}">${I.back}${b.name} lessons</a><span>${l.n} of ${l.of}</span></p>
 <h1>${esc(l.title)}</h1><p class="question">${esc(l.question)}</p>
 <dl class="facts"><div><dt>Class time</dt><dd>${l.minutes} min</dd></div><div><dt>Start to finish</dt><dd>${daysText(l)}</dd></div><div><dt>Grades</dt><dd>${esc(l.grades)}</dd></div>${l.sel.length ? `<div><dt>Seeds</dt><dd>${l.sel.join(', ')}</dd></div>` : ''}<div><dt>Topic</dt><dd><a href="${root}lessons/?topic=${l.topic}">${t.name}</a></dd></div></dl></div>
 <img class="cover" src="${root}images/${l.id}.svg" alt="${esc(l.image_alt)}" width="960" height="600"></div></header>
-<div class="wrap cols">${tocNav(toc)}<article class="prose" style="${tint(l.topic)}">${html.replace('<p>', '<p class="intro">')}
+<div class="wrap cols">${tocNav(toc)}<article class="prose" style="${tint(l.topic)}">${worksheet}${html.replace('<p>', '<p class="intro">')}
 <section class="sec" id="standards"><h2>Standards</h2><ul class="stds">${l.standards.map((s) => `<li><b>${s}</b> ${STD[s]}</li>`).join('')}</ul><p class="fine">Wording is shortened. Check your state's version.</p></section>
 <p class="tools"><button type="button" class="btn alt" data-print>Print lesson</button><a class="btn alt" href="${REPO}/blob/HEAD/${l.file}">Markdown file</a></p>
 <nav class="pn" aria-label="Lessons">${prev ? `<a class="prev" href="${root}${prev.url}"><small>Previous${prev.band !== l.band ? `, ${bandOf[prev.band].name}` : ''}</small>${esc(prev.title)}</a>` : ''}${next ? `<a class="next" href="${root}${next.url}"><small>Next${next.band !== l.band ? `, ${bandOf[next.band].name}` : ''}</small>${esc(next.title)}</a>` : ''}</nav></article></div>

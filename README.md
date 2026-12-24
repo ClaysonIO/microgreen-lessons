@@ -17,6 +17,17 @@ One hundred STEM lessons built around growing microgreens from a simple kit, fro
 
 Each lesson has goals, materials, steps, an explanation, a recording table, questions with sample answers, adaptations, safety notes, further reading and numbered sources.
 
+## Grades 4 and 5 • How tall, how fast?
+
+Combine [Growth Curves](lessons/3-5/35-13-growth-curves.md) and [The Typical Sprout](lessons/3-5/35-14-the-typical-sprout.md). Gather supplies from both lists. Print the [student worksheet](https://claysonio.github.io/microgreen-lessons/assets/35-13-worksheet.html) for each student.
+
+- **Friday, day 0 (15 minutes).** Plant the cups and sketch predictions. Arrange weekend care.
+- **Monday through Friday, days 3 to 7 (10 minutes daily).** Follow the same five marked sprouts per cup. Keep the class tray separate.
+- **Monday, day 10 (10 minutes plus 40 for graphing).** Take the final readings and compare growth rates. Ask students to defend a claim with two rates and explain why elapsed time matters.
+
+- On day 0, sow a separate class tray with enough for 20 sprouts per group of four plus spares. Keep the five marked sprouts in each cup for repeated measurements.
+- On day 7, measure the cups first. Allow 40 extra minutes for the tray lesson and its line plot. On day 10, display both graphs. Ask, "Which graph tells us how much heights varied on Friday? Which tracks the same plants over time?"
+
 ## Before you teach
 
 - These lessons have not been trialled in a classroom. Try an activity yourself first.
